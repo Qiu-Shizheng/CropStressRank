@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "model_name": "CropStressRank",
+  "release_version": "1.0.0",
+  "checkpoint_files": {
+    "config.json": {
+      "sha256": "dea8265f249951c28d33e316664c375da236f651ce333f513aa936631b825b32",
+      "bytes": 1815
+    },
+    "cropstressrank_seed41.pt": {
+      "sha256": "7ac8dd8d0441e62bc22b5edb746c7a6b5e32fa2f40d50738bbc574d600a87a94",
+      "bytes": 13229450
+    },
+    "cropstressrank_seed42.pt": {
+      "sha256": "f840a1303e37cc3e4f77054744e18bf4ab48d08d0ab8346219fb131d1b47c6b7",
+      "bytes": 13229450
+    },
+    "cropstressrank_seed43.pt": {
+      "sha256": "91dff5349755c1a7a1df154a206d05de9555c49f71d27bdafd6133bf023bc3a7",
+      "bytes": 13229450
+    },
+    "esm2_scaler.npz": {
+      "sha256": "122439243df7dc5f885af16646144bab76a62ad85b39955674426bafc050e6eb",
+      "bytes": 18933
+    }
+  },
+  "ensemble_seeds": [
+    41,
+    42,
+    43
+  ],
+  "inference_parameters_per_seed": 3300200,
+  "protein_encoder": {
+    "name": "ESM-2 t33 650M UR50D",
+    "checkpoint_sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c"
+  }
+}

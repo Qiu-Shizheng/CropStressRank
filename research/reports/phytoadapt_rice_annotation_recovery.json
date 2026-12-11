@@ -1,0 +1,26 @@
+{
+  "resource": "GSE313726_OsLeafStressIntegrated.rds",
+  "status": "blocked_by_truncated_and_timed_out_transfers",
+  "expected_bytes": 897951595,
+  "initial_file_bytes": 91701435,
+  "initial_file_sha256": "f49a3474d09c57741328be8b166877b4dcab8963c1f21f8c6ead022d6747cac4",
+  "readRDS_success": false,
+  "metadata_extracted": false,
+  "range_retry": {
+    "workers": 8,
+    "requested_parts": 54,
+    "fully_validated_parts_reported": 8,
+    "fully_validated_bytes_reported": 134217728,
+    "error": "HTTPS proxy tunnel timed out after bounded retries",
+    "complete_object_assembled": false
+  },
+  "incomplete_inputs_preserved": true,
+  "training_admitted": false,
+  "download_validation_fix": [
+    "Require full HTTP 200 for ordinary downloads",
+    "Compare received bytes with declared Content-Length",
+    "Check reviewed expected byte count when available",
+    "Validate gzip EOF and CRC even for compressed RDS filenames"
+  ],
+  "next_action": "Recover complete author object through a working network route, verify reviewed byte count and compression integrity, then run metadata extraction on an offline CPU worker. Partial ranges are not training inputs."
+}

@@ -1,0 +1,804 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-12-11",
+  "purpose": "Primary-source functional evidence dossier, not a training-admission manifest",
+  "automatic_training_admission": false,
+  "default_record_admission": false,
+  "scope": {
+    "paper_count": 2,
+    "focus": "Whole-plant abiotic-stress interventions and crop-yield endpoints; molecular-only observations retained separately",
+    "excluded": ["Admission or label generation", "Raw RNA-seq DEG-to-function inference", "Exhaustive enumeration of interaction-assay constructs", "New experiments or model changes"]
+  },
+  "interpretation_rules": [
+    "Gene identity, donor species, recipient genotype, construct, treatment and endpoint are distinct fields.",
+    "A single donor gene expressed in three crop species is one gene with three host-specific intervention settings.",
+    "Condition-specific null means no detected difference for the stated comparison, not equivalence and not a general nonstress gene.",
+    "Positive functional evidence can be loss of tolerance after knockout or knockdown; it need not be an improved mutant phenotype.",
+    "A rescue comparable to wild type supports complementation and must not be relabelled as a nonfunctional gene.",
+    "Not tested means no relevant direct intervention/endpoint found in the reviewed paper, not a negative result.",
+    "Unresolved identifiers remain null. Homology, expression, binding and chromatin associations do not establish organism-level stress function.",
+    "Reported P values are copied from primary source tables, not recomputed. Nonsignificance is not an equivalence test.",
+    "All evidence, including verified positives, remains outside automatic training admission. Conflicting primary annotations are retained, not silently reconciled."
+  ],
+  "status_definitions": {
+    "positive_functional": "Direct genetic intervention supports a role for the gene in the specified phenotype.",
+    "condition_specific_null": "No clear or statistically detected difference in the stated condition and endpoint.",
+    "molecular_only": "Biochemical, expression, localization or regulatory evidence without the corresponding organism-level functional test.",
+    "not_tested": "No direct test of the specified claim identified in the reviewed sources.",
+    "conflicting_primary_annotations": "Primary narrative and figure/source-table comparisons do not support one uniform classification."
+  },
+  "sources": [
+    {
+      "source_id": "N26_main",
+      "doi": "10.1038/s41586-026-11151-w",
+      "title": "An extremophile transgene improves drought resistance and yield in cereals",
+      "url": "https://www.nature.com/articles/s41586-026-11151-w",
+      "kind": "Publisher full text, methods, figure legends and extended-data legends",
+      "verified_sections": ["Results", "Discussion", "Generation of transgenic plants", "Drought-resistance assays at the seedling stage", "Field phenotyping methods", "Phylogenetic analysis and protein structure prediction", "Data availability", "Figs. 1-5", "Extended Data Figs. 1, 2, 6, 9, 11, 12"]
+    },
+    {
+      "source_id": "N26_fig5",
+      "doi": "10.1038/s41586-026-11151-w",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41586-026-11151-w/MediaObjects/41586_2026_11151_Fig5_HTML.png",
+      "kind": "Publisher figure image, visually inspected"
+    },
+    {
+      "source_id": "N26_field_tables",
+      "doi": "10.1038/s41586-026-11151-w",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11151-w/MediaObjects/41586_2026_11151_MOESM20_ESM.zip",
+      "local_path": "research/data/public/nature2026_extremophile_field/field_traits.zip",
+      "bytes": 914020,
+      "sha256": "21371413a0034aa71d05c665067231a3839bcae0f79aa632bcf60c8ecf93aa26",
+      "kind": "Staged publisher source-data workbooks for Supplementary Tables 1-6; ZIP inspected without extraction"
+    },
+    {
+      "source_id": "N26_crop_source",
+      "doi": "10.1038/s41586-026-11151-w",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11151-w/MediaObjects/41586_2026_11151_MOESM25_ESM.xlsx",
+      "local_path": "research/data/public/nature2026_extremophile_field/rice_maize.xlsx",
+      "bytes": 37078,
+      "sha256": "e33043e5cfc36b58d8becaf3d6023d4e4cc95ecb7bac704ebf9da448cda82d40",
+      "kind": "Source data for Fig. 5d,f,g,h",
+      "publisher_download_matches_staged_sha256": true
+    },
+    {
+      "source_id": "R25_main",
+      "doi": "10.1038/s41467-025-66406-3",
+      "title": "Reciprocal control of metabolic and chromatin regulators improves rice tolerance to heat",
+      "url": "https://www.nature.com/articles/s41467-025-66406-3",
+      "pdf_url": "https://www.nature.com/articles/s41467-025-66406-3.pdf",
+      "kind": "Publisher full text, methods and figure legends; 4789079-byte PDF additionally inspected in memory",
+      "verified_sections": ["Results", "Discussion", "Plant materials and growth/stress methods", "Transgenic constructs", "Accession numbers", "Figs. 1-8"]
+    },
+    {
+      "source_id": "R25_fig1",
+      "doi": "10.1038/s41467-025-66406-3",
+      "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-025-66406-3/MediaObjects/41467_2025_66406_Fig1_HTML.png",
+      "kind": "Publisher figure image, visually inspected; panels a,b explicitly label 4 days and panel c labels 6 days"
+    },
+    {
+      "source_id": "R25_supp",
+      "doi": "10.1038/s41467-025-66406-3",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-66406-3/MediaObjects/41467_2025_66406_MOESM1_ESM.pdf",
+      "bytes": 1909727,
+      "sha256": "de5817a833def3a2cb688c5daa0fba0303f2efca9cc6c07442f6568af1259b79",
+      "kind": "12-page Supplementary Information PDF inspected in memory, especially Supplementary Figs. 1-4, 7-8"
+    },
+    {
+      "source_id": "R25_source",
+      "doi": "10.1038/s41467-025-66406-3",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-66406-3/MediaObjects/41467_2025_66406_MOESM11_ESM.xlsx",
+      "local_path": "research/data/public/rice2025_pk1/source_data.xlsx",
+      "bytes": 10298195,
+      "sha256": "4953aba9c997d23d53d4efd495154c65f233aa6bc3c3292ff93eda3236f1b959",
+      "kind": "Previously staged source workbook; read locally, not downloaded during this review"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "N26",
+      "doi": "10.1038/s41586-026-11151-w",
+      "training_admission": false,
+      "foreign_transgene_accounting": {
+        "gene_ref": "EpTFIIAgamma",
+        "distinct_donor_genes_in_three_crop_transfer": 1,
+        "donor_species": "Endocarpon pusillum",
+        "donor_organism_role": "Lichen-forming fungal mycobiont, not the photosynthetic partner",
+        "crop_recipient_species": ["Triticum aestivum", "Oryza sativa", "Zea mays"],
+        "other_assay_hosts": ["Arabidopsis thaliana", "Saccharomyces cerevisiae"],
+        "note": "The paper also independently perturbs endogenous wheat genes; the one-gene count applies to the foreign three-crop transfer, not to every experiment in the paper."
+      },
+      "gene_identity_sources": {
+        "wheat_and_donor": "N26_main: Data availability",
+        "AtTFIIAgamma_and_rice_maize_homologues": "N26_main: Methods, Phylogenetic analysis and protein structure prediction"
+      },
+      "genes": [
+        {"gene_key": "EpTFIIAgamma", "symbol": "EpTFIIA\u03b3", "gene_id": "EPUS02736", "species": "Endocarpon pusillum", "role": "Foreign transgene with direct organism phenotypes"},
+        {"gene_key": "TaTFIIAgamma", "symbol": "TaTFIIA\u03b3", "gene_id": "TraesCS1D02G024600", "species": "Triticum aestivum", "role": "Native overexpression and yeast comparator"},
+        {"gene_key": "AtTFIIAgamma", "symbol": "AtTFIIA\u03b3", "gene_id": "AT4G24440", "species": "Arabidopsis thaliana", "role": "Native overexpression and yeast comparator"},
+        {"gene_key": "TaAKS1", "symbol": "TaAKS1", "gene_id": "TraesCS7A02G435800", "species": "Triticum aestivum", "role": "Independent overexpression and double-transgenic drought tests"},
+        {"gene_key": "TaARF6", "symbol": "TaARF6", "gene_id": "TraesCS5B02G039800", "species": "Triticum aestivum", "role": "Overexpression, knockout and double-transgenic drought tests"},
+        {"gene_key": "TaWRKY46", "symbol": "TaWRKY46", "gene_id": "TraesCS7A02G338500", "species": "Triticum aestivum", "role": "Overexpression, knockout and double-transgenic drought tests"},
+        {"gene_key": "TaVOZ1", "symbol": "TaVOZ1", "gene_id": "TraesCS3A02G291900", "species": "Triticum aestivum", "role": "Independent overexpression and double-transgenic drought tests"},
+        {"gene_key": "TaDREB1C", "symbol": "TaDREB1C", "gene_id": "TraesCS7D02G052500", "species": "Triticum aestivum", "role": "Independent overexpression drought test"},
+        {"gene_key": "TaCOG1", "symbol": "TaCOG1", "gene_id": "TraesCS3D02G271300", "species": "Triticum aestivum", "role": "Independent overexpression, well-watered photosynthesis and yield tests"},
+        {"gene_key": "TaCIN2", "symbol": "TaCIN2", "gene_id": "TraesCS2B02G311900", "species": "Triticum aestivum", "role": "Independent overexpression, well-watered grain-filling and yield tests"},
+        {"gene_key": "TaVND7", "symbol": "TaVND7", "gene_id": "TraesCS2A02G566300", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaFBH4", "symbol": "TaFBH4", "gene_id": "TraesCS7B02G145800", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaMYBR1", "symbol": "TaMYBR1", "gene_id": "TraesCS6B02G201700", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaSWEET4", "symbol": "TaSWEET4", "gene_id": "TraesCS3D02G256100", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaSWEET12", "symbol": "TaSWEET12", "gene_id": "TraesCS6A02G382500", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaCol-B5", "symbol": "TaCol-B5", "gene_id": "TraesCS7B02G400600", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaYCF9", "symbol": "TaYCF9", "gene_id": "TraesCS1B02G317700", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaCP47", "symbol": "TaCP47", "gene_id": "TraesCS7A02G290000", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "TaGAPC1", "symbol": "TaGAPC1", "gene_id": "TraesCS6D02G196300", "species": "Triticum aestivum", "role": "Regulatory target; no own whole-plant stress intervention verified"},
+        {"gene_key": "rice_TFIIAgamma_homologue", "symbol": null, "gene_id": "LOC_Os01g73890", "species": "Oryza sativa", "role": "Phylogenetic/structural comparator, not the foreign rice transgene"},
+        {"gene_key": "maize_TFIIAgamma_homologue", "symbol": null, "gene_id": "Zm00001eb356100", "species": "Zea mays", "role": "Phylogenetic/structural comparator, not the foreign maize transgene"}
+      ],
+      "protocols": {
+        "wheat_seedling_drought": {
+          "age": "Approximately 30 days of growth",
+          "growth_temperature_C_day_night": [14, 12],
+          "challenge": "Withhold water about 20 days until soil volumetric water content is about 3%, maintain for another 5 days",
+          "recovery_days": 3,
+          "endpoint": "Survival scored by green, viable leaves",
+          "source": "N26_main: Methods, Drought-resistance assays at the seedling stage; Fig. 1f-j"
+        },
+        "arabidopsis_drought": {
+          "age": "7 days on half-strength MS, then approximately 21 days after transfer to pots",
+          "challenge": "Water withdrawal for 14 days",
+          "recovery_days": 3,
+          "source": "N26_main: Methods, Drought-resistance assays at the seedling stage"
+        },
+        "rice_seedling_drought": {
+          "age": "Approximately 30 days of growth",
+          "growth_temperature_C_day_night": [28, 26],
+          "challenge": "Withhold water about 21 days until soil volumetric water content is about 3%, maintain for another 5 days",
+          "recovery_days": 3,
+          "source": "N26_main: Methods, Drought-resistance assays at the seedling stage"
+        },
+        "maize_seedling_drought": {
+          "age": "Three-leaf stage",
+          "growth_temperature_C_day_night": [25, 23],
+          "challenge": "Withhold water approximately 20 days",
+          "recovery_days": 7,
+          "source": "N26_main: Methods, Drought-resistance assays at the seedling stage"
+        },
+        "wheat_field": {
+          "site_years": "Yangling, 2023-2025",
+          "conditions": ["Full irrigation", "Rainout-shelter water limitation; after initial irrigation, about 30% of control irrigation volume"],
+          "independent_unit_for_plot_yield": "Plot, four plots in Fig. 1m,n",
+          "source": "N26_main: Field methods and Fig. 1k-n; Supplementary Tables 1-3"
+        },
+        "rice_field": {
+          "site_years": "Hanzhong, Shaanxi, 2023 and 2024",
+          "conditions": ["Full irrigation", "Booting-stage drainage and irrigation withdrawal under a rainout shelter; rewatering after the specified sustained irreversible leaf-rolling criterion"],
+          "fixed_drought_duration_days": null,
+          "design": "Three randomized plots per line; yield shown per plant, not per plot",
+          "source": "N26_main: Rice field methods; Fig. 5g; Extended Data Fig. 12c,e"
+        },
+        "maize_field": {
+          "site_years": ["Zhangye, Gansu, 2023", "Changji, Xinjiang, 2024", "Aksu, Xinjiang, 2025"],
+          "challenge_window": "V5 to completion of silking",
+          "water_limited_irrigation_fraction_of_control": 0.4,
+          "water_limited_soil_water_potential_kPa": [-20, -220],
+          "full_irrigation_soil_water_potential_kPa": [0, -20],
+          "design": "Four replicate plots per genotype and treatment; reported yield endpoint is per plant",
+          "source": "N26_main: Maize cultivation and field methods; Fig. 5h; Extended Data Fig. 12d,f,g"
+        }
+      },
+      "experiments": [
+        {
+          "experiment_id": "N26_yeast",
+          "gene_refs": ["EpTFIIAgamma", "AtTFIIAgamma", "TaTFIIAgamma"],
+          "host_species": "Saccharomyces cerevisiae",
+          "genotype": "hog1 deletion strain",
+          "intervention": "Separate heterologous expression constructs, not a combined three-gene intervention",
+          "treatment": "SD-Ura medium with or without 0.75 M sorbitol",
+          "endpoint": "Solid-medium growth and liquid-culture density",
+          "outcomes": [
+            {"gene_ref": "EpTFIIAgamma", "status": "positive_functional", "direction": "Improved osmotic-stress growth"},
+            {"gene_ref": "AtTFIIAgamma", "status": "condition_specific_null", "direction": "No obvious osmotic rescue reported"},
+            {"gene_ref": "TaTFIIAgamma", "status": "condition_specific_null", "direction": "No obvious osmotic rescue reported"}
+          ],
+          "replication": "Four biological replicates for the liquid-culture assay",
+          "sources": ["N26_main: Fig. 1c,d and corresponding Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_arabidopsis_foreign",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Arabidopsis thaliana",
+          "genotype": "Col-0; independent TL1-TL3 lines",
+          "intervention": "CaMV 35S-driven foreign EpTFIIA gamma expression, homozygous T3",
+          "treatment_ref": "arabidopsis_drought",
+          "comparator": "Wild-type Col-0",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Increased survival",
+          "replication": "Three independent experiments; methods specify at least 16 plants per line",
+          "sources": ["N26_main: Fig. 1e; transformation and drought methods"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_arabidopsis_native",
+          "gene_refs": ["AtTFIIAgamma"],
+          "host_species": "Arabidopsis thaliana",
+          "genotype": "Col-0",
+          "intervention": "CaMV 35S-driven native-gene overexpression",
+          "treatment_ref": "arabidopsis_drought",
+          "comparator": "Wild-type Col-0",
+          "endpoint": "Drought phenotype and fresh weight after rewatering, not a quantified survival endpoint in Extended Data Fig. 1c",
+          "status": "condition_specific_null",
+          "direction": "No positive drought-resistance effect reported",
+          "replication": "16 plants for fresh weight",
+          "sources": ["N26_main: Extended Data Fig. 1a-c and Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_wheat_drought",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Triticum aestivum",
+          "genotypes": ["Fielder", "Xinong979 (XN979)", "Xinong511 (XN511)", "Jimai22 (JM22)", "Xingzi9104 (XZ9104)"],
+          "intervention": "Separate Ubiquitin-promoter foreign-transgene lines in each cultivar",
+          "treatment_ref": "wheat_seedling_drought",
+          "comparator": "Corresponding untransformed cultivar, not a common cross-cultivar control",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Increased in all five cultivar settings",
+          "replication": "Three experiments for Fielder, four for each other cultivar; at least 16 plants per genotype in methods",
+          "sources": ["N26_main: Fig. 1f-j; transformation and drought methods"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_wheat_native",
+          "gene_refs": ["TaTFIIAgamma"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Ubiquitin-driven native-gene overexpression, three lines",
+          "treatment_ref": "wheat_seedling_drought",
+          "comparator": "Wild-type Fielder",
+          "endpoint": "Survival after drought and three days of rewatering",
+          "status": "condition_specific_null",
+          "direction": "No positive drought-resistance effect reported",
+          "replication": "Three independent experiments",
+          "sources": ["N26_main: Extended Data Fig. 1d-f and Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_wheat_delta_IDR",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Expression of EpTFIIA gamma with its N-terminal IDR deleted; construct variant, not a new gene",
+          "treatment_ref": "wheat_seedling_drought",
+          "comparator": "Wild-type Fielder",
+          "endpoint": "Post-rewatering survival",
+          "status": "condition_specific_null",
+          "direction": "Deleted construct did not confer the full-length transgene's drought benefit",
+          "replication": "Three independent experiments",
+          "sources": ["N26_main: Extended Data Fig. 6k-m; Fig. 3b,c for molecular effects"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_wheat_yield",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Triticum aestivum",
+          "genotypes": ["Fielder", "XN979", "XN511", "JM22", "XZ9104"],
+          "intervention": "Foreign-transgene expression; independent lines and cultivar-matched controls",
+          "verified_field_line_examples": {"Fielder": ["TL4", "TL7", "TL11"], "XN979": ["TL1", "TL8"], "XN511": ["TL6", "TL10"], "JM22": ["TL2", "TL4"], "XZ9104": ["TL7", "TL8"]},
+          "treatment_ref": "wheat_field",
+          "endpoint": "Grain yield per plot",
+          "outcomes": [
+            {"condition": "Full irrigation", "status": "positive_functional", "direction": "Increased plot yield", "reported_percent_increase_range": [7.9, 13.5]},
+            {"condition": "Water limited", "status": "positive_functional", "direction": "Increased plot yield", "reported_percent_increase_range": [19.4, 32.8]}
+          ],
+          "range_note": "Published ranges span cultivar/line/year settings; not a pooled treatment-effect estimate.",
+          "sources": ["N26_main: Fig. 1k-n; Supplementary Tables 1-3 and corresponding Results", "N26_field_tables: Source_Data_for_Supplementary_Table_1.xlsx through Table_3.xlsx"],
+          "additional_environment": "Supplementary Tables 4-6 concern 2025 dry-region trials at Heyang, Cangzhou and Linfen; these are not the same randomized irrigation contrast as the Yangling trials.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_wheat_heat",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Foreign-transgene expression",
+          "treatment": {"stage": "Three-leaf stage", "temperature_C": 42, "duration_hours": 36, "recovery_temperature_C": 23, "recovery_days": 4},
+          "comparator": "Wild-type Fielder",
+          "status": "positive_functional",
+          "endpoints": [{"name": "Survival", "direction": "Increased"}, {"name": "Electrolyte leakage", "direction": "Decreased"}, {"name": "Fv/Fm", "direction": "Increased"}],
+          "replication": "Three independent survival experiments; separate samples for physiological endpoints",
+          "sources": ["N26_main: Extended Data Fig. 2a-d; heat-treatment methods"],
+          "scope_warning": "This heat test is wheat-specific; it does not establish heat tolerance in the rice and maize recipients.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_rice_drought",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Oryza sativa",
+          "genotype": "Nipponbare; TL9, TL16, TL25",
+          "intervention": "CaMV 35S-driven foreign-transgene expression, T3 lines",
+          "treatment_ref": "rice_seedling_drought",
+          "comparator": "Wild-type Nipponbare",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Increased survival",
+          "replication": "Three independent experiments; at least 16 plants per line in methods",
+          "sources": ["N26_main: Fig. 5a,c,d; rice transformation and drought methods", "N26_crop_source: Fig. 5d"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_rice_yield",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Oryza sativa",
+          "genotype": "Nipponbare; TL9, TL16, TL25",
+          "intervention": "Foreign-transgene expression",
+          "treatment_ref": "rice_field",
+          "comparator": "Wild-type Nipponbare",
+          "endpoint": "Grain yield per plant, not plot yield",
+          "outcomes": [
+            {"condition": "Full irrigation", "status": "positive_functional", "direction": "Increased", "reported_percent_increase_range": [10.2, 11.9]},
+            {"condition": "Booting-stage water deficit", "status": "positive_functional", "direction": "Increased", "reported_percent_increase_range": [19.7, 24.1]}
+          ],
+          "replication": "Fig. 5g reports 13 plants for yield per plant; do not equate plant observations with independent plots",
+          "sources": ["N26_main: Fig. 5g; Extended Data Fig. 12c,e; rice field methods", "N26_crop_source: Fig. 5g"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_maize_drought",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Zea mays",
+          "genotype": "B73 inbred; TL23, TL41, TL43",
+          "intervention": "Maize Ubiquitin-promoter foreign-transgene expression, homozygous T3 lines",
+          "treatment_ref": "maize_seedling_drought",
+          "comparator": "Wild-type B73",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Increased survival",
+          "replication": "Three independent experiments; at least 16 plants per line in methods",
+          "sources": ["N26_main: Fig. 5b,e,f; maize transformation and drought methods", "N26_crop_source: Fig. 5f"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_maize_yield_water_limited",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Zea mays",
+          "genotype": "B73 inbred; TL23, TL41, TL43",
+          "intervention": "Foreign-transgene expression",
+          "treatment_ref": "maize_field",
+          "condition": "Water limited",
+          "comparator": "Wild-type B73 under the same irrigation treatment",
+          "endpoint": "Grain yield per plant, not plot yield",
+          "status": "positive_functional",
+          "direction": "Increased",
+          "reported_percent_increase_ranges": {"Zhangye_2023": [27.9, 37.2], "Changji_2024": [31.9, 42.4], "Aksu_2025": [31.1, 35.4]},
+          "sources": ["N26_main: Fig. 5h; Extended Data Fig. 12d,f,g; corresponding Results", "N26_crop_source: Fig. 5h, N17:N19"],
+          "scope_warning": "B73 is an inbred background; elite-hybrid performance is not established by these tests.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_maize_full_irrigation_conflict",
+          "gene_refs": ["EpTFIIAgamma"],
+          "host_species": "Zea mays",
+          "genotype": "B73 inbred; TL23, TL41, TL43",
+          "intervention": "Foreign-transgene expression",
+          "treatment_ref": "maize_field",
+          "condition": "Full irrigation; Changji 2024 for the tabulated comparisons below",
+          "comparator": "Wild-type B73 under full irrigation",
+          "status": "conflicting_primary_annotations",
+          "narrative_claim": "Results and Discussion restrict maize grain-number, yield and grain-weight benefits to water limitation.",
+          "source_table_comparisons": [
+            {"endpoint": "Grain number per ear", "line": "TL23", "p_value": 0.955932965087891, "cell": "N8", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "Grain number per ear", "line": "TL41", "p_value": 0.497803173828125, "cell": "N9", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "Grain number per ear", "line": "TL43", "p_value": 0.643281884765625, "cell": "N10", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "Yield per plant", "line": "TL23", "p_value": 0.238577685546875, "cell": "N14", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "Yield per plant", "line": "TL41", "p_value": 0.155464428710938, "cell": "N15", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "Yield per plant", "line": "TL43", "p_value": 0.00195357208252, "cell": "N16", "annotation": "**", "table_classification": "Significant increase in the source table, inconsistent with the blanket narrative null"},
+            {"endpoint": "100-grain weight", "line": "TL23", "p_value": 0.002159524536133, "cell": "N20", "annotation": "**", "table_classification": "Significant increase in the source table, inconsistent with the blanket narrative null"},
+            {"endpoint": "100-grain weight", "line": "TL41", "p_value": 0.46240986328125, "cell": "N21", "annotation": "ns", "table_classification": "condition_specific_null"},
+            {"endpoint": "100-grain weight", "line": "TL43", "p_value": 0.019566320800781, "cell": "N22", "annotation": "*", "table_classification": "Significant increase in the source table, inconsistent with the blanket narrative null"}
+          ],
+          "test": "Fig. 5 legend: one-way ANOVA with two-sided Dunnett multiple comparisons; workbook abbreviates this as one-way ANOVA",
+          "replication": "Fig. 5h: 20 plants for grain number, 16 for yield, 18 for full-irrigation 100-grain weight",
+          "adjudication": "Do not encode all fully irrigated maize yield traits as null, or all lines as positive. Preserve line/endpoint-specific table records and the conflict with the narrative; no automatic admission.",
+          "sources": ["N26_main: Results on rice/maize field performance and Discussion", "N26_fig5: panel h", "N26_crop_source: Fig. 5h, comparison metadata K8:O22; raw full-irrigation yield B57:E72 and 100-grain weight B78:E95"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_TaDREB1C",
+          "gene_refs": ["TaDREB1C"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Independent Ubiquitin-driven overexpression lines",
+          "comparator": "Wild-type Fielder",
+          "outcomes": [
+            {"treatment_ref": "wheat_seedling_drought", "endpoint": "Survival", "status": "positive_functional", "direction": "Increased; accompanied by stomatal and water-loss changes"},
+            {"condition": "Well watered", "endpoint": "Growth duration", "status": "condition_specific_null", "direction": "No reported change; not a null for drought survival"}
+          ],
+          "replication": "Three independent survival experiments; 44 plants for heading date and growth duration",
+          "sources": ["N26_main: Extended Data Fig. 9a-j; Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_TaCOG1",
+          "gene_refs": ["TaCOG1"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Independent Ubiquitin-driven overexpression lines",
+          "condition": "Well watered",
+          "comparator": "Wild-type Fielder",
+          "endpoints": ["Photosynthetic capacity", "Biomass", "Grain yield per plant"],
+          "status": "positive_functional",
+          "direction": "Improved photosynthetic/yield traits",
+          "stress_tolerance_status": "not_tested",
+          "stress_tolerance_note": "The independent TaCOG1 phenotyping in Extended Data Fig. 9 is well watered; do not inherit EpTFIIA gamma's drought label.",
+          "sources": ["N26_main: Extended Data Fig. 9k-p; Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_TaCIN2",
+          "gene_refs": ["TaCIN2"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Independent Ubiquitin-driven overexpression lines",
+          "condition": "Well watered",
+          "comparator": "Wild-type Fielder",
+          "endpoints": ["100-grain dry weight during grain filling", "Grain size", "Grain yield per plant"],
+          "status": "positive_functional",
+          "direction": "Improved grain filling/yield traits",
+          "stress_tolerance_status": "not_tested",
+          "stress_tolerance_note": "These independent well-watered tests do not establish TaCIN2 drought-survival function.",
+          "sources": ["N26_main: Extended Data Fig. 9q-v; Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_four_wheat_TFs_OE",
+          "gene_refs": ["TaWRKY46", "TaAKS1", "TaARF6", "TaVOZ1"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder",
+          "intervention": "Each gene separately overexpressed with the Ubiquitin promoter; not simultaneous four-gene overexpression",
+          "treatment_ref": "wheat_seedling_drought",
+          "comparator": "Wild-type Fielder",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Increased for each separately tested gene",
+          "replication": "Three independent experiments",
+          "sources": ["N26_main: Extended Data Fig. 11a-d,g,h; Results"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_two_wheat_TFs_KO",
+          "gene_refs": ["TaWRKY46", "TaARF6"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder; wrky46 and arf6 mutant alleles",
+          "intervention": "Separate CRISPR-Cas9 knockouts",
+          "treatment_ref": "wheat_seedling_drought",
+          "comparator": "Wild-type Fielder",
+          "endpoint": "Post-rewatering survival",
+          "status": "positive_functional",
+          "direction": "Decreased survival after loss of either gene, supporting a positive role in drought resistance",
+          "allele_level_homoeologue_edit_resolution": null,
+          "identity_note": "Locus names are the authors' Data availability identifiers; no additional A/B/D homoeologue IDs are inferred.",
+          "replication": "Three independent experiments",
+          "sources": ["N26_main: Extended Data Fig. 11e,f,i,j; gene-editing methods"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "N26_double_transgenics",
+          "gene_refs": ["EpTFIIAgamma", "TaWRKY46", "TaAKS1", "TaARF6", "TaVOZ1"],
+          "host_species": "Triticum aestivum",
+          "genotype": "Fielder-derived homozygous crosses",
+          "intervention": "Four separate double-transgenic combinations: EpTFIIA gamma plus one of TaWRKY46, TaAKS1, TaARF6 or TaVOZ1",
+          "comparator": "Corresponding single-gene overexpression line",
+          "outcomes": [
+            {"treatment_ref": "wheat_seedling_drought", "endpoint": "Shoot fresh weight after drought/recovery and plant phenotype", "status": "positive_functional", "direction": "Stronger drought phenotype and higher retained fresh weight"},
+            {"condition": "Well watered", "endpoint": "Plant phenotype", "status": "condition_specific_null", "direction": "Comparable to the corresponding single-OE controls as reported in Results"}
+          ],
+          "endpoint_warning": "Extended Data Fig. 11l quantifies fresh weight, not survival; the combination experiment does not establish a statistically tested interaction on an additive scale.",
+          "sources": ["N26_main: Extended Data Fig. 11k,l; Results"],
+          "training_admission": false
+        }
+      ],
+      "nonfunctional_or_unmeasured_claims": [
+        {
+          "gene_refs": ["TaVND7", "TaFBH4", "TaMYBR1", "TaSWEET4", "TaSWEET12", "TaCol-B5", "TaYCF9", "TaCP47", "TaGAPC1"],
+          "status": "molecular_only",
+          "evidence": "Named regulatory targets in expression, promoter-binding or reporter experiments; not independently verified whole-plant stress perturbations here",
+          "sources": ["N26_main: Figs. 3f,g and 4f,g; Extended Data Figs. 8,10; Data availability"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["rice_TFIIAgamma_homologue", "maize_TFIIAgamma_homologue"],
+          "status": "not_tested",
+          "evidence": "Native rice/maize homologues appear in phylogeny/structure comparisons, not as the transferred stress-tested gene",
+          "sources": ["N26_main: Fig. 1b; phylogeny/structure methods; rice/maize transformation methods"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["EpTFIIAgamma"],
+          "status": "not_tested",
+          "evidence": "No rice/maize heat-survival, salt-survival, cold-survival or elite-maize-hybrid performance test verified in the reviewed experiments",
+          "sources": ["N26_main: Fig. 5; Extended Data Figs. 2,12; field methods and Discussion"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": [],
+          "status": "molecular_only",
+          "evidence": "The dehydration-responsive donor RNA-seq set, the 25 candidate transcription factors, crop DEGs and enriched pathways are not additional functionally validated genes",
+          "sources": ["N26_main: Fig. 1a; Fig. 3; Extended Data Fig. 12a,b"],
+          "training_admission": false
+        }
+      ],
+      "scope_notes": [
+        "Wheat lodging and stripe-rust experiments are present in Extended Data Fig. 2e-o. They are acknowledged but not converted into abiotic-stress records in this dossier.",
+        "Source-data tables and figure captions use different sampling units across traits. Plot replication must not be replaced by the number of plants, leaves, grains or stomata.",
+        "No sequence-to-locus reconciliation, genome-version conversion or protein-sequence admission was performed."
+      ]
+    },
+    {
+      "paper_id": "R25",
+      "doi": "10.1038/s41467-025-66406-3",
+      "training_admission": false,
+      "gene_identity_source": "R25_main: Results, PK1 is required for heat tolerance in rice; Methods, Accession numbers",
+      "genes": [
+        {"gene_key": "PK1", "symbol": "PK1", "gene_id": "LOC_Os11g05110", "species": "Oryza sativa", "role": "CRISPR knockout, native-promoter rescue and overexpression heat tests"},
+        {"gene_key": "PK2", "symbol": "PK2", "gene_id": "LOC_Os07g08340", "explicit_source_alias_ids": ["Os07g0181000"], "species": "Oryza sativa", "role": "Mutant heat-survival comparator"},
+        {"gene_key": "GCN5", "symbol": "GCN5", "gene_id": "LOC_Os10g28040", "species": "Oryza sativa", "role": "RNAi heat-survival test and biochemical mechanism"},
+        {"gene_key": "ADA2", "symbol": "ADA2", "gene_id": null, "species": "Oryza sativa", "role": "Mutant heat-survival comparator", "identity_status": "Unresolved in the reviewed paper's accession list and inspected supplement; do not infer from a homologue or cited earlier paper", "training_admission": false},
+        {"gene_key": "PK3", "symbol": "PK3", "gene_id": "LOC_Os04g58110", "species": "Oryza sativa", "role": "Expression and transient localization; no direct heat-survival intervention verified"},
+        {"gene_key": "PK4", "symbol": "PK4", "gene_id": "LOC_Os12g05110", "species": "Oryza sativa", "role": "Expression/family comparison; no direct heat-survival intervention verified"},
+        {"gene_key": "PK5", "symbol": "PK5", "gene_id": "LOC_Os11g10980", "species": "Oryza sativa", "role": "Expression/family comparison; not PK1"},
+        {"gene_key": "HsfA2e", "symbol": "HsfA2e", "gene_id": "LOC_Os03g58160", "species": "Oryza sativa", "role": "Expression/chromatin readout, not independently stress-perturbed here"},
+        {"gene_key": "TAP", "symbol": "TAP", "gene_id": "LOC_Os02g18370", "species": "Oryza sativa", "role": "Expression/chromatin readout, not independently stress-perturbed here"},
+        {"gene_key": "mtHsp70", "symbol": "mtHsp70", "gene_id": "LOC_Os02g53420", "species": "Oryza sativa", "role": "Expression/chromatin readout, not independently stress-perturbed here"},
+        {"gene_key": "ST1", "symbol": "ST1", "gene_id": "LOC_Os04g45480", "species": "Oryza sativa", "role": "Expression/chromatin readout, not independently stress-perturbed here"},
+        {"gene_key": "OsP1", "symbol": "OsP1", "gene_id": "LOC_Os03g19120", "species": "Oryza sativa", "role": "Explicit negative-control readout in Supplementary Fig. 8c; broader main-text description is inconsistent"}
+      ],
+      "shared_protocol": {
+        "new_transgenic_background": "Oryza sativa ssp. japonica cv. Zhonghua11 (ZH11)",
+        "seedling_age_days": 14,
+        "growth": "Yoshida nutrient solution, 25 C, 14 h light/10 h dark",
+        "recovery_temperature_C": 25,
+        "recovery_days": 7,
+        "survival_replication": "Three biological replicates; figure captions state 40 plants per replicate",
+        "survival_statistics": "Two-tailed Student t tests against the corresponding wild-type group",
+        "count_caution": "The workbook supplies replicate survival percentages, not complete plant-level counts. Do not reconstruct exact binomial counts from rounded percentages or treat 120 plants as 120 independent experiments.",
+        "sources": ["R25_main: plant material/stress methods; Fig. 1 legend", "R25_supp: Supplementary Figs. 2,8 captions"]
+      },
+      "experiments": [
+        {
+          "experiment_id": "R25_PK1_KO_heat",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; pk1#1 and pk1#2",
+          "intervention": "Two independent CRISPR knockout lines",
+          "treatment": {"temperature_C": 42, "duration_days": 4, "recovery_days": 7},
+          "comparator": "Corresponding wild-type group for each line",
+          "endpoint": "Post-recovery survival",
+          "status": "positive_functional",
+          "direction": "Knockout decreases survival, supporting a positive role for PK1 in heat tolerance",
+          "source_p_values": [{"line": "pk1#1", "p_value": 0.0053, "cell": "Fig.1!I7"}, {"line": "pk1#2", "p_value": 0.0375, "cell": "Fig.1!Q7"}],
+          "sources": ["R25_main: Fig. 1a and Results", "R25_fig1: panel a explicitly labels 42 C, 4 d", "R25_supp: Supplementary Figs. 1d,3a", "R25_source: Fig.1"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_rescue_heat",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11 pk1 complementation lines Comp#1 and Comp#2",
+          "intervention": "Native-promoter PK1 genomic complementation with FLAG/HA tag; promoter is 2.5 kb upstream of the start codon",
+          "treatment": {"temperature_C": 42, "duration_days": 4, "recovery_days": 7},
+          "comparator": "Wild type; interpret together with the knockout phenotype",
+          "endpoint": "Post-recovery survival",
+          "status": "positive_functional",
+          "direction": "Restoration to wild-type-like survival",
+          "source_p_values_vs_WT": [{"line": "Comp#1", "p_value": 0.4321, "cell": "Fig.1!I19"}, {"line": "Comp#2", "p_value": 0.5544, "cell": "Fig.1!Q19"}],
+          "interpretation": "The nonsignificant comparison to wild type is a rescue observation, not evidence that PK1 lacks heat function; no equivalence test is reported.",
+          "sources": ["R25_main: Fig. 1b; complementation construct methods", "R25_fig1: panel b explicitly labels 42 C, 4 d", "R25_supp: Supplementary Figs. 1g,h,3b", "R25_source: Fig.1"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_OE_heat",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; OXPK1#1 and OXPK1#2",
+          "intervention": "Ubiquitin-promoter PK1 overexpression",
+          "treatment": {"temperature_C": 42, "duration_days": 6, "recovery_days": 7},
+          "comparator": "Corresponding wild-type group for each line",
+          "endpoint": "Post-recovery survival",
+          "status": "positive_functional",
+          "direction": "Increased survival",
+          "source_p_values": [{"line": "OXPK1#1", "p_value": 0.0031, "cell": "Fig.1!I31"}, {"line": "OXPK1#2", "p_value": 0.0149, "cell": "Fig.1!Q31"}],
+          "sources": ["R25_main: Fig. 1c and overexpression methods", "R25_fig1: panel c explicitly labels 42 C, 6 d", "R25_supp: Supplementary Figs. 1j,3c", "R25_source: Fig.1"],
+          "comparison_warning": "Do not pool this 6-day overexpression challenge with the 4-day knockout/rescue challenge as one identical exposure.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_cold_null",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; pk1#1 and pk1#2",
+          "intervention": "CRISPR knockout",
+          "treatment": {"temperature_C": 4, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type",
+          "endpoint": "Post-recovery survival",
+          "status": "condition_specific_null",
+          "direction": "No clear difference detected",
+          "source_p_values": [{"line": "pk1#1", "p_value": 0.5973, "cell": "Supplementary Fig.2!J6"}, {"line": "pk1#2", "p_value": 0.9321, "cell": "Supplementary Fig.2!S6"}],
+          "sources": ["R25_main: first Results section", "R25_supp: Supplementary Fig. 2a, PDF page 3", "R25_source: Supplementary Fig.2"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_salt_null",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; pk1#1 and pk1#2",
+          "intervention": "CRISPR knockout",
+          "treatment": {"NaCl_mM": 180, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type",
+          "endpoint": "Post-recovery survival",
+          "status": "condition_specific_null",
+          "direction": "No clear difference detected",
+          "source_p_values": [{"line": "pk1#1", "p_value": 0.2893, "cell": "Supplementary Fig.2!J17"}, {"line": "pk1#2", "p_value": 0.8368, "cell": "Supplementary Fig.2!S17"}],
+          "sources": ["R25_main: first Results section", "R25_supp: Supplementary Fig. 2b, PDF page 3", "R25_source: Supplementary Fig.2"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_PEG_null",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; pk1#1 and pk1#2",
+          "intervention": "CRISPR knockout",
+          "treatment": {"agent": "PEG6000", "concentration_percent": 20, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type",
+          "endpoint": "Post-recovery survival",
+          "status": "condition_specific_null",
+          "direction": "No clear difference detected",
+          "source_p_values": [{"line": "pk1#1", "p_value": 0.0697, "cell": "Supplementary Fig.2!J28"}, {"line": "pk1#2", "p_value": 0.2046, "cell": "Supplementary Fig.2!S28"}],
+          "sources": ["R25_main: first Results section", "R25_supp: Supplementary Fig. 2c, PDF page 3", "R25_source: Supplementary Fig.2"],
+          "interpretation": "PEG-induced osmotic challenge is not a field or soil-drought test; do not create a general drought-negative label.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK2_heat_null",
+          "gene_refs": ["PK2"],
+          "host_species": "Oryza sativa",
+          "genotype": "Previously characterized pk2 mutant",
+          "cultivar_independently_resolved_for_legacy_line": null,
+          "intervention": "PK2 mutation; allele-level sequence not resolved in this dossier",
+          "treatment": {"temperature_C": 42, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type plotted with pk2",
+          "endpoint": "Post-recovery survival",
+          "status": "condition_specific_null",
+          "direction": "No clear difference detected",
+          "source_p_values": [{"p_value": 0.8771, "cell": "Supplementary Fig.2!J39"}],
+          "sources": ["R25_main: first Results section", "R25_supp: Supplementary Fig. 2d, PDF page 3", "R25_source: Supplementary Fig.2"],
+          "identity_warning": "Fig. 3b describes pk2-1 and pk2-2 as two batches, not two verified independent mutant alleles. ZH11 is the study's new-transgenic background, but that alone does not establish the legacy pk2 line's cultivar.",
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_GCN5_RNAi_heat",
+          "gene_refs": ["GCN5"],
+          "host_species": "Oryza sativa",
+          "genotype": "GCN5 RNAi; ZH11-labelled wild-type comparison in Supplementary Fig. 8",
+          "phenotyped_RNAi_line_number": null,
+          "intervention": "RNAi knockdown, not a knockout",
+          "treatment": {"temperature_C": 42, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type",
+          "endpoint": "Post-recovery survival",
+          "status": "positive_functional",
+          "direction": "Knockdown decreases survival, supporting a positive role in heat tolerance",
+          "source_p_values": [{"p_value": 0.0017, "cell": "Supplementary Fig.8!I7"}],
+          "sources": ["R25_main: PK1 and GCN5 are required for heat stress-induced chromatin modification and gene expression", "R25_supp: Supplementary Fig. 8a, PDF pages 9-10", "R25_source: Supplementary Fig.8"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_ADA2_heat_null",
+          "gene_refs": ["ADA2"],
+          "host_species": "Oryza sativa",
+          "genotype": "ada2 mutant; ZH11-labelled wild-type comparison in Supplementary Fig. 8",
+          "intervention": "Previously characterized mutation; exact locus and allele not resolved in the inspected source set",
+          "treatment": {"temperature_C": 42, "duration_days": 4, "recovery_temperature_C": 25, "recovery_days": 7},
+          "comparator": "Wild type",
+          "endpoint": "Post-recovery survival",
+          "status": "condition_specific_null",
+          "direction": "No clear difference detected",
+          "source_p_values": [{"p_value": 0.6723, "cell": "Supplementary Fig.8!I19"}],
+          "sources": ["R25_main: PK1/GCN5 heat-responsive chromatin Results", "R25_supp: Supplementary Fig. 8b, PDF pages 9-10", "R25_source: Supplementary Fig.8"],
+          "admission_blockers": ["Unresolved gene identifier", "Condition-specific null is not evidence of general nonstress function"],
+          "training_admission": false
+        },
+        {
+          "experiment_id": "R25_PK1_development",
+          "gene_refs": ["PK1"],
+          "host_species": "Oryza sativa",
+          "genotype": "ZH11; pk1#1, pk1#2 and complementation lines",
+          "intervention": "Knockout and native-promoter complementation",
+          "condition": "Developmental phenotyping, distinct from the controlled seedling stress-survival assays",
+          "endpoints": ["Plant height", "Seed-setting rate", "Seed chalkiness"],
+          "status": "positive_functional",
+          "direction": "Knockouts show reduced height/seed setting and chalky seeds; complementation restores the reported developmental phenotype",
+          "sources": ["R25_main: first Results section", "R25_supp: Supplementary Fig. 1e-i"],
+          "interpretation": "Do not turn the cold/salt/PEG survival nulls into a claim of no developmental or baseline function. These observations are not a reproductive-stage heat-yield trial.",
+          "training_admission": false
+        }
+      ],
+      "molecular_evidence_and_not_tested": [
+        {
+          "gene_refs": ["PK1", "GCN5"],
+          "status": "molecular_only",
+          "condition": "Typically 42 C for 4 h in 14-day seedlings for molecular comparisons; individual time courses and in vitro assays differ",
+          "evidence": "Heat-associated nuclear PK1 enrichment, PK activity, pyruvate/acetyl-CoA, H3T11 phosphorylation, GCN5 phosphorylation and H3K9 acetylation support the proposed mechanism. These molecular assays are not additional survival replicates.",
+          "sources": ["R25_main: Figs. 1d-g,2-8"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["PK1"],
+          "constructs": ["K297R", "K385R", "K503R", "3KR (K297R/K385R/K503R)"],
+          "status": "molecular_only",
+          "evidence": "Site substitutions and the 3KR construct test PK1 acetylation and enzymatic/protein-kinase activity. The 3KR construct shows reduced biochemical activity; it is the same PK1 gene, not another gene.",
+          "whole_plant_heat_survival_status": "not_tested",
+          "sources": ["R25_main: Fig. 7c-f", "R25_supp: Supplementary Fig. 7c", "R25_source: Fig.7, N139:P146 for the H3T11 phosphorylation comparison"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["GCN5"],
+          "constructs": ["T271A", "GCN5 overexpression/tagged constructs"],
+          "status": "molecular_only",
+          "evidence": "T271A tests phosphorylation; tagged GCN5 overexpression supports chromatin/biochemical assays. Neither establishes an observed heat-survival benefit of GCN5 overexpression or a survival phenotype of T271A.",
+          "whole_plant_heat_survival_status_for_these_constructs": "not_tested",
+          "sources": ["R25_main: Figs. 5c,6,8; construct methods"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["PK3", "PK4", "PK5", "HsfA2e", "TAP", "mtHsp70", "ST1", "OsP1"],
+          "status": "molecular_only",
+          "evidence": "Family expression, transient localization and target expression/chromatin assays are not direct loss/gain-of-function heat-survival tests for these genes in this paper.",
+          "sources": ["R25_main: first Results section; Fig. 8", "R25_supp: Supplementary Figs. 1,4,8"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["OsP1"],
+          "status": "conflicting_primary_annotations",
+          "evidence": "Main Results groups OsP1 with five purportedly heat-induced marker genes, whereas the Supplementary Fig. 8c caption explicitly identifies OsP1 as a negative control.",
+          "adjudication": "Retain the explicit negative-control role for the readout; do not call OsP1 a functionally validated heat gene, or interpret its control status as an organism-level nonstress phenotype.",
+          "sources": ["R25_main: PK1 and GCN5 are required for heat stress-induced chromatin modification and gene expression", "R25_supp: Supplementary Fig. 8c caption, PDF page 10"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": ["PK1"],
+          "status": "not_tested",
+          "evidence": "No direct soil/field-drought tolerance, crop-wide transfer, reproductive-stage heat-yield improvement, or broad multistress tolerance test verified here. Stress-induced PK1 transcription does not override the measured cold/salt/PEG survival nulls.",
+          "sources": ["R25_main: first Results section and Discussion", "R25_supp: Supplementary Fig. 2"],
+          "training_admission": false
+        },
+        {
+          "gene_refs": [],
+          "status": "molecular_only",
+          "evidence": "RNA differential expression, H3T11p/H3K9ac-marked genes and enriched pathways do not become functionally validated stress genes without their own genetic intervention and relevant phenotype.",
+          "sources": ["R25_main: final Results section", "R25_supp: Supplementary Fig. 9"],
+          "training_admission": false
+        }
+      ]
+    }
+  ],
+  "unresolved_or_blocking_items": [
+    {"paper_id": "N26", "item": "Maize fully irrigated yield narrative conflicts with line-specific Fig. 5h source-table significance", "action": "Preserve both; request clarification before any binary-label admission"},
+    {"paper_id": "N26", "item": "Hexaploid wheat knockout homoeologue/allele resolution not reconstructed", "action": "Use only explicitly listed locus identifiers; do not invent additional edited loci"},
+    {"paper_id": "R25", "item": "ADA2 locus identifier unresolved", "action": "Keep gene_id null and exclude automatic admission"},
+    {"paper_id": "R25", "item": "Legacy pk2 cultivar and exact phenotyped GCN5 RNAi line number not independently resolved", "action": "Keep unresolved fields null rather than propagate study-level defaults"},
+    {"paper_id": "R25", "item": "OsP1 main-text versus supplementary negative-control description", "action": "Keep the discrepancy and do not promote the readout to functional evidence"}
+  ],
+  "audit": {
+    "primary_full_text_verified": true,
+    "abstract_only_inference_used": false,
+    "new_papers_beyond_requested_two": 0,
+    "downloaded_sources_saved_to_disk": false,
+    "new_single_download_over_10MB": false,
+    "gpu_work_performed": false,
+    "core_code_or_training_data_modified": false,
+    "public_paths": "Repository-relative only",
+    "intended_written_files": ["research/phytoadapt/functional_evidence_review.json", "research/phytoadapt/evidence_notes.md"]
+  }
+}

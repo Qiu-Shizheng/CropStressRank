@@ -1,0 +1,17 @@
+{
+  "resources": [
+    {
+      "id": "rice2026_leaf_stress_annotations",
+      "doi": "10.1111/nph.71378",
+      "role": "author_final_cell_annotations_pending_exact_barcode_and_raw_count_audit",
+      "license": "GEO public deposit; verify primary data reuse terms before redistribution",
+      "files": [
+        {
+          "name": "GSE313726_OsLeafStressIntegrated.rds",
+          "bytes": 897951595,
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/GSE313726_OsLeafStressIntegrated.rds"
+        }
+      ]
+    }
+  ]
+}

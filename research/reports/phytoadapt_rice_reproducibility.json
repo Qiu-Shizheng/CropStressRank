@@ -1,0 +1,516 @@
+{
+  "conditions": {
+    "mild_drought": {
+      "condition_mean_baseline": {
+        "fit_gene_count": 23154,
+        "fitted_constant": 0.02585309058906148,
+        "mse_improvement_vs_zero": 0.0005988358889069956,
+        "relative_mse_reduction_vs_zero": 0.005814455843753952,
+        "status": "fitted_train_only",
+        "train_condition_mean": {
+          "mae": 0.2262044136964265,
+          "mse": 0.10239203806368856,
+          "n_genes": 4061,
+          "r2": -1.766875374986654e-05
+        },
+        "validation_descriptive_noise_mse": 0.11087541024019708,
+        "validation_gene_count": 4061,
+        "validation_replicate_disagreement_mse": 0.22175082048039416,
+        "zero": {
+          "mae": 0.22817546105352146,
+          "mse": 0.10299087395259555,
+          "n_genes": 4061,
+          "r2": -0.005866233553469602
+        }
+      },
+      "replicate_agreement": {
+        "joint": {
+          "descriptive_noise_mse": 0.10792534116261403,
+          "n_both_nonzero": 27001,
+          "n_both_zero": 8,
+          "n_complete_genes": 27215,
+          "n_exactly_one_zero": 206,
+          "n_incomplete_genes": 5364,
+          "n_partition_genes": 32579,
+          "nonzero_sign_agreement": 0.5923854672049184,
+          "pearson": 0.3097746710606257,
+          "replicate_1_minus_2_mean": 0.05952535883011556,
+          "replicate_disagreement_mae": 0.3323748201880799,
+          "replicate_disagreement_mse": 0.21585068232522805,
+          "sign_agreement": 0.5880213117765938,
+          "spearman": 0.2957420991357803
+        },
+        "train": {
+          "descriptive_noise_mse": 0.10740792600652589,
+          "n_both_nonzero": 22976,
+          "n_both_zero": 7,
+          "n_complete_genes": 23154,
+          "n_exactly_one_zero": 171,
+          "n_incomplete_genes": 4617,
+          "n_partition_genes": 27771,
+          "nonzero_sign_agreement": 0.5934018105849582,
+          "pearson": 0.3102478715186571,
+          "replicate_1_minus_2_mean": 0.05863697739880742,
+          "replicate_disagreement_mae": 0.3311843347516174,
+          "replicate_disagreement_mse": 0.21481585201305178,
+          "sign_agreement": 0.5891422648354496,
+          "spearman": 0.2983784687702056
+        },
+        "val": {
+          "descriptive_noise_mse": 0.11087541024019708,
+          "n_both_nonzero": 4025,
+          "n_both_zero": 1,
+          "n_complete_genes": 4061,
+          "n_exactly_one_zero": 35,
+          "n_incomplete_genes": 747,
+          "n_partition_genes": 4808,
+          "nonzero_sign_agreement": 0.586583850931677,
+          "pearson": 0.30753927392235964,
+          "replicate_1_minus_2_mean": 0.0645905111720286,
+          "replicate_disagreement_mae": 0.33916243402601487,
+          "replicate_disagreement_mse": 0.22175082048039416,
+          "sign_agreement": 0.5816301403595173,
+          "spearman": 0.2809526065026887
+        }
+      }
+    },
+    "mild_salt": {
+      "condition_mean_baseline": {
+        "fit_gene_count": 23829,
+        "fitted_constant": -0.12867546897567894,
+        "mse_improvement_vs_zero": 0.015409115280299035,
+        "relative_mse_reduction_vs_zero": 0.08904024247510878,
+        "status": "fitted_train_only",
+        "train_condition_mean": {
+          "mae": 0.2880570830080089,
+          "mse": 0.15764876115806142,
+          "n_genes": 4148,
+          "r2": -0.00012629728937318951
+        },
+        "validation_descriptive_noise_mse": 0.2317841905280295,
+        "validation_gene_count": 4148,
+        "validation_replicate_disagreement_mse": 0.463568381056059,
+        "zero": {
+          "mae": 0.3087563639887241,
+          "mse": 0.17305787643836046,
+          "n_genes": 4148,
+          "r2": -0.09788197450867697
+        }
+      },
+      "replicate_agreement": {
+        "joint": {
+          "descriptive_noise_mse": 0.2289752345901905,
+          "n_both_nonzero": 27838,
+          "n_both_zero": 13,
+          "n_complete_genes": 27977,
+          "n_exactly_one_zero": 126,
+          "n_incomplete_genes": 4602,
+          "n_partition_genes": 32579,
+          "nonzero_sign_agreement": 0.6049285149795244,
+          "pearson": 0.24735077029536903,
+          "replicate_1_minus_2_mean": -0.17485148530404984,
+          "replicate_disagreement_mae": 0.4999161528539901,
+          "replicate_disagreement_mse": 0.457950469180381,
+          "sign_agreement": 0.6023876755906638,
+          "spearman": 0.21844070177423147
+        },
+        "train": {
+          "descriptive_noise_mse": 0.22848626949597106,
+          "n_both_nonzero": 23704,
+          "n_both_zero": 10,
+          "n_complete_genes": 23829,
+          "n_exactly_one_zero": 115,
+          "n_incomplete_genes": 3942,
+          "n_partition_genes": 27771,
+          "nonzero_sign_agreement": 0.6042440094498819,
+          "pearson": 0.24983182105255725,
+          "replicate_1_minus_2_mean": -0.17471504721213604,
+          "replicate_disagreement_mae": 0.49949170289422784,
+          "replicate_disagreement_mse": 0.4569725389919421,
+          "sign_agreement": 0.6014939779260565,
+          "spearman": 0.21557814453097254
+        },
+        "val": {
+          "descriptive_noise_mse": 0.2317841905280295,
+          "n_both_nonzero": 4134,
+          "n_both_zero": 3,
+          "n_complete_genes": 4148,
+          "n_exactly_one_zero": 11,
+          "n_incomplete_genes": 660,
+          "n_partition_genes": 4808,
+          "nonzero_sign_agreement": 0.6088534107402032,
+          "pearson": 0.23350193411762174,
+          "replicate_1_minus_2_mean": -0.17563528069754414,
+          "replicate_disagreement_mae": 0.5023544889415441,
+          "replicate_disagreement_mse": 0.463568381056059,
+          "sign_agreement": 0.6075216972034716,
+          "spearman": 0.2341360429945526
+        }
+      }
+    },
+    "moderate_drought": {
+      "condition_mean_baseline": {
+        "fit_gene_count": 24157,
+        "fitted_constant": 0.026654680037707813,
+        "mse_improvement_vs_zero": 0.00029347633889872937,
+        "relative_mse_reduction_vs_zero": 0.0017721921055839918,
+        "status": "fitted_train_only",
+        "train_condition_mean": {
+          "mae": 0.2635061437151602,
+          "mse": 0.16530727200774728,
+          "n_genes": 4221,
+          "r2": -0.00037027542288625703
+        },
+        "validation_descriptive_noise_mse": 0.2655476959477075,
+        "validation_gene_count": 4221,
+        "validation_replicate_disagreement_mse": 0.531095391895415,
+        "zero": {
+          "mae": 0.2614575468205718,
+          "mse": 0.165600748346646,
+          "n_genes": 4221,
+          "r2": -0.002146271133228961
+        }
+      },
+      "replicate_agreement": {
+        "joint": {
+          "descriptive_noise_mse": 0.2673265899485523,
+          "n_both_nonzero": 28232,
+          "n_both_zero": 11,
+          "n_complete_genes": 28378,
+          "n_exactly_one_zero": 135,
+          "n_incomplete_genes": 4201,
+          "n_partition_genes": 32579,
+          "nonzero_sign_agreement": 0.46199348257296685,
+          "pearson": 0.18471426505656766,
+          "replicate_1_minus_2_mean": -0.1957435004427586,
+          "replicate_disagreement_mae": 0.5391995147612805,
+          "replicate_disagreement_mse": 0.5346531798971046,
+          "sign_agreement": 0.46000422862781026,
+          "spearman": 0.04887200682248302
+        },
+        "train": {
+          "descriptive_noise_mse": 0.2676374195870656,
+          "n_both_nonzero": 24040,
+          "n_both_zero": 10,
+          "n_complete_genes": 24157,
+          "n_exactly_one_zero": 107,
+          "n_incomplete_genes": 3614,
+          "n_partition_genes": 27771,
+          "nonzero_sign_agreement": 0.46335274542429283,
+          "pearson": 0.19022173717138283,
+          "replicate_1_minus_2_mean": -0.19608197072309552,
+          "replicate_disagreement_mae": 0.5392886659860924,
+          "replicate_disagreement_mse": 0.5352748391741312,
+          "sign_agreement": 0.46152254005050297,
+          "spearman": 0.052981409918557175
+        },
+        "val": {
+          "descriptive_noise_mse": 0.2655476959477075,
+          "n_both_nonzero": 4192,
+          "n_both_zero": 1,
+          "n_complete_genes": 4221,
+          "n_exactly_one_zero": 28,
+          "n_incomplete_genes": 587,
+          "n_partition_genes": 4808,
+          "nonzero_sign_agreement": 0.4541984732824427,
+          "pearson": 0.15128600922174784,
+          "replicate_1_minus_2_mean": -0.1938064176277623,
+          "replicate_disagreement_mae": 0.5386892977184518,
+          "replicate_disagreement_mse": 0.531095391895415,
+          "sign_agreement": 0.4513148542999289,
+          "spearman": 0.024894505024771602
+        }
+      }
+    },
+    "moderate_salt": {
+      "condition_mean_baseline": {
+        "fit_gene_count": 24025,
+        "fitted_constant": 0.0016648399658201968,
+        "mse_improvement_vs_zero": 2.4253203731394724e-05,
+        "relative_mse_reduction_vs_zero": 0.0001321913987011314,
+        "status": "fitted_train_only",
+        "train_condition_mean": {
+          "mae": 0.2899368743794685,
+          "mse": 0.1834461084816181,
+          "n_genes": 4195,
+          "r2": -0.00022694193075212254
+        },
+        "validation_descriptive_noise_mse": 0.24232382212003625,
+        "validation_gene_count": 4195,
+        "validation_replicate_disagreement_mse": 0.4846476442400725,
+        "zero": {
+          "mae": 0.2898474386241758,
+          "mse": 0.1834703616853495,
+          "n_genes": 4195,
+          "r2": -0.00035918081006691693
+        }
+      },
+      "replicate_agreement": {
+        "joint": {
+          "descriptive_noise_mse": 0.2398273295439385,
+          "n_both_nonzero": 28076,
+          "n_both_zero": 8,
+          "n_complete_genes": 28220,
+          "n_exactly_one_zero": 136,
+          "n_incomplete_genes": 4359,
+          "n_partition_genes": 32579,
+          "nonzero_sign_agreement": 0.5184855392506055,
+          "pearson": 0.2940916280123726,
+          "replicate_1_minus_2_mean": -0.1802700565236934,
+          "replicate_disagreement_mae": 0.5141546301688639,
+          "replicate_disagreement_mse": 0.479654659087877,
+          "sign_agreement": 0.5161233167965982,
+          "spearman": 0.20893651705432903
+        },
+        "train": {
+          "descriptive_noise_mse": 0.23939141752076556,
+          "n_both_nonzero": 23902,
+          "n_both_zero": 8,
+          "n_complete_genes": 24025,
+          "n_exactly_one_zero": 115,
+          "n_incomplete_genes": 3746,
+          "n_partition_genes": 27771,
+          "nonzero_sign_agreement": 0.5199983264998745,
+          "pearson": 0.29691918104019727,
+          "replicate_1_minus_2_mean": -0.17841567859192545,
+          "replicate_disagreement_mae": 0.514655450656827,
+          "replicate_disagreement_mse": 0.47878283504153113,
+          "sign_agreement": 0.5176690946930281,
+          "spearman": 0.20896467040980593
+        },
+        "val": {
+          "descriptive_noise_mse": 0.24232382212003625,
+          "n_both_nonzero": 4174,
+          "n_both_zero": 0,
+          "n_complete_genes": 4195,
+          "n_exactly_one_zero": 21,
+          "n_incomplete_genes": 613,
+          "n_partition_genes": 4808,
+          "nonzero_sign_agreement": 0.5098227120268328,
+          "pearson": 0.2778446112299053,
+          "replicate_1_minus_2_mean": -0.19089018281945627,
+          "replicate_disagreement_mae": 0.5112864031788009,
+          "replicate_disagreement_mse": 0.4846476442400725,
+          "sign_agreement": 0.5072705601907033,
+          "spearman": 0.20933837752233453
+        }
+      }
+    }
+  },
+  "definitions": {
+    "baseline_evaluation": "MSE/MAE/R2 on complete validation-gene mean targets only",
+    "baseline_fit": "one arithmetic mean of complete training-gene targets per condition",
+    "descriptive_noise_mse": "replicate_disagreement_mse / 2, equal to average per-gene ddof=1 variance of two deltas; descriptive, includes systematic disagreement, not SE, CI, variance of the mean target, or independent-gene variance",
+    "empty_masks": "counts zero, metrics null; no fit or fallback to validation",
+    "mask": "BOTH biological-replicate deltas observed and finite; no imputation",
+    "nonzero_sign_agreement": "same sign fraction restricted to both deltas nonzero",
+    "pearson": "centered correlation across complete genes; null if <2 genes or constant",
+    "r2": "1 - SSE/SST, SST centered on validation mean for scoring only; null if <2 or constant",
+    "relative_mse_reduction_vs_zero": "1 - train_mean_MSE/zero_MSE; not centered R2; null if zero_MSE=0",
+    "replicate_disagreement_mse": "mean_gene((delta_1 - delta_2)^2)",
+    "sign_agreement": "fraction with identical np.sign; exact zero is a third state",
+    "spearman": "Pearson of average ranks with exact ties; same undefined policy",
+    "target": "arithmetic mean of the two batch-matched log2(CPM+1) differences",
+    "units": "delta/MAE: log2(CPM+1) difference; MSE/variance: squared delta units"
+  },
+  "implementation": {
+    "file": "audit_rice_replicates.py",
+    "numpy_version": "2.4.6",
+    "sha256": "245a46cd9a79cc582cdfda85b6716e32ccdbbc2beabd3cd9552422dba9526ec3"
+  },
+  "input_audit": {
+    "aligned_gene_rows": 32579,
+    "cross_split_overlap_counts": {
+      "dna_rc_sha256s": 0,
+      "family_ids": 0,
+      "gene_key": 0,
+      "protein_sha256s": 0
+    },
+    "frozen_gene_order_verified": true,
+    "functional_labels_active": 0,
+    "gene_counts": {
+      "train": 27771,
+      "val": 4808
+    },
+    "genes_without_existing_family": 30950,
+    "input_hashes_verified": true,
+    "partition_reassignment": false,
+    "summary_masks_and_values_verified": true,
+    "test_genes": 0
+  },
+  "inputs": {
+    "contrasts": {
+      "file": "contrasts.npz",
+      "sha256": "170bd96b4848a86951b8ae2db3a42e9b7ab6b857bf829f0dc2ce1b25c7b9cc9a"
+    },
+    "genes": {
+      "file": "genes.jsonl",
+      "sha256": "7f99fd54bfc5e11610e5cb25df849fa03d1ae9d8557e5f7da013ffcfbd26b01f"
+    },
+    "mapping_report": {
+      "file": "phytoadapt_rice_mapping.json",
+      "sha256": "7fc46294b1506e62175b2d414d7f3416deab2c930ec985f30daa1f24f0f538a3"
+    }
+  },
+  "pairs": [
+    [
+      {
+        "batch": "1",
+        "condition": "mild_drought",
+        "control_index": 0,
+        "control_nuclei": 12682,
+        "control_sample": "GSM9373072",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "treatment_index": 3,
+        "treatment_nuclei": 13889,
+        "treatment_sample": "GSM9373075"
+      },
+      {
+        "batch": "2",
+        "condition": "mild_drought",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "treatment_index": 4,
+        "treatment_nuclei": 10609,
+        "treatment_sample": "GSM9373076"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "moderate_drought",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "treatment_index": 5,
+        "treatment_nuclei": 17991,
+        "treatment_sample": "GSM9373077"
+      },
+      {
+        "batch": "3",
+        "condition": "moderate_drought",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "treatment_index": 6,
+        "treatment_nuclei": 10917,
+        "treatment_sample": "GSM9373078"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "mild_salt",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "treatment_index": 7,
+        "treatment_nuclei": 11175,
+        "treatment_sample": "GSM9373079"
+      },
+      {
+        "batch": "3",
+        "condition": "mild_salt",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "treatment_index": 8,
+        "treatment_nuclei": 11864,
+        "treatment_sample": "GSM9373080"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "moderate_salt",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "treatment_index": 9,
+        "treatment_nuclei": 10824,
+        "treatment_sample": "GSM9373081"
+      },
+      {
+        "batch": "3",
+        "condition": "moderate_salt",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "treatment_index": 10,
+        "treatment_nuclei": 14215,
+        "treatment_sample": "GSM9373082"
+      }
+    ]
+  ],
+  "schema_version": 1,
+  "scope": {
+    "automatic_expansion_decision": false,
+    "biological_replicates_per_condition": 2,
+    "cell_intrinsic_claim": false,
+    "cell_type_annotations_available": false,
+    "confidence_intervals": false,
+    "controls_reused_across_conditions": true,
+    "deg_labels_created": 0,
+    "development_only": true,
+    "developmental_and_composition_confounded": true,
+    "external_performance_claim": false,
+    "family_completeness_established": false,
+    "functional_labels_created": 0,
+    "gene_bootstrap": false,
+    "gene_correlation_is_descriptive_not_biological_replicate_n": true,
+    "genotype": "Nipponbare",
+    "held_out_biological_samples": false,
+    "independent_conditions_claim": false,
+    "interpretation": "Descriptive consistency of whole-sample developing-leaf responses only. Genes share samples and controls; gene count is not biological-replicate n. Development, cell composition, and within-cell expression are not separated. This audit does not establish external prediction or an irreducible noise floor.",
+    "nuclei": 142567,
+    "p_values": false,
+    "samples": 11,
+    "strict_family_transfer_claim": false,
+    "test_evaluation": false,
+    "tissue": "Developing third leaf, ~6cm",
+    "tuned_models": 0,
+    "validation_unit": "frozen held-out genes in the same study and biological samples",
+    "whole_sample_pseudobulk": true
+  },
+  "status": "development_rice_replicate_diagnostic_complete"
+}

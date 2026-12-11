@@ -1,4 +1,10 @@
-# CropStressRank
+# PhytoAdaptFM
+
+**Research update, December 2026:** [PhytoAdaptFM](research/phytoadapt/README.md) is the new from-scratch plant adaptation model. It develops raw DNA/protein representations, condition-guided regulatory prediction and experimentally grounded functional transfer. Read the [detailed Chinese design](research/phytoadapt/README_ZH.md) and [measured status](research/phytoadapt/STATUS_ZH.md). No public-model weights are used by the new encoder, and new external functional performance has not yet been established.
+
+## CropStressRank Inference Release
+
+The existing `cropstressrank` package and weights remain unchanged for compatibility and comparison. The instructions below apply to that release, not the new research checkpoints.
 
 [![Tests](https://github.com/Qiu-Shizheng/CropStressRank/actions/workflows/tests.yml/badge.svg)](https://github.com/Qiu-Shizheng/CropStressRank/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)

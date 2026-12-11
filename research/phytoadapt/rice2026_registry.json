@@ -1,0 +1,440 @@
+{
+  "resources": [
+    {
+      "id": "rice2026_drought_salinity_leaf",
+      "doi": "10.1111/nph.71378",
+      "role": "replicate_resolved_raw_gene_counts_not_functional_labels",
+      "license": "public GEO; redistribution terms require verification",
+      "files": [
+        {
+          "name": "GSM9373072_Well.Watered.Rep1.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373072_Well.Watered.Rep1.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373072_Well.Watered.Rep1.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373073_Well.Watered.Rep2.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373073_Well.Watered.Rep2.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373073_Well.Watered.Rep2.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373074_Well.Watered.Rep3.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373074_Well.Watered.Rep3.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373074_Well.Watered.Rep3.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373075_Mild.Drought.Rep1.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373075_Mild.Drought.Rep1.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373075_Mild.Drought.Rep1.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373076_Mild.Drought.Rep2.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373076_Mild.Drought.Rep2.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373076_Mild.Drought.Rep2.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373077_Moderate.Drought.Rep1.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373077_Moderate.Drought.Rep1.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373077_Moderate.Drought.Rep1.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373078_Moderate.Drought.Rep2.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373078_Moderate.Drought.Rep2.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373078_Moderate.Drought.Rep2.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373079_Mild.Salinity.Rep1.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373079_Mild.Salinity.Rep1.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373079_Mild.Salinity.Rep1.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373080_Mild.Salinity.Rep2.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373080_Mild.Salinity.Rep2.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373080_Mild.Salinity.Rep2.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373081_Moderate.Salinity.Rep1.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373081_Moderate.Salinity.Rep1.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373081_Moderate.Salinity.Rep1.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.matrix.mtx.gz"
+        },
+        {
+          "name": "GSM9373082_Moderate.Salinity.Rep2.barcodes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.barcodes.tsv.gz"
+        },
+        {
+          "name": "GSM9373082_Moderate.Salinity.Rep2.genes.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.genes.tsv.gz"
+        },
+        {
+          "name": "GSM9373082_Moderate.Salinity.Rep2.matrix.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.matrix.mtx.gz"
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "accession": "GSM9373072",
+      "title": "Rice leaf, well-watered, rep 1",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Well-watered; 3 g water / g soil",
+        "batch: 1"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373072/suppl/GSM9373072_Well.Watered.Rep1.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373073",
+      "title": "Rice leaf, well-watered, rep 2",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Well-watered; 3 g water / g soil",
+        "batch: 2"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373073/suppl/GSM9373073_Well.Watered.Rep2.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373074",
+      "title": "Rice leaf, well-watered, rep 3",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Well-watered; 3 g water / g soil",
+        "batch: 3"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373074/suppl/GSM9373074_Well.Watered.Rep3.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373075",
+      "title": "Rice leaf, mild drought, rep 1",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Mild drought; 1.5 g water / g soil",
+        "batch: 1"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373075/suppl/GSM9373075_Mild.Drought.Rep1.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373076",
+      "title": "Rice leaf, mild drought, rep 2",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Mild drought; 1.5 g water / g soil",
+        "batch: 2"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373076/suppl/GSM9373076_Mild.Drought.Rep2.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373077",
+      "title": "Rice leaf, moderate drought, rep 1",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Moderate drought; 1 g water / g soil",
+        "batch: 2"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373077/suppl/GSM9373077_Moderate.Drought.Rep1.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373078",
+      "title": "Rice leaf, moderate drought, rep 2",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Moderate drought; 1 g water / g soil",
+        "batch: 3"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373078/suppl/GSM9373078_Moderate.Drought.Rep2.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373079",
+      "title": "Rice leaf, mild salinity, rep 1",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Mild salinity; 3 g 100 mM NaCl / g soil",
+        "batch: 2"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373079/suppl/GSM9373079_Mild.Salinity.Rep1.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373080",
+      "title": "Rice leaf, mild salinity, rep 2",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Mild salinity; 3 g 100 mM NaCl / g soil",
+        "batch: 3"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373080/suppl/GSM9373080_Mild.Salinity.Rep2.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373081",
+      "title": "Rice leaf, moderate salinity, rep 1",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "batch: 2"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373081/suppl/GSM9373081_Moderate.Salinity.Rep1.matrix.mtx.gz"
+      ]
+    },
+    {
+      "accession": "GSM9373082",
+      "title": "Rice leaf, moderate salinity, rep 2",
+      "characteristics": [
+        "tissue: Developing third leaf, ~6cm",
+        "cultivar: Nipponbare",
+        "treatment: Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "batch: 3"
+      ],
+      "processing": [
+        "Raw reads were pseudoaligned to the IRGSP1.0 transcriptome (Kawahara et al., 2013) and quantified with scKB (Hsu et al., 2022).",
+        "High-quality nuclei were selected with COPILOT (Hsu et al., 2022; minimum 600 UMIs per nucleus) and doublets were removed with DoubletFinder (McGinnis et al., 2019).",
+        "Nuclear transcriptomes were loaded into separate Seurat objects with Seurat v5.1.0 (Hao et al., 2024) and counts were normalized and scaled (5000 most variable features).",
+        "Nuclei with >10% chloroplast reads were removed. All rRNA, all organellar genes, and nuclear genes with fewer than 100 counts across all nuclei were removed for downstream analyses.",
+        "To integrate the samples, integration anchors across all libraries were identified and projected with RPCA (reciprocal principal component analysis) with Seurat's IntegrateLayers().",
+        "Nuclei were clustered and manually annotated with tissue systems and cell types (metadata columns TissueSystem and CellAnnotation).",
+        "Assembly: IRGSP1.0",
+        "Supplementary files format and content: OsLeafStressIntegrated.rds: Fully processed, integrated, and annotated dataset (Seurat v5 R object).",
+        "Supplementary files format and content: Gene counts output from COPILOT (Hsu et al., 2022); contains filtered, high-quality cells with doublets removed. Sparse matrices in Market Exchange (MEX) format, consisting of gzipped tsv files of barcodes and genes, and gzipped matrix files."
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.barcodes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.genes.tsv.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9373nnn/GSM9373082/suppl/GSM9373082_Moderate.Salinity.Rep2.matrix.mtx.gz"
+      ]
+    }
+  ],
+  "admitted": false,
+  "admission_requirements": [
+    "integer_matrix_dimensions",
+    "gene_reference_alignment",
+    "replicate_and_batch_matching",
+    "cell_type_annotation_for_cell_intrinsic_claims",
+    "train_only_normalization_and_source_split"
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "acquired_data_metadata_files": 31,
+  "acquired_model_files": 11,
+  "not_acquired_files": 2,
+  "artifacts": [
+    {
+      "resource": "arabidopsis2025_complete_screen",
+      "file": "Archive.zip",
+      "admitted_to_production_training": false,
+      "status": "not_acquired",
+      "errors": [
+        "HTTPError: HTTP Error 401: Unauthorized",
+        "HTTPError: HTTP Error 403: Forbidden",
+        "URLError: <urlopen error Tunnel connection failed: 403 Access violation>"
+      ]
+    },
+    {
+      "resource": "arabidopsis2025_complete_screen",
+      "file": "README.md",
+      "admitted_to_production_training": false,
+      "status": "not_acquired",
+      "errors": [
+        "HTTPError: HTTP Error 401: Unauthorized",
+        "HTTPError: HTTP Error 403: Forbidden",
+        "URLError: <urlopen error Tunnel connection failed: 403 Access violation>"
+      ]
+    },
+    {
+      "resource": "arabidopsis2025_complete_screen",
+      "file": "files.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 1468,
+      "sha256": "1e72b2ab38b46ea1626c27221b8616cb469408411e0f2df3063ceca9f48958ba",
+      "kind": "public"
+    },
+    {
+      "resource": "arabidopsis2025_complete_screen",
+      "file": "record.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 3742,
+      "sha256": "b9b60790b5adc78a1012c2aee19777c60e078cfa59577057c336e4dbe296b3ba",
+      "kind": "public"
+    },
+    {
+      "resource": "funricegenes",
+      "file": "geneInfo.table.txt",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 168335,
+      "sha256": "42780812a525bb97dc6a7e5d231b3c1052326297bdc40dd5c80d79b72648b5b3",
+      "kind": "public"
+    },
+    {
+      "resource": "go2026",
+      "file": "ARATH.gaf.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 5967385,
+      "sha256": "c98b5aef97ee2d5bb05d37729ea6f782e8d80c59fbee8c6045d5087d87ffd0e7",
+      "kind": "public"
+    },
+    {
+      "resource": "go2026",
+      "file": "MAIZE.gaf.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 3182206,
+      "sha256": "094738e2751119541424350d45d31b5f346f4789b8f037deecb0af5ffc33567e",
+      "kind": "public"
+    },
+    {
+      "resource": "go2026",
+      "file": "ORYSJ.gaf.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 3384153,
+      "sha256": "4c69ea6694e35fe5a67dc9aece5fe706ecda06fa2cf51d10ec1e6e38798da7b7",
+      "kind": "public"
+    },
+    {
+      "resource": "maize2025_drought_pangenome",
+      "file": "source_data.xlsx",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 206696,
+      "sha256": "1b18822e787d1f90a9f8f7c963ee0ac4d43dfaf7b2120b9a86e33fda9e2b43e4",
+      "kind": "public"
+    },
+    {
+      "resource": "nature2026_extremophile_field",
+      "file": "field_traits.zip",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 914020,
+      "sha256": "21371413a0034aa71d05c665067231a3839bcae0f79aa632bcf60c8ecf93aa26",
+      "kind": "public"
+    },
+    {
+      "resource": "nature2026_extremophile_field",
+      "file": "rice_maize.xlsx",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 37078,
+      "sha256": "e33043e5cfc36b58d8becaf3d6023d4e4cc95ecb7bac704ebf9da448cda82d40",
+      "kind": "public"
+    },
+    {
+      "resource": "pasrga2025",
+      "file": "Dataset.csv",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 4757436,
+      "sha256": "20fe691510b2c209d48073617f97d7f76b1da5da02f4f096808a06448668d616",
+      "kind": "public"
+    },
+    {
+      "resource": "pasrga2025",
+      "file": "record.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 5493,
+      "sha256": "026d1ed0b1a43ddc439c7f892a323d0c27cad4d0a1476bd95f5e3409b2f4379a",
+      "kind": "public"
+    },
+    {
+      "resource": "pasrga_drought",
+      "file": "drought_0.9986.pth",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 326463438,
+      "sha256": "2a7865136720c423d8f241781dfa431980db55b44897cdb7a7360f311a158618",
+      "kind": "models"
+    },
+    {
+      "resource": "pasrga_drought",
+      "file": "inference.py",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 5439,
+      "sha256": "98e616f0f19c34ef9d7a1578255641e3798045dedc29f7d8f865c77142071085",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "README.md",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 43,
+      "sha256": "06c54a0ee5d09f6ae2f32431c263974062af4998047d886215d84e73cc9cdd27",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "config.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 1338,
+      "sha256": "12bef3cbb6412d07323c3961e704a93053471737c837779ca929a7448dcdab6c",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "configuration_caduceus.py",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 1964,
+      "sha256": "f6d9785a13b3f62eef8d0911954d69cf2e60ac26e83ddc3975f8710c7d6864f9",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "modeling_caduceus.py",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 30154,
+      "sha256": "dad451b0e6a3bccf04d7b7a3ce9bbe749e74fdd37ffea0530afd7dae141f3750",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "modeling_rcps.py",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 10863,
+      "sha256": "34f35f032f65a8b658f95c40ab4d1473f1859c59908e2516791b65426ec5e0d0",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "pytorch_model.bin",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 704068862,
+      "sha256": "31b75bed32318361db9dc6ccb1550b834df5361a594116af793ba3303069b81f",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "special_tokens_map.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 419,
+      "sha256": "861c50dcd75107ba291017c96a1ef74ba76c9478396e521bae87e75421a6be5e",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "tokenizer.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 1145,
+      "sha256": "e8f67402242ca236f8ed4fd64abfac4c50d64bf37674dced9fb1c10deaabab32",
+      "kind": "models"
+    },
+    {
+      "resource": "plantcad2_small",
+      "file": "tokenizer_config.json",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 785,
+      "sha256": "01eeb90e579abdeea46054c842690778cacf679c52c5a7d049e83ea8cf579d02",
+      "kind": "models"
+    },
+    {
+      "resource": "potato2024_parakletos",
+      "file": "source_data.xlsx",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 2894917,
+      "sha256": "7daca2bf6eabc2927496a7c75dbddaefe029dabc1c77753c2bc0c6b59191974b",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "GSE252040_family.soft.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 3087,
+      "sha256": "a8e0b041d40dac3ae9f8f8f7f3262761cfb7d4459f795770ba49866ea413a353",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "author_README.md",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 641,
+      "sha256": "7a62fb768f47473f8a5ae8f6b044f33d75640241ecec4de98b77293b4d612156",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "author_build_coverage_data.R",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 546,
+      "sha256": "8e217e8dce65a894da2be68958753de20f27106c03ef8370eb6b18cb960a01b3",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "author_code.zip",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 292512,
+      "sha256": "ea5a23e28b4aa43b8356da3fa17994eded0d66caf088812fb2bdb0e8080d9938",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "author_plot_all_figures.R",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 457797,
+      "sha256": "cfec7ef4b77a900d9caa3848a0b82242494cb51527e7707ca7b1a57b09b0cdf6",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "rice_ACR_celltype_CPM.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 109199077,
+      "sha256": "35f59058ede33a86b05820f749ebdd0c5664307d7feeac1b258535fd92740c6d",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "rice_celltype_specific_ACRs.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 1436287,
+      "sha256": "db9cf788a67c32bdccbbdfec6a3dd6fac2916b4986065a39404aee317a41f564",
+      "kind": "public"
+    },
+    {
+      "resource": "rice2025_pk1",
+      "file": "source_data.xlsx",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 10298195,
+      "sha256": "4953aba9c997d23d53d4efd495154c65f233aa6bc3c3292ff93eda3236f1b959",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "GSE270392_family.soft.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 10697,
+      "sha256": "19798d2119d8004afa023014ad0581fd5f3b6c3a42ab51f4b278259207e42826",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "cotyledon_ACR_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 8672153,
+      "sha256": "b8430976ab6dfff9015a06ff66c7f5266b50307ea65d278db7313b63bf44c99c",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "cotyledon_gene_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 813477,
+      "sha256": "90e613be2910a18079cae6abb7b1eb3932f41ff6924ac1ccf7878c6923d4d855",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "hypocotyl_ACR_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 8332961,
+      "sha256": "01b0e4399c8a8350fc10e76e6a2df32e9145465cb0ef6a2fc0f39a45bea59e48",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "hypocotyl_gene_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 604979,
+      "sha256": "4a260788a3b93e55752e8f6604cc4d38a1992b7df30f4e0749e2e3328640d68e",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "nodule_ACR_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 6152489,
+      "sha256": "1dd8512e1dd2c28a9c8bb73d90e0e72fa020ecff3d273ee5d705227ec3465174",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "nodule_gene_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 463059,
+      "sha256": "d30b657001acc4aa7012be2784eea7b6d1a6b969e17c423a55904ed89813b9f0",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "root_ACR_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 8811320,
+      "sha256": "30111545b0283b8c53ac1104fb2eb3e8af5903c837bae69855f43638e7b98989",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "root_gene_counts.txt.gz",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 368482,
+      "sha256": "dac44ee6533ed57fcf6b97bae82e748bc03694dd7d96113ee56ce59ecf8cd23b",
+      "kind": "public"
+    },
+    {
+      "resource": "soybean2025_gmnpf75",
+      "file": "figure6_source.zip",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 3896431,
+      "sha256": "d9233f22a4731efffdcf721182ab8e4feba4ec9617fa5d62429233ac499e3414",
+      "kind": "public"
+    },
+    {
+      "resource": "wheat2025_tadt1",
+      "file": "source_data.xlsx",
+      "admitted_to_production_training": false,
+      "status": "acquired_hash_verified",
+      "bytes": 13854437,
+      "sha256": "09ac0bc6f613b2ebd57a598e3e800ae34c6cb315f7af90039b78d597089ac42c",
+      "kind": "public"
+    }
+  ],
+  "scratch_engineering": {
+    "manifest": {
+      "model": "CropStressRank research representation",
+      "config": {
+        "max_bp": 2048,
+        "patch_bp": 16,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "protein_dim": 2560,
+        "context_dim": 16,
+        "dropout": 0.1,
+        "n_stresses": 6
+      },
+      "development_only": true,
+      "records_sha256": "f1fa16db300f86bb7a521f07ff11ee4d47c5878f4ea551fd5322cdbe06a0045e",
+      "train_records": 1024,
+      "val_records": 256,
+      "train_species": [
+        "arabidopsis",
+        "foxtail_millet",
+        "rice",
+        "sorghum",
+        "switchgrass",
+        "wheat"
+      ],
+      "partition_audit": {
+        "passed": true,
+        "counts": {
+          "train": 21266,
+          "val": 3630
+        },
+        "issues": [],
+        "cross_split_counts": {
+          "gene_key": 0,
+          "sequence_hash": 0,
+          "family_id": 0
+        },
+        "missing_family_count": 19280,
+        "strict_family": false
+      },
+      "parameters": 1122882,
+      "trained_tasks": [
+        "masked_nucleotide_reconstruction",
+        "masked_protein_reconstruction"
+      ],
+      "untrained_heads": [
+        "functional",
+        "stress",
+        "response",
+        "expression",
+        "accessibility",
+        "intervention"
+      ],
+      "functional_performance": null,
+      "seed": 42,
+      "epochs_requested": 3,
+      "hardware": "NVIDIA H20-3e",
+      "torch": "2.6.0+cu124",
+      "completed_epochs": 3,
+      "best_validation_loss": 1.486337656683526,
+      "elapsed_seconds": 3.438191371038556,
+      "peak_allocated_gib": 0.12721920013427734,
+      "status": "development_pretraining_complete"
+    },
+    "history": [
+      {
+        "epoch": "1",
+        "train_base_loss": "1.4283143758672328",
+        "train_base_accuracy": "0.2736259669121729",
+        "train_protein_mse": "1.24075970509473",
+        "train_masked_bases": "270190",
+        "train_masked_proteins": "85",
+        "val_base_loss": "1.387444621265982",
+        "val_base_accuracy": "0.28257972541605975",
+        "val_protein_mse": "1.130707699911935",
+        "val_masked_bases": "64534",
+        "val_masked_proteins": "35",
+        "selection_loss": "1.5005153912571754",
+        "learning_rate": "0.00014797687861271676"
+      },
+      {
+        "epoch": "2",
+        "train_base_loss": "1.382928379693535",
+        "train_base_accuracy": "0.28765871150864286",
+        "train_protein_mse": "1.0536770431200664",
+        "train_masked_bases": "270223",
+        "train_masked_proteins": "75",
+        "val_base_loss": "1.3814280272069543",
+        "val_base_accuracy": "0.28651563516905815",
+        "val_protein_mse": "1.070402067048209",
+        "val_masked_bases": "64534",
+        "val_masked_proteins": "35",
+        "selection_loss": "1.4884682339117752",
+        "learning_rate": "7.398843930635838e-05"
+      },
+      {
+        "epoch": "3",
+        "train_base_loss": "1.3787826977681654",
+        "train_base_accuracy": "0.2920736775984443",
+        "train_protein_mse": "1.1084044787444567",
+        "train_masked_bases": "265861",
+        "train_masked_proteins": "76",
+        "val_base_loss": "1.3805552821993277",
+        "val_base_accuracy": "0.28880899990702574",
+        "val_protein_mse": "1.0578237448419843",
+        "val_masked_bases": "64534",
+        "val_masked_proteins": "35",
+        "selection_loss": "1.486337656683526",
+        "learning_rate": "1e-05"
+      }
+    ],
+    "not_comparable_with_other_engineering_run": true
+  },
+  "backbone_integration_engineering": {
+    "manifest": {
+      "model": "CropStressRank research representation",
+      "config": {
+        "max_bp": 2048,
+        "patch_bp": 16,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "protein_dim": 2560,
+        "context_dim": 16,
+        "dropout": 0.1,
+        "n_stresses": 6,
+        "dna_feature_dim": 1536
+      },
+      "development_only": true,
+      "records_sha256": "f1fa16db300f86bb7a521f07ff11ee4d47c5878f4ea551fd5322cdbe06a0045e",
+      "train_records": 4,
+      "val_records": 2,
+      "train_species": [
+        "foxtail_millet",
+        "rice",
+        "sorghum"
+      ],
+      "partition_audit": {
+        "passed": true,
+        "counts": {
+          "train": 21266,
+          "val": 3630
+        },
+        "issues": [],
+        "cross_split_counts": {
+          "gene_key": 0,
+          "sequence_hash": 0,
+          "family_id": 0
+        },
+        "missing_family_count": 19280,
+        "strict_family": false
+      },
+      "parameters": 4235730,
+      "trained_tasks": [
+        "masked_nucleotide_reconstruction",
+        "masked_protein_reconstruction"
+      ],
+      "untrained_heads": [
+        "functional",
+        "stress",
+        "response",
+        "expression",
+        "accessibility",
+        "intervention"
+      ],
+      "functional_performance": null,
+      "seed": 42,
+      "epochs_requested": 2,
+      "hardware": "NVIDIA H20-3e",
+      "torch": "2.6.0+cu124",
+      "dna_encoder": "frozen_PlantCAD2_S",
+      "backbone_parameters": 175974528,
+      "backbone_manifest_sha256": "2da8f96b7ca4286c558ed1fae001b134ab5021ca28b47944ce8d49d78eac0d34",
+      "backbone_adapted": false,
+      "completed_epochs": 2,
+      "best_validation_loss": 1.5162289142608643,
+      "elapsed_seconds": 10.92861985322088,
+      "peak_allocated_gib": 1.0881495475769043,
+      "status": "development_pretraining_complete"
+    },
+    "history": [
+      {
+        "epoch": "1",
+        "train_base_loss": "1.5017382992973811",
+        "train_base_accuracy": "0.24367088607594936",
+        "train_protein_mse": "0.3373977839946747",
+        "train_masked_bases": "1264",
+        "train_masked_proteins": "2",
+        "val_base_loss": "1.5174882411956787",
+        "val_base_accuracy": "0.298828125",
+        "val_protein_mse": "",
+        "val_masked_bases": "512",
+        "val_masked_proteins": "0",
+        "selection_loss": "1.5174882411956787",
+        "learning_rate": "0.00013333333333333334"
+      },
+      {
+        "epoch": "2",
+        "train_base_loss": "1.5252270698547363",
+        "train_base_accuracy": "0.2314453125",
+        "train_protein_mse": "",
+        "train_masked_bases": "1024",
+        "train_masked_proteins": "0",
+        "val_base_loss": "1.5162289142608643",
+        "val_base_accuracy": "0.302734375",
+        "val_protein_mse": "",
+        "val_masked_bases": "512",
+        "val_masked_proteins": "0",
+        "selection_loss": "1.5162289142608643",
+        "learning_rate": "1e-05"
+      }
+    ],
+    "not_comparable_with_other_engineering_run": true
+  },
+  "backbone_embedding_verification": {
+    "model": "PlantCAD2-Small-l24-d0768",
+    "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+    "records": 5,
+    "maximum_bp": 2048,
+    "embedding_shape": [
+      5,
+      3072
+    ],
+    "pooling": "mean and maximum of all returned contextual channels without RC-channel folding",
+    "checkpoint_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [
+        "lm_head.complement_map",
+        "lm_head.lm_head.weight"
+      ],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "elapsed_seconds": 103.91078887321055,
+    "peak_allocated_gib": 1.0482630729675293,
+    "scope": "offline_embedding_verification_no_downstream_performance_claim",
+    "all_finite": true,
+    "output_sha256": "c53ce26e63559677ebcd9a185f2fc8cba85b9f89dda24cfe7c25b25b802adba4"
+  },
+  "tests": {
+    "tests": "26",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "75.195"
+  },
+  "new_functional_external_performance": null,
+  "current_phase": "development_and_dataset_audit",
+  "complete_foundation_model_training": false
+}

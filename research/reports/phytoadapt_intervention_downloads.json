@@ -1,0 +1,54 @@
+[
+  {
+    "resource": "plant2024_sequence_interventions",
+    "file": "supplementary_tables.xlsx",
+    "url": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41588-024-01907-3/MediaObjects/41588_2024_1907_MOESM4_ESM.xlsx",
+    "doi": "10.1038/s41588-024-01907-3",
+    "role": "measured_sequence_reporter_and_edited_fragment_activity",
+    "license": "article CC BY 4.0; retain source attribution and inspect dataset terms",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:06:14.785842+00:00",
+    "status": "failed",
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "resource": "rice2017_hkt_alleles",
+    "file": "phenotypes.xlsx",
+    "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006823.s025",
+    "doi": "10.1371/journal.pgen.1006823",
+    "role": "ion_partition_phenotypes_and_allele_experiments_not_generic_stress_labels",
+    "license": "CC BY",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:06:14.791250+00:00",
+    "final_url": "https://plos-corpus-prod.storage.googleapis.com/10.1371/journal.pgen.1006823/2/pgen.1006823.s025.xlsx",
+    "status": "downloaded_validated",
+    "bytes": 126717,
+    "sha256": "3bc12ff2a971f9cb796c26fde176068963bd78a25b0b3afc5d2f58eecfe17817"
+  },
+  {
+    "resource": "rice2017_hkt_alleles",
+    "file": "variants.xlsx",
+    "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006823.s028",
+    "doi": "10.1371/journal.pgen.1006823",
+    "role": "ion_partition_phenotypes_and_allele_experiments_not_generic_stress_labels",
+    "license": "CC BY",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:06:17.958817+00:00",
+    "final_url": "https://plos-corpus-prod.storage.googleapis.com/10.1371/journal.pgen.1006823/2/pgen.1006823.s028.xlsx",
+    "status": "downloaded_validated",
+    "bytes": 47487,
+    "sha256": "9157d09ca4d791cd1bdc0e3c194361121fc327a1a82756832399a4a5fba02eea"
+  },
+  {
+    "resource": "phytoexpr2024",
+    "file": "figshare_record.json",
+    "url": "https://api.figshare.com/v2/articles/24417085/versions/1",
+    "doi": "10.1073/pnas.2319811121",
+    "role": "multispecies_sequence_expression_and_reporter_candidate",
+    "license": "verify Figshare dataset license; article CC BY-NC-ND 4.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:06:14.787878+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+]

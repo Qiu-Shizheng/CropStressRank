@@ -1,0 +1,7 @@
+model,comparator,target,metric,estimate,ci_low,ci_high,n_genes,n_variants,bootstrap_replicates,seed,ci_level
+PhytoAdaptFM_pretrained,Exact 4-mer Ridge,delta_35S,mse_difference,0.019770345126880726,-0.02474770504263115,0.05953675854430883,143,716,2000,42,0.95
+PhytoAdaptFM_pretrained,Exact 4-mer Ridge,delta_pTRP1,mse_difference,0.04682705732752868,-0.006104702810609393,0.10962026357303932,143,716,2000,42,0.95
+PhytoAdaptFM_pretrained,GATC motif Ridge,delta_35S,mse_difference,0.04924307814393169,0.010072568530910516,0.09092544191321773,143,716,2000,42,0.95
+PhytoAdaptFM_pretrained,GATC motif Ridge,delta_pTRP1,mse_difference,0.08554109266566659,0.032728095356985135,0.14793972199481759,143,716,2000,42,0.95
+PhytoAdaptFM_pretrained,PhytoAdaptFM_from_scratch,delta_35S,mse_difference,0.009214134854929747,-0.02370468675407899,0.037372272599471346,143,716,2000,42,0.95
+PhytoAdaptFM_pretrained,PhytoAdaptFM_from_scratch,delta_pTRP1,mse_difference,0.021139362614615347,-0.03345498982866402,0.06093264696190169,143,716,2000,42,0.95

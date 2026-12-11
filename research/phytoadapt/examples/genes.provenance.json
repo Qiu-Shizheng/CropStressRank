@@ -1,0 +1,11 @@
+{
+  "task": "representation_interface_test_only",
+  "records": 5,
+  "functional_benchmark": false,
+  "sources": {
+    "example_genes.csv": "f814c5a9533e222948f7e9f83f51492384ed261f8795307167f4a808a5f135da",
+    "example_proteins.fasta": "935e69494ca9f1d9f5443772c2d162d61685edca25215a32de286ba2e56e040d"
+  },
+  "attribution": "Existing public release example_metadata.csv; no new experimental labels created",
+  "public_model_embeddings_read": false
+}

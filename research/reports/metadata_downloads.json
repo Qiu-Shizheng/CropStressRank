@@ -1,0 +1,78 @@
+[
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "GSE252040_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/soft/GSE252040_family.soft.gz",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.856324+00:00",
+    "status": "downloaded_validated",
+    "bytes": 3087,
+    "sha256": "a8e0b041d40dac3ae9f8f8f7f3262761cfb7d4459f795770ba49866ea413a353"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "record.json",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.qrfj6q5s4",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.863049+00:00",
+    "status": "downloaded_validated",
+    "bytes": 3742,
+    "sha256": "b9b60790b5adc78a1012c2aee19777c60e078cfa59577057c336e4dbe296b3ba"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "files.json",
+    "url": "https://datadryad.org/api/v2/versions/400541/files",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.867807+00:00",
+    "status": "downloaded_validated",
+    "bytes": 1468,
+    "sha256": "1e72b2ab38b46ea1626c27221b8616cb469408411e0f2df3063ceca9f48958ba"
+  },
+  {
+    "resource": "soybean2025_cell_atlas",
+    "file": "GSE270392_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270392/soft/GSE270392_family.soft.gz",
+    "doi": "10.1016/j.cell.2024.10.050",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.856636+00:00",
+    "status": "downloaded_validated",
+    "bytes": 10697,
+    "sha256": "19798d2119d8004afa023014ad0581fd5f3b6c3a42ab51f4b278259207e42826"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "README.md",
+    "url": "https://datadryad.org/api/v2/files/4397732/download",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.902388+00:00",
+    "status": "failed",
+    "error": "URLError: <urlopen error Tunnel connection failed: 403 Access violation>"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "Archive.zip",
+    "url": "https://datadryad.org/api/v2/files/4397729/download",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:04:51.872440+00:00",
+    "status": "failed",
+    "error": "URLError: <urlopen error Tunnel connection failed: 403 Access violation>"
+  }
+]

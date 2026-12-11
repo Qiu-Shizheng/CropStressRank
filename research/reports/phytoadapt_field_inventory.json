@@ -1,0 +1,1324 @@
+{
+  "archive": "epicon-3-year-transcriptome-v1.0.tar.gz",
+  "compressed_bytes": 1616754220,
+  "members": [
+    {
+      "name": "epicon-3-year-transcriptome-v1.0",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/.gitignore",
+      "bytes": 81,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README.html",
+      "bytes": 1450893,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README.md",
+      "bytes": 7299,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "text_preview": "Manuscript Figures\n================\n2024-12-04\n\n# 3-Year EPICON Transcriptome Analysis Figures\n\nThis Targets pipeline generates figures for our analysis of 3 years of\nEPICON transcriptome data.\n\nTo get this to work, you will first need to download genome assembly and\nannotation data from Phytozome for all of the genomes used.\n\nBTx623 (Reference) v3.1.1: \\* Sbicolor_454_v3.0.1.fa.gz \\*\nSbicolor_454_v3.1.1.gene.gff3.gz \\*\nSbicolor_454_v3.1.1.protein_primaryTranscriptOnly.fa.gz\n\nBTx642 v1.1: \\* SbicolorBTx642_564_v1.0.fa.gz \\*\nSbicolorBTx642_564_v1.1.gene.gff3.gz \\*\nSbicolorBTx642_564_v1.1.protein_primaryTranscriptOnly.fa.gz\n\nRTx430 v2.1: \\* SbicolorRTx430_552_v2.0.fa.gz \\*\nSbicolorRTx430_552_v2.1.gene.gff3.gz \\*\nSbicolorRTx430_552_v2.1.protein_primaryTranscriptOnly.fa.gz\n\nYou will need to reformat the Phytozome folder after downloading\nPhytozome \\|\u2013SbicolorBTx623 \\| \\|\u2013v3.1.1 \\| \\| \\|\u2013assembly \\| \\| \\|\n\\|\u2013Sbicolor_454_v3.0.1.fa.gz \\| \\| \\|\u2013annotation \\| \\| \\|\n\\|\u2013Sbicolor_454_v3.1.1.gene.gff3.gz \\| \\| \\|\n\\|\u2013Sbicolor_454_v3.1.1.protein_primaryTranscriptOnly.fa.gz\n\\|\u2013SbicolorBTx642 \\| \\|\u2013v1.1 \\| \\| \\|\u2013assembly \\| \\| \\|\n\\|\u2013SbicolorBTx642_564_v1.0.fa.gz \\| \\| \\|\u2013annotation \\| \\| \\|\n\\|\u2013SbicolorBTx642_564_v1.1.gene.gff3.gz \\| \\| \\|\n\\|\u2013SbicolorBTx642_564_v1.1.protein_primaryTranscriptOnly.fa.gz\n\\|\u2013SbicolorRTx430 \\| \\|\u2013v2.1 \\| \\| \\|\u2013assembly \\| \\| \\|\n\\|\u2013SbicolorRTx430_552_v2.0.fa.gz \\| \\| \\|\u2013annotation \\| \\| \\|\n\\|\u2013SbicolorRTx430_552_v2.1.gene.gff3.gz \\| \\| \\|\n\\|\u2013SbicolorRTx430_552_v2.1.protein_primaryTranscriptOnly.fa.gz\n\nYou can run the `src/reformat_phytozome_after_download.sh` scri"
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-1-1.png",
+      "bytes": 66472,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-10-1.png",
+      "bytes": 133753,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-11-1.png",
+      "bytes": 41685,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-11-2.png",
+      "bytes": 9755,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-11-3.png",
+      "bytes": 13072,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-11-4.png",
+      "bytes": 39423,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-11-5.png",
+      "bytes": 26142,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-12-1.png",
+      "bytes": 75129,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-12-2.png",
+      "bytes": 55532,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-2-1.png",
+      "bytes": 6078,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-2-2.png",
+      "bytes": 25840,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-2-3.png",
+      "bytes": 17593,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-3-1.png",
+      "bytes": 6853,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-3-2.png",
+      "bytes": 6928,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-4-1.png",
+      "bytes": 41665,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-4-2.png",
+      "bytes": 41105,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-4-3.png",
+      "bytes": 73520,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-4-4.png",
+      "bytes": 70038,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-5-1.png",
+      "bytes": 114633,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-6-1.png",
+      "bytes": 66538,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-7-1.png",
+      "bytes": 43790,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-1.png",
+      "bytes": 6617,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-2.png",
+      "bytes": 6654,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-3.png",
+      "bytes": 6812,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-4.png",
+      "bytes": 6823,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-5.png",
+      "bytes": 6675,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-6.png",
+      "bytes": 6703,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-7.png",
+      "bytes": 7003,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-8-8.png",
+      "bytes": 6759,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/README_files/figure-gfm/unnamed-chunk-9-1.png",
+      "bytes": 70118,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/_targets.R",
+      "bytes": 31781,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/GO_Categories.csv",
+      "bytes": 6579,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "GO.ID",
+        "Term",
+        "GO_Category"
+      ],
+      "header_columns": 3,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/amf_loci.csv",
+      "bytes": 4732,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Locus"
+      ],
+      "header_columns": 1,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/blast_fields.csv",
+      "bytes": 324,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "BLAST_Field",
+        "Name"
+      ],
+      "header_columns": 2,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/btx623_stg_coords.csv",
+      "bytes": 330,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Name",
+        "Chr",
+        "Start",
+        "End",
+        "Length"
+      ],
+      "header_columns": 5,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/color_scheme.csv",
+      "bytes": 391,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Term",
+        "Color"
+      ],
+      "header_columns": 2,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_raw_btx642.csv",
+      "bytes": 80797553,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "GeneID",
+        "BOCAS",
+        "BOCAT",
+        "BOCGT",
+        "BOCGU",
+        "BOPGC",
+        "BOPGG",
+        "BOCAZ",
+        "BOCBA",
+        "BOCBB",
+        "BOCBC",
+        "BOCHA",
+        "BOCHB",
+        "BOCHC",
+        "BOCHG",
+        "BOPGP",
+        "BOPGS",
+        "BOPGT",
+        "CCHPZ",
+        "BOCBP",
+        "BOCBS",
+        "BOCBU",
+        "BOCHS",
+        "BOCHT"
+      ],
+      "header_columns": 709,
+      "header_preview_limited": true
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_raw_rtx430.csv",
+      "bytes": 89503707,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "GeneID",
+        "GPBOY",
+        "GPBPC",
+        "GPBPO",
+        "GPBPP",
+        "GPBPT",
+        "GPBPX",
+        "GPBPY",
+        "GPBSB",
+        "GPBSC",
+        "GPBSG",
+        "GPBSN",
+        "GPBSS",
+        "GPBSW",
+        "GPBSX",
+        "GPBSY",
+        "GPBTA",
+        "GPBTH",
+        "GPBTP",
+        "GPBTT",
+        "GPBTX",
+        "GOCZU",
+        "GOGAG",
+        "GOCZZ"
+      ],
+      "header_columns": 801,
+      "header_preview_limited": true
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_table_gt_btx642.csv.bz2",
+      "bytes": 120932920,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_table_gt_rtx430.csv.bz2",
+      "bytes": 134381230,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_table_pg_btx642.csv.bz2",
+      "bytes": 111818568,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/counts_table_pg_rtx430.csv.bz2",
+      "bytes": 124711251,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/decats_genes_year123_bothgeno.csv",
+      "bytes": 8980329,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Locus",
+        "Direction",
+        "Tissue",
+        "Category",
+        "Genotype",
+        "Year",
+        "BTx642",
+        "n642",
+        "RTx430",
+        "n430",
+        "BTx623",
+        "n623",
+        "Relationship_430_vs_642",
+        "Relationship_642_vs_430",
+        "Relationship_430_vs_623",
+        "Relationship_642_vs_623",
+        "Relationship_orthogroup_vs_430",
+        "Relationship_orthogroup_vs_642",
+        "Relationship_orthogroup_vs_642_430",
+        "Relationship_1_1_1",
+        "Relationship_orthogroup_vs_623",
+        "Relationship_1_1_1_623",
+        "isOneToOne_430_642",
+        "isOneToOne_623"
+      ],
+      "header_columns": 59,
+      "header_preview_limited": true
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/detailed_de_data.csv.bz2",
+      "bytes": 73110531,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/epicon_agrodata.csv",
+      "bytes": 5114,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "plot",
+        "Cultivar",
+        "Irrigation",
+        "Irrigation2",
+        "year",
+        "rep",
+        "forageyield",
+        "grainyield",
+        "floweringdate",
+        "flowering DAP",
+        "height",
+        "1000wt"
+      ],
+      "header_columns": 12,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/gene_annotations.csv",
+      "bytes": 38134078,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "locusName",
+        "BTx642",
+        "n642",
+        "RTx430",
+        "n430",
+        "BTx623",
+        "n623",
+        "Relationship_430_vs_642",
+        "Relationship_642_vs_430",
+        "Relationship_430_vs_623",
+        "Relationship_642_vs_623",
+        "Relationship_orthogroup_vs_430",
+        "Relationship_orthogroup_vs_642",
+        "Relationship_orthogroup_vs_642_430",
+        "Relationship_1_1_1",
+        "Relationship_orthogroup_vs_623",
+        "Relationship_1_1_1_623",
+        "isOneToOne_430_642",
+        "isOneToOne_623",
+        "Pfam",
+        "Panther",
+        "ec",
+        "KOG",
+        "KO"
+      ],
+      "header_columns": 54,
+      "header_preview_limited": true
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/glyoxylate_cycle.csv",
+      "bytes": 293,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Locus",
+        "Gene",
+        "Category"
+      ],
+      "header_columns": 3,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/other_studies_gene_list.csv",
+      "bytes": 115722,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Gene",
+        "Study",
+        "LogFC",
+        "Direction",
+        "Tissue"
+      ],
+      "header_columns": 5,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/overall_de_data.csv.bz2",
+      "bytes": 26411470,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123/data/leafCounts.zip",
+      "bytes": 64673344,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 16604567,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123/data/rootCounts.zip",
+      "bytes": 70083781,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/BT642Year123/data/root_effect_sizes.tsv.zip",
+      "bytes": 18035785,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123/data/leafCounts.zip",
+      "bytes": 71200615,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 16770810,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123/data/rootCounts.zip",
+      "bytes": 78514690,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RT430Year123/data/root_effect_sizes.tsv.zip",
+      "bytes": 18706422,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear1",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear1/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear1/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 31924825,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear1/data/root_effect_sizes.tsv.zip",
+      "bytes": 35433345,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/gene_annotation_orthogroups.tsv",
+      "bytes": 21428921,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "locusName",
+        "BTx642",
+        "n642",
+        "RTx430",
+        "n430",
+        "BTx623",
+        "n623",
+        "Relationship_430_vs_642",
+        "Relationship_642_vs_430",
+        "Relationship_430_vs_623",
+        "Relationship_642_vs_623",
+        "Relationship_orthogroup_vs_430",
+        "Relationship_orthogroup_vs_642",
+        "Relationship_orthogroup_vs_642_430",
+        "Relationship_1_1_1",
+        "Relationship_orthogroup_vs_623",
+        "Relationship_1_1_1_623",
+        "isOneToOne_430_642",
+        "isOneToOne_623",
+        "Pfam",
+        "Panther",
+        "ec",
+        "KOG",
+        "KO"
+      ],
+      "header_columns": 53,
+      "header_preview_limited": true
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leafCounts.zip",
+      "bytes": 126090054,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leaf_Postflowering_DE_splitsplines.zip",
+      "bytes": 6444258,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leaf_Preflowering_DE_splitsplines.zip",
+      "bytes": 6632917,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 42593587,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leaf_meta.txt",
+      "bytes": 416233,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "text_preview": "\"Barcode\"\t\"libraryName\"\t\"Block\"\t\"Replicate\"\t\"Genotype\"\t\"Condition\"\t\"Sample.type\"\t\"Day\"\t\"Genotype.Sample.type\"\t\"CompleteTreatment\"\t\"Row\"\t\"Year\"\t\"Time.Point\"\t\"Date.Harvested\"\t\"Collected.By\"\t\"Collection.Time\"\t\"No.plants.pooled\"\t\"Notes\"\t\"Time.Factor\"\t\"mainExperiment\"\t\"Station\"\t\"Precip\"\t\"Air.max\"\t\"Air.min\"\t\"Air.avg\"\t\"Soil.max\"\t\"Soil.min\"\t\"Soil.avg\"\t\"Solar\"\t\"ETo\"\t\"RH.max\"\t\"RH.min\"\t\"BarcodeJGI\"\t\"isCorrectedBarcode\"\t\"SampleId\"\t\"rawReads\"\t\"filteredReads\"\t\"sampleName\"\t\"conditionNumber\"\t\"sequencerType\"\t\"runType\"\t\"fileUsed\"\t\"processed_as\"\t\"totalFragments\"\t\"mappedFragments\"\t\"assignedFragments\"\t\"unassignedAmbiguous\"\t\"unassignedNoFeatures\"\t\"unassignedSecondaryHits\"\t\"ratioStrandedness\"\t\"MappedRatio\"\t\"AssignedRatio\"\t\"Plate1\"\t\"Plate.Location\"\t\"Plate\"\t\"Genotype.Original\"\t\"Mislabeled\"\t\"badSamples\"\t\"questionableSamples\"\t\"CompleteSampleTreatment\"\n\"0615163L12\"\t\"BOCAU\"\t\"Block 12\"\t\"Year1.3\"\t\"RT430\"\t\"Control\"\t\"Leaves\"\t\"Day014\"\t\"RT430:Leaves\"\t\"RT430:Day014:Control:Leaves\"\t\" Row3\"\t\"Year1\"\t14\t\"6/15/16\"\t\"Grady Pierroz\"\t\"11:22 AM\"\t\"20\"\t\"\"\t\"Day014\"\tTRUE\t\"PARLIER.A\"\t0\t78\t54\t66\t76\t69\t72.5\t719\t0.27\t61\t21\t\"0615163L12\"\tFALSE\t131653\t19222103\t19122359\t\"0615163L12\"\t1\t\"HiSeq-2500 1TB\"\t\"1x101\"\t\"11193.4.195671.CGGTTGT-AACAACC.filter-RNA.fastq.gz\"\t\"RT430\"\t19122359\t19006531\t18245218\t140710\t620603\t0\t0.983\t0.993942797538735\t0.954130084055006\t\"16-Dec-12_RA_1\"\t\"D1\"\t\"D\"\t\"RT430\"\tFALSE\tFALSE\tFALSE\t\"RT430:Day014:Control\"\n\"0615163L20\"\t\"BOCGW\"\t\"Block 20\"\t\"Year1.2\"\t\"RT430\"\t\"Control\"\t\"Leaves\"\t\"Day014\"\t\"RT430:Leaves\"\t\"RT430:Day014:Control:Leaves\"\t\" Row3\"\t\"Year1\"\t14\t\"6/15/16\"\t\"Grady Pierroz\"\t\"12:16 PM\"\t\"20\"\t\"\"\t\"Day014\"\tTRUE\t\"PARLIE"
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/rootCounts.zip",
+      "bytes": 136829578,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/root_Postflowering_DE_splitsplines.zip",
+      "bytes": 7328536,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/root_Preflowering_DE_splitsplines.zip",
+      "bytes": 7609543,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/root_effect_sizes.tsv.zip",
+      "bytes": 46109384,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/root_meta.txt",
+      "bytes": 415798,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "text_preview": "\"Barcode\"\t\"libraryName\"\t\"Block\"\t\"Replicate\"\t\"Genotype\"\t\"Condition\"\t\"Sample.type\"\t\"Day\"\t\"Genotype.Sample.type\"\t\"CompleteTreatment\"\t\"Row\"\t\"Year\"\t\"Time.Point\"\t\"Date.Harvested\"\t\"Collected.By\"\t\"Collection.Time\"\t\"No.plants.pooled\"\t\"Notes\"\t\"Time.Factor\"\t\"mainExperiment\"\t\"Station\"\t\"Precip\"\t\"Air.max\"\t\"Air.min\"\t\"Air.avg\"\t\"Soil.max\"\t\"Soil.min\"\t\"Soil.avg\"\t\"Solar\"\t\"ETo\"\t\"RH.max\"\t\"RH.min\"\t\"BarcodeJGI\"\t\"isCorrectedBarcode\"\t\"SampleId\"\t\"rawReads\"\t\"filteredReads\"\t\"sampleName\"\t\"conditionNumber\"\t\"sequencerType\"\t\"runType\"\t\"fileUsed\"\t\"processed_as\"\t\"totalFragments\"\t\"mappedFragments\"\t\"assignedFragments\"\t\"unassignedAmbiguous\"\t\"unassignedNoFeatures\"\t\"unassignedSecondaryHits\"\t\"ratioStrandedness\"\t\"MappedRatio\"\t\"AssignedRatio\"\t\"Plate1\"\t\"Plate.Location\"\t\"Plate\"\t\"Genotype.Original\"\t\"Mislabeled\"\t\"badSamples\"\t\"questionableSamples\"\t\"CompleteSampleTreatment\"\n\"0615163R12\"\t\"BOCAW\"\t\"Block 12\"\t\"Year1.3\"\t\"RT430\"\t\"Control\"\t\"Roots\"\t\"Day014\"\t\"RT430:Roots\"\t\"RT430:Day014:Control:Roots\"\t\" Row3\"\t\"Year1\"\t14\t\"6/15/16\"\t\"Grady Pierroz\"\t\"11:22 AM\"\t\"20\"\t\"\"\t\"Day014\"\tTRUE\t\"PARLIER.A\"\t0\t78\t54\t66\t76\t69\t72.5\t719\t0.27\t61\t21\t\"0615163R12\"\tFALSE\t131654\t21170928\t20648455\t\"0615163R12\"\t1\t\"HiSeq-2500 1TB\"\t\"1x101\"\t\"11193.4.195671.TACCAAC-GGTTGGT.filter-RNA.fastq.gz\"\t\"RT430\"\t20648455\t20454761\t19553587\t129147\t772027\t0\t0.9871\t0.990619443440199\t0.946975790682644\t\"16-Dec-12_RA_1\"\t\"E1\"\t\"E\"\t\"RT430\"\tFALSE\tFALSE\tFALSE\t\"RT430:Day014:Control\"\n\"0615163R20\"\t\"BOCGX\"\t\"Block 20\"\t\"Year1.2\"\t\"RT430\"\t\"Control\"\t\"Roots\"\t\"Day014\"\t\"RT430:Roots\"\t\"RT430:Day014:Control:Roots\"\t\" Row3\"\t\"Year1\"\t14\t\"6/15/16\"\t\"Grady Pierroz\"\t\"12:16 PM\"\t\"20\"\t\"\"\t\"Day014\"\tTRUE\t\"PARLIER.A\"\t"
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear2",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear2/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear2/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 35840590,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear2/data/root_effect_sizes.tsv.zip",
+      "bytes": 38372921,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear3",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear3/data",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear3/data/leaf_effect_sizes.tsv.zip",
+      "bytes": 35588441,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear3/data/root_effect_sizes.tsv.zip",
+      "bytes": 38353910,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/tableS4_metadata.csv",
+      "bytes": 101547,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "Barcode",
+        "Genotype",
+        "Condition",
+        "Tissue",
+        "Year",
+        "Time.Point",
+        "Library",
+        "Plot",
+        "n_years",
+        "Period",
+        "Drought_Status"
+      ],
+      "header_columns": 11,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/data/vanBuren_predictive_loci.csv",
+      "bytes": 17647,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false,
+      "header_fields": [
+        "BTx623",
+        "Col-0",
+        "Description"
+      ],
+      "header_columns": 3,
+      "header_preview_limited": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/docker",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/docker/Dockerfile",
+      "bytes": 1333,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/docker/build.log",
+      "bytes": 2353,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/docker/install_bioc_github_packages.R",
+      "bytes": 466,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/docker/install_cran_packages.R",
+      "bytes": 1462,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f1_experimental_design_replicates.pdf",
+      "bytes": 38134,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f2a_pangenome_upset.pdf",
+      "bytes": 6356,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f2b_btx642_v_rtx430_minimap2alignment.pdf",
+      "bytes": 22020,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f2c_genespace_riparian_allchrs.pdf",
+      "bytes": 127580,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f3a_UpSet_RTx430_Root_Preflowering_byYear.pdf",
+      "bytes": 6423,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f3b_UpSet_BTx642_Leaf_Postflowering_byYear.pdf",
+      "bytes": 6491,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f4a_de_category_heatmap.pdf",
+      "bytes": 235329,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f4b_de_category_heatmap.pdf",
+      "bytes": 101336,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f4c_de_category_expression.pdf",
+      "bytes": 482089,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f4d_de_category_expression.pdf",
+      "bytes": 103783,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/f5_go_enrichment_decats.pdf",
+      "bytes": 27656,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS1_pca_facets.pdf",
+      "bytes": 1144255,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS2_yearcomp.pdf",
+      "bytes": 895000,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3a_upset_BTx642_Leaf_Pre.pdf",
+      "bytes": 6429,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3b_upset_BTx642_Leaf_Post.pdf",
+      "bytes": 6447,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3c_upset_BTx642_Root_Pre.pdf",
+      "bytes": 6443,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3d_upset_BTx642_Root_Post.pdf",
+      "bytes": 6433,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3e_upset_RTx430_Leaf_Pre.pdf",
+      "bytes": 6409,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3f_upset_RTx430_Leaf_Post.pdf",
+      "bytes": 6453,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3g_upset_RTx430_Root_Pre.pdf",
+      "bytes": 6447,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3h_upset_RTx430_Root_Post.pdf",
+      "bytes": 6378,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS3i.pdf",
+      "bytes": 8131,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS4_amf_heatmap.pdf",
+      "bytes": 204846,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS5_glyoxylate_profile.pdf",
+      "bytes": 180825,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS6a_genome_alignment_staygreen.pdf",
+      "bytes": 9527,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS6b_stg_category_table.pdf",
+      "bytes": 7152,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS6c_stg_GO_table.pdf",
+      "bytes": 7714,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS6d_stg_root_heatmap.pdf",
+      "bytes": 40822,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS6e_stg_leaf_heatmap.pdf",
+      "bytes": 18292,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS7a_vanburen_comparison_heatmap.pdf",
+      "bytes": 439840,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS7b_vanburen_comparison_violin.pdf",
+      "bytes": 152871,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS8a_unique_btx642_gotable.pdf",
+      "bytes": 8596,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/plots/fS8b_unique_btx642_heatmap.pdf",
+      "bytes": 165306,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/shiny",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/shiny/app.R",
+      "bytes": 5185,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/shiny/functions.R",
+      "bytes": 3208,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README.Rmd",
+      "bytes": 3143,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm",
+      "bytes": 0,
+      "regular_file": false,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-1-1.png",
+      "bytes": 66626,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-10-1.png",
+      "bytes": 130918,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-11-1.png",
+      "bytes": 40337,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-11-2.png",
+      "bytes": 9793,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-11-3.png",
+      "bytes": 13169,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-11-4.png",
+      "bytes": 39715,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-11-5.png",
+      "bytes": 26155,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-12-1.png",
+      "bytes": 74992,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-12-2.png",
+      "bytes": 58328,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-2-1.png",
+      "bytes": 6078,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-2-2.png",
+      "bytes": 25278,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-2-3.png",
+      "bytes": 17593,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-3-1.png",
+      "bytes": 6853,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-3-2.png",
+      "bytes": 6928,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-4-1.png",
+      "bytes": 41787,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-4-2.png",
+      "bytes": 41100,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-4-3.png",
+      "bytes": 73802,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-4-4.png",
+      "bytes": 70520,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-5-1.png",
+      "bytes": 114633,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-6-1.png",
+      "bytes": 66538,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-7-1.png",
+      "bytes": 43271,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-1.png",
+      "bytes": 6617,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-2.png",
+      "bytes": 6654,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-3.png",
+      "bytes": 6812,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-4.png",
+      "bytes": 6823,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-5.png",
+      "bytes": 6675,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-6.png",
+      "bytes": 6703,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-7.png",
+      "bytes": 7003,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-8-8.png",
+      "bytes": 6759,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/README_files/figure-gfm/unnamed-chunk-9-1.png",
+      "bytes": 70658,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/download_counts_data.sh",
+      "bytes": 4599,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/download_docker_image.sh",
+      "bytes": 77,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/rebuttal_analysis.Rmd",
+      "bytes": 7260,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/reformat_phytozome_after_download.sh",
+      "bytes": 1541,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/run_rstudio.sh",
+      "bytes": 706,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/run_targets.sh",
+      "bytes": 92,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    },
+    {
+      "name": "epicon-3-year-transcriptome-v1.0/src/target_functions.R",
+      "bytes": 62554,
+      "regular_file": true,
+      "unsafe_for_unreviewed_extraction": false
+    }
+  ],
+  "member_count": 180,
+  "regular_files": 156,
+  "declared_uncompressed_bytes": 1789311843,
+  "unsafe_members": [],
+  "archive_extracted": false,
+  "author_code_executed": false,
+  "training_admitted": false,
+  "scope": "read_only_inventory_not_sample_or_label_quality_admission"
+}

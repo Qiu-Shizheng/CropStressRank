@@ -1,0 +1,30 @@
+[
+  {
+    "resource": "pasrga_drought",
+    "file": "inference.py",
+    "url": "https://zenodo.org/api/records/17172764/files/inference.py/content",
+    "doi": "10.1111/tpj.70556",
+    "role": "published_drought_baseline_pending_compatibility_and_overlap_audit",
+    "license": "CC BY 4.0; Zenodo record 17172764",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:12:58.691470+00:00",
+    "final_url": "https://zenodo.org/api/records/17172764/files/inference.py/content",
+    "status": "downloaded_validated",
+    "bytes": 5439,
+    "sha256": "98e616f0f19c34ef9d7a1578255641e3798045dedc29f7d8f865c77142071085"
+  },
+  {
+    "resource": "pasrga_drought",
+    "file": "drought_0.9986.pth",
+    "url": "https://zenodo.org/api/records/17172764/files/drought_0.9986.pth/content",
+    "doi": "10.1111/tpj.70556",
+    "role": "published_drought_baseline_pending_compatibility_and_overlap_audit",
+    "license": "CC BY 4.0; Zenodo record 17172764",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:12:58.691751+00:00",
+    "final_url": "https://zenodo.org/api/records/17172764/files/drought_0.9986.pth/content",
+    "status": "downloaded_validated",
+    "bytes": 326463438,
+    "sha256": "2a7865136720c423d8f241781dfa431980db55b44897cdb7a7360f311a158618"
+  }
+]

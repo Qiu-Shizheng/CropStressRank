@@ -1,0 +1,19 @@
+[
+  {
+    "resource": "rice2026_leaf_stress_annotations",
+    "file": "GSE313726_OsLeafStressIntegrated.rds",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/GSE313726_OsLeafStressIntegrated.rds",
+    "doi": "10.1111/nph.71378",
+    "role": "author_final_cell_annotations_pending_exact_barcode_and_raw_count_audit",
+    "license": "GEO public deposit; verify primary data reuse terms before redistribution",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T15:40:04.469579+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/GSE313726_OsLeafStressIntegrated.rds",
+    "status": "rejected_truncated_readRDS_failed",
+    "initial_downloader_status": "downloaded_validated",
+    "reviewed_expected_bytes": 897951595,
+    "failure": "Initial downloader lacked byte-count and compressed-RDS checks; readRDS failed. The incomplete artifact is quarantined and not used for training.",
+    "bytes": 91701435,
+    "sha256": "f49a3474d09c57741328be8b166877b4dcab8963c1f21f8c6ead022d6747cac4"
+  }
+]

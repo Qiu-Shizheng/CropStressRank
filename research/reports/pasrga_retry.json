@@ -1,0 +1,29 @@
+[
+  {
+    "resource": "pasrga2025",
+    "file": "record.json",
+    "url": "https://zenodo.org/api/records/17172764",
+    "doi": "10.1111/tpj.70556",
+    "role": "baseline_and_evidence_discovery",
+    "license": "Zenodo CC BY 4.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T12:41:05.552541+00:00",
+    "status": "downloaded_validated",
+    "bytes": 5493,
+    "sha256": "026d1ed0b1a43ddc439c7f892a323d0c27cad4d0a1476bd95f5e3409b2f4379a"
+  },
+  {
+    "resource": "pasrga2025",
+    "file": "Dataset.csv",
+    "url": "https://zenodo.org/api/records/17172764/files/Dataset.csv/content",
+    "doi": "10.1111/tpj.70556",
+    "role": "baseline_and_evidence_discovery",
+    "license": "Zenodo CC BY 4.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T12:41:05.552734+00:00",
+    "final_url": "https://zenodo.org/api/records/17172764/files/Dataset.csv/content",
+    "status": "downloaded_validated",
+    "bytes": 4757436,
+    "sha256": "20fe691510b2c209d48073617f97d7f76b1da5da02f4f096808a06448668d616"
+  }
+]

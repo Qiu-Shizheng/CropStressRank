@@ -1,0 +1,604 @@
+{
+  "legacy_catalogue_hashes": [
+    {
+      "file": "v19_T1T2_restored_and_incremental_evidence_catalogue.csv",
+      "sha256": "c81301e7f4d5d7b1e3825fd972709534141455c6f265668f22cdf11204ffd072"
+    },
+    {
+      "file": "plantstressreg_v13_t1t2_evidence_audit.csv",
+      "sha256": "05f47f97a445941b1f7e31dd186a032e3d0c0c4aa6f55598ce9bec98a646fcb8"
+    }
+  ],
+  "source_overlap": [
+    {
+      "id": "rice2025_cis_atlas",
+      "doi": "10.1038/s41477-025-02106-6",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "soybean2025_cell_atlas",
+      "doi": "10.1016/j.cell.2024.10.050",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "arabidopsis2026_drought_atlas",
+      "doi": "10.1038/s41477-026-02254-3",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "nature2026_extremophile_field",
+      "doi": "10.1038/s41586-026-11151-w",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "wheat2025_tadt1",
+      "doi": "10.1038/s41467-025-61943-3",
+      "matching_legacy_rows": 1,
+      "independence_status": "previously_seen_source"
+    },
+    {
+      "id": "maize2025_drought_pangenome",
+      "doi": "10.1038/s41588-025-02378-w",
+      "matching_legacy_rows": 3,
+      "independence_status": "previously_seen_source"
+    },
+    {
+      "id": "soybean2025_gmnpf75",
+      "doi": "10.1038/s44318-024-00357-1",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "rice2025_pk1",
+      "doi": "10.1038/s41467-025-66406-3",
+      "matching_legacy_rows": 1,
+      "independence_status": "previously_seen_source"
+    },
+    {
+      "id": "potato2024_parakletos",
+      "doi": "10.1038/s41467-024-49584-4",
+      "matching_legacy_rows": 1,
+      "independence_status": "previously_seen_source"
+    },
+    {
+      "id": "arabidopsis2025_complete_screen",
+      "doi": "10.1111/mec.70129",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "pasrga2025",
+      "doi": "10.1111/tpj.70556",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "funricegenes",
+      "doi": "10.1186/s12284-022-00569-1",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    },
+    {
+      "id": "go2026",
+      "doi": "10.1093/nar/gkaf1292",
+      "matching_legacy_rows": 0,
+      "independence_status": "not_found_in_selected_catalogues_not_proof_of_independence"
+    }
+  ],
+  "pasrga": {
+    "rows": 11044,
+    "labels": {
+      "1": 493,
+      "13": 15,
+      "12": 63,
+      "2": 332,
+      "23": 5,
+      "3": 161,
+      "4": 90,
+      "5": 9884,
+      "14": 1
+    },
+    "unique_entries": 11044,
+    "unique_protein_sequences": 11044,
+    "entries_with_conflicting_labels": 0,
+    "sequences_with_conflicting_labels": 0,
+    "empty_sequences": 0,
+    "taxon_and_primary_evidence_columns_available": false,
+    "admitted_functional_labels": 0,
+    "interpretation": "Actual downloaded table counts. Background labels require phenotype review; the sequence table alone cannot establish source or species independence."
+  },
+  "geo_metadata": {
+    "rice2025_cis_atlas": {
+      "samples": 18,
+      "library_strategies": {
+        "ATAC-seq": 18
+      },
+      "assemblies": [
+        "Oryza sativa MSU Release 7.0 of Nipponbare/ japonica"
+      ],
+      "sample_index": [
+        {
+          "accession": "GSM7992671",
+          "title": "Axillary_bud_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992672",
+          "title": "Axillary_bud_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992673",
+          "title": "Early_seedling_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992674",
+          "title": "Early_seedling_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992675",
+          "title": "Seedling_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992676",
+          "title": "Seedling_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992677",
+          "title": "Leaf_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992678",
+          "title": "Leaf_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992679",
+          "title": "Seminal_root_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992680",
+          "title": "Seminal_root_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992681",
+          "title": "Crown_root_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992682",
+          "title": "Crown_root_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992683",
+          "title": "Panicle_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992684",
+          "title": "Panicle_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992685",
+          "title": "Early_seed_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992686",
+          "title": "Early_seed_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992687",
+          "title": "Late_seed_1",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM7992688",
+          "title": "Late_seed_2",
+          "organism_ch1": "Oryza sativa",
+          "library_strategy": "ATAC-seq"
+        }
+      ],
+      "replicate_level_processed_matrix_obtained": false
+    },
+    "soybean2025_cell_atlas": {
+      "samples": 59,
+      "library_strategies": {
+        "ATAC-seq": 29,
+        "RNA-Seq": 14,
+        "OTHER": 16
+      },
+      "assemblies": [
+        "Soybean William 82 v4 reference genome"
+      ],
+      "sample_index": [
+        {
+          "accession": "GSM8341828",
+          "title": "scATAC-seq_CS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341829",
+          "title": "scATAC-seq_CS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341830",
+          "title": "scATAC-seq_EMS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341831",
+          "title": "scATAC-seq_EMS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341832",
+          "title": "scATAC-seq_GS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341833",
+          "title": "scATAC-seq_GS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341834",
+          "title": "scATAC-seq_GS_seeds.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341835",
+          "title": "scATAC-seq_GS_seeds.rep4",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341836",
+          "title": "scATAC-seq_HS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341837",
+          "title": "scATAC-seq_HS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341838",
+          "title": "scATAC-seq_Hypocotyl.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341839",
+          "title": "scATAC-seq_Hypocotyl.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341840",
+          "title": "scATAC-seq_Hypocotyl.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341841",
+          "title": "scATAC-seq_Leaf.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341842",
+          "title": "scATAC-seq_Leaf.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341843",
+          "title": "scATAC-seq_MMS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341844",
+          "title": "scATAC-seq_MMS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341845",
+          "title": "scATAC-seq_Nodule.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341846",
+          "title": "scATAC-seq_Nodule.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341847",
+          "title": "scATAC-seq_Nodule.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341848",
+          "title": "scATAC-seq_Pod.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341849",
+          "title": "scATAC-seq_Pod.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341850",
+          "title": "scATAC-seq_Pod.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341851",
+          "title": "scATAC-seq_Pod.rep4",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341852",
+          "title": "scATAC-seq_Root.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341853",
+          "title": "scATAC-seq_Root.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341854",
+          "title": "scATAC-seq_Root.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341855",
+          "title": "scATAC-seq_Root.rep4",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341856",
+          "title": "scATAC-seq_Root.rep5",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "ATAC-seq"
+        },
+        {
+          "accession": "GSM8341857",
+          "title": "snRNA-seq_CS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341858",
+          "title": "snRNA-seq_CS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341859",
+          "title": "snRNA-seq_EMS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341860",
+          "title": "snRNA-seq_EMS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341861",
+          "title": "snRNA-seq_GS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341862",
+          "title": "snRNA-seq_GS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341863",
+          "title": "snRNA-seq_HS_seeds.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341864",
+          "title": "snRNA-seq_HS_seeds.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341865",
+          "title": "snRNA-seq_Hypocotyl.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341866",
+          "title": "snRNA-seq_Hypocotyl.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341867",
+          "title": "snRNA-seq_Nodule.rep1",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341868",
+          "title": "snRNA-seq_Nodule.rep2",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341869",
+          "title": "snRNA-seq_Root.rep3",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341870",
+          "title": "snRNA-seq_Root.rep4",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "RNA-Seq"
+        },
+        {
+          "accession": "GSM8341871",
+          "title": "spRNA-seq_CS_areaA",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341872",
+          "title": "spRNA-seq_CS_areaB",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341873",
+          "title": "spRNA-seq_CS_areaC",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341874",
+          "title": "spRNA-seq_CS_areaD",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341875",
+          "title": "spRNA-seq_EMS_areaA",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341876",
+          "title": "spRNA-seq_EMS_areaB",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341877",
+          "title": "spRNA-seq_EMS_areaC",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341878",
+          "title": "spRNA-seq_EMS_areaD",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341879",
+          "title": "spRNA-seq_HS_areaA",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341880",
+          "title": "spRNA-seq_HS_areaB",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341881",
+          "title": "spRNA-seq_HS_areaC",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341882",
+          "title": "spRNA-seq_HS_areaD",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341883",
+          "title": "spRNA-seq_hypocotyl_areaA",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341884",
+          "title": "spRNA-seq_hypocotyl_areaB",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341885",
+          "title": "spRNA-seq_root_areaC",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        },
+        {
+          "accession": "GSM8341886",
+          "title": "spRNA-seq_root_areaD",
+          "organism_ch1": "Glycine max",
+          "library_strategy": "OTHER"
+        }
+      ],
+      "replicate_level_processed_matrix_obtained": false
+    }
+  }
+}

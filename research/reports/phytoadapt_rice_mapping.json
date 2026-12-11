@@ -1,0 +1,360 @@
+{
+  "biological_replicates_per_condition": 2,
+  "inputs": {
+    "corpus": {
+      "file": "records.jsonl",
+      "sha256": "6553456729524a77604acfd97d560359800eb07329d2fa74c19ea4811c54991c"
+    },
+    "counts": {
+      "file": "sample_counts.npz",
+      "sha256": "aede540f6eba5496b0cabb13f7b6780561b3d5697bfd80a0a9b98cc454bbfdd5"
+    },
+    "counts_report": {
+      "file": "phytoadapt_rice_counts.json",
+      "sha256": "f9d1b0fc3b2f7232cbb21a31d8f48efbe9db80ad4382b809f4a202a36d13807f"
+    },
+    "legacy_records": {
+      "file": "legacy_records.jsonl",
+      "sha256": "ca498d7a13d2d93ecfb32c45bfbe4a4139c477a71a3bdc977bca573966e73328"
+    },
+    "quality_report": {
+      "file": "phytoadapt_quality.json",
+      "sha256": "57070470c5b83af737d5546b9f58d5b758b5e993e9a1da7f5721b82d6916398c"
+    },
+    "reference_fasta": {
+      "file": "rice_pep.fa.gz",
+      "sha256": "54085eec3ef536b34d48faa7517bab4b11d9a0e7e1b1eac1cb797e35ef3e942c"
+    },
+    "sample_registry": {
+      "file": "rice2026_registry.json",
+      "sha256": "ad7a3e24d3a6a313015ab293d28f1478033d6a305af52c6729e71c4926e96aed"
+    }
+  },
+  "mapping": {
+    "admitted_genes": 32579,
+    "casefold_used_only_for_exclusion": true,
+    "count_genes": 34893,
+    "exact_both_before_exclusion": 32579,
+    "exact_quality_corpus_matches": 32618,
+    "exact_reference_matches": 33112,
+    "excluded_genes": 2314,
+    "exclusion_examples": {
+      "excluded_legacy_or_corpus_partition": [
+        "Os01g0110200",
+        "Os01g0110800",
+        "Os01g0111600",
+        "Os01g0119800",
+        "Os01g0127700",
+        "Os01g0131800",
+        "Os01g0135700",
+        "Os01g0135800",
+        "Os01g0136850",
+        "Os01g0165200"
+      ],
+      "no_exact_quality_corpus_gene": [
+        "Os01g0105300",
+        "Os01g0267900",
+        "Os01g0275300",
+        "Os01g0369600",
+        "Os01g0540000",
+        "Os01g0549250",
+        "Os01g0611300",
+        "Os01g0761701",
+        "Os01g0882100",
+        "Os02g0124800"
+      ],
+      "no_exact_reference_gene": [
+        "Mt-atp1",
+        "Mt-atp6",
+        "Mt-atp9",
+        "Mt-ccmB",
+        "Mt-ccmC",
+        "Mt-ccmFc",
+        "Mt-ccmFn",
+        "Mt-cob",
+        "Mt-cox1",
+        "Mt-cox2"
+      ]
+    },
+    "full_ledger": "gene_mapping.jsonl",
+    "gene_id_normalization": false,
+    "legacy_or_corpus_excluded_genes_in_counts": 478,
+    "policy": "unchanged case-sensitive gene_id == FASTA gene: field == quality corpus rice gene_id",
+    "reference_genes": 35804,
+    "reference_role": "IRGSP-1.0 protein FASTA gene catalog, not promoter-coordinate validation",
+    "status_counts": {
+      "admitted": 32579,
+      "excluded_legacy_or_corpus_partition": 478,
+      "no_exact_quality_corpus_gene": 69,
+      "no_exact_reference_gene": 1767
+    }
+  },
+  "normalization": {
+    "controls_reused_across_conditions": true,
+    "feature_observation": "pair observed only if feature provided in BOTH samples; a provided zero is observed",
+    "formula": "log2(1 + 1000000 * treatment_gene_counts / treatment_library_total) - log2(1 + 1000000 * control_gene_counts / control_library_total)",
+    "independence": "genes are not biological replicates; shared controls also correlate conditions",
+    "library_total_scope": "all provided features in each sample, before gene mapping/exclusion; no cross-sample fit",
+    "library_totals": {
+      "GSM9373072": 17514203,
+      "GSM9373073": 30703262,
+      "GSM9373074": 40891380,
+      "GSM9373075": 22149159,
+      "GSM9373076": 21501342,
+      "GSM9373077": 47334897,
+      "GSM9373078": 29360737,
+      "GSM9373079": 33514833,
+      "GSM9373080": 30907815,
+      "GSM9373081": 34452097,
+      "GSM9373082": 34829317
+    },
+    "mean": "equal-weight arithmetic mean of two batch-matched replicate deltas",
+    "replicate_variance_n": 2,
+    "summary_mask": "mean and variance require BOTH observed biological-replicate deltas; otherwise NaN",
+    "variance": "sample variance (ddof=1) of two replicate deltas per gene/condition, in squared log2(CPM+1) units; NOT SE and NOT variance across independent genes"
+  },
+  "nuclei": 142567,
+  "outputs": {
+    "contrasts.npz": {
+      "axes": [
+        "genes in genes.jsonl order",
+        "conditions",
+        "biological replicates 1,2"
+      ],
+      "replicate_shape": [
+        32579,
+        4,
+        2
+      ],
+      "sha256": "170bd96b4848a86951b8ae2db3a42e9b7ab6b857bf829f0dc2ce1b25c7b9cc9a",
+      "summary_shape": [
+        32579,
+        4
+      ]
+    },
+    "gene_mapping.jsonl": {
+      "records": 34893,
+      "sha256": "856827dc6ad28b3cb6d382f177e59d6c013ea381c2fd9f10a49e4f10e68e8cc3"
+    },
+    "genes.jsonl": {
+      "records": 32579,
+      "sha256": "7f99fd54bfc5e11610e5cb25df849fa03d1ae9d8557e5f7da013ffcfbd26b01f"
+    }
+  },
+  "pairs": [
+    [
+      {
+        "batch": "1",
+        "condition": "mild_drought",
+        "control_index": 0,
+        "control_nuclei": 12682,
+        "control_sample": "GSM9373072",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "treatment_index": 3,
+        "treatment_nuclei": 13889,
+        "treatment_sample": "GSM9373075"
+      },
+      {
+        "batch": "2",
+        "condition": "mild_drought",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "treatment_index": 4,
+        "treatment_nuclei": 10609,
+        "treatment_sample": "GSM9373076"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "moderate_drought",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "treatment_index": 5,
+        "treatment_nuclei": 17991,
+        "treatment_sample": "GSM9373077"
+      },
+      {
+        "batch": "3",
+        "condition": "moderate_drought",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "treatment_index": 6,
+        "treatment_nuclei": 10917,
+        "treatment_sample": "GSM9373078"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "mild_salt",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "treatment_index": 7,
+        "treatment_nuclei": 11175,
+        "treatment_sample": "GSM9373079"
+      },
+      {
+        "batch": "3",
+        "condition": "mild_salt",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "treatment_index": 8,
+        "treatment_nuclei": 11864,
+        "treatment_sample": "GSM9373080"
+      }
+    ],
+    [
+      {
+        "batch": "2",
+        "condition": "moderate_salt",
+        "control_index": 1,
+        "control_nuclei": 12625,
+        "control_sample": "GSM9373073",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 1,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "treatment_index": 9,
+        "treatment_nuclei": 10824,
+        "treatment_sample": "GSM9373081"
+      },
+      {
+        "batch": "3",
+        "condition": "moderate_salt",
+        "control_index": 2,
+        "control_nuclei": 15776,
+        "control_sample": "GSM9373074",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "replicate": 2,
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "treatment_index": 10,
+        "treatment_nuclei": 14215,
+        "treatment_sample": "GSM9373082"
+      }
+    ]
+  ],
+  "replicate_unit": "distinct GEO samples designated rep 1/2; batch matching is not within-plant longitudinal pairing",
+  "samples": 11,
+  "schema_version": 1,
+  "scope": {
+    "cell_intrinsic_claim": false,
+    "cell_type_annotations_available": false,
+    "deg_labels_created": 0,
+    "development_only": true,
+    "developmental_and_composition_confounded": true,
+    "external_performance_claim": false,
+    "family_completeness_established": false,
+    "functional_labels_created": 0,
+    "genes_without_existing_family": 30950,
+    "genotype": "Nipponbare",
+    "interpretation": "Whole-sample developing-leaf responses combine cell-composition shifts, developmental effects, and within-cell expression changes; these are not separated",
+    "remaining_gates": [
+      "cell_type_annotation_for_cell_intrinsic_responses",
+      "complete_family_assignments_for_family_transfer",
+      "independent_study_and_sample_validation"
+    ],
+    "strict_family_transfer_claim": false,
+    "tissue": "Developing third leaf, ~6cm"
+  },
+  "source": [
+    {
+      "doi": "10.1111/nph.71378",
+      "id": "rice2026_drought_salinity_leaf"
+    }
+  ],
+  "split": {
+    "cross_split_overlap_counts": {
+      "dna_rc_sha256": 0,
+      "existing_family": 0,
+      "gene_key": 0,
+      "protein_sha256": 0
+    },
+    "gene_counts": {
+      "train": 27771,
+      "val": 4808
+    },
+    "partition_reassignment": false,
+    "records": 184043,
+    "rice_genes": 35286,
+    "rice_records": 35394,
+    "sha256": "6553456729524a77604acfd97d560359800eb07329d2fa74c19ea4811c54991c",
+    "unit": "frozen gene within this same study and the same samples; not held-out samples or external validation"
+  },
+  "status": "development_batch_matched_pseudobulk_targets_prepared",
+  "targets": {
+    "mild_drought": {
+      "no_observed_pair_genes": 3002,
+      "one_replicate_only_genes": 2362,
+      "pair_observed_genes": [
+        28069,
+        28723
+      ],
+      "two_replicate_summary_genes": 27215
+    },
+    "mild_salt": {
+      "no_observed_pair_genes": 2946,
+      "one_replicate_only_genes": 1656,
+      "pair_observed_genes": [
+        28577,
+        29033
+      ],
+      "two_replicate_summary_genes": 27977
+    },
+    "moderate_drought": {
+      "no_observed_pair_genes": 2626,
+      "one_replicate_only_genes": 1575,
+      "pair_observed_genes": [
+        28958,
+        29373
+      ],
+      "two_replicate_summary_genes": 28378
+    },
+    "moderate_salt": {
+      "no_observed_pair_genes": 2735,
+      "one_replicate_only_genes": 1624,
+      "pair_observed_genes": [
+        28690,
+        29374
+      ],
+      "two_replicate_summary_genes": 28220
+    }
+  }
+}

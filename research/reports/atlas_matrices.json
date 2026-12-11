@@ -1,0 +1,204 @@
+{
+  "matrices": [
+    {
+      "resource": "rice2025_cis_atlas",
+      "file": "rice_ACR_celltype_CPM.txt.gz",
+      "features": 128764,
+      "cell_states": 128,
+      "measurement_values": 16481792,
+      "range": [
+        -3.237954616546631,
+        6.207132339477539
+      ],
+      "source_sha256": "35f59058ede33a86b05820f749ebdd0c5664307d7feeac1b258535fd92740c6d",
+      "dtype": "float32",
+      "zero_fraction": 0.0,
+      "negative_values": 1735248,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "pretraining_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "cotyledon_ACR_counts.txt.gz",
+      "features": 303187,
+      "cell_states": 17,
+      "measurement_values": 5154179,
+      "range": [
+        0.0,
+        12205.0
+      ],
+      "source_sha256": "b8430976ab6dfff9015a06ff66c7f5266b50307ea65d278db7313b63bf44c99c",
+      "dtype": "float32",
+      "zero_fraction": 0.021305430020959693,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "cotyledon_gene_counts.txt.gz",
+      "features": 32180,
+      "cell_states": 18,
+      "measurement_values": 579240,
+      "range": [
+        0.0,
+        104185.0
+      ],
+      "source_sha256": "90e613be2910a18079cae6abb7b1eb3932f41ff6924ac1ccf7878c6923d4d855",
+      "dtype": "float32",
+      "zero_fraction": 0.018210068365444376,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "hypocotyl_ACR_counts.txt.gz",
+      "features": 303166,
+      "cell_states": 17,
+      "measurement_values": 5153822,
+      "range": [
+        0.0,
+        5077.0
+      ],
+      "source_sha256": "01b0e4399c8a8350fc10e76e6a2df32e9145465cb0ef6a2fc0f39a45bea59e48",
+      "dtype": "float32",
+      "zero_fraction": 0.06929265310288171,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "hypocotyl_gene_counts.txt.gz",
+      "features": 28601,
+      "cell_states": 16,
+      "measurement_values": 457616,
+      "range": [
+        0.0,
+        67900.0
+      ],
+      "source_sha256": "4a260788a3b93e55752e8f6604cc4d38a1992b7df30f4e0749e2e3328640d68e",
+      "dtype": "float32",
+      "zero_fraction": 0.03072663543232754,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "nodule_ACR_counts.txt.gz",
+      "features": 303197,
+      "cell_states": 12,
+      "measurement_values": 3638364,
+      "range": [
+        0.0,
+        5082.0
+      ],
+      "source_sha256": "1dd8512e1dd2c28a9c8bb73d90e0e72fa020ecff3d273ee5d705227ec3465174",
+      "dtype": "float32",
+      "zero_fraction": 0.1291399101354345,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "nodule_gene_counts.txt.gz",
+      "features": 25374,
+      "cell_states": 14,
+      "measurement_values": 355236,
+      "range": [
+        0.0,
+        32483.0
+      ],
+      "source_sha256": "d30b657001acc4aa7012be2784eea7b6d1a6b969e17c423a55904ed89813b9f0",
+      "dtype": "float32",
+      "zero_fraction": 0.03988616018646759,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "root_ACR_counts.txt.gz",
+      "features": 303185,
+      "cell_states": 16,
+      "measurement_values": 4850960,
+      "range": [
+        0.0,
+        6656.0
+      ],
+      "source_sha256": "30111545b0283b8c53ac1104fb2eb3e8af5903c837bae69855f43638e7b98989",
+      "dtype": "float32",
+      "zero_fraction": 0.03147191483747547,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    },
+    {
+      "resource": "soybean2025_cell_atlas",
+      "file": "root_gene_counts.txt.gz",
+      "features": 23775,
+      "cell_states": 12,
+      "measurement_values": 285300,
+      "range": [
+        0.0,
+        19464.0
+      ],
+      "source_sha256": "dac44ee6533ed57fcf6b97bae82e748bc03694dd7d96113ee56ce59ecf8cd23b",
+      "dtype": "float32",
+      "zero_fraction": 0.0815317209954434,
+      "negative_values": 0,
+      "admission": "numeric_integrity_passed_units_and_sequence_alignment_pending",
+      "split_role": "heldout_transfer_candidate",
+      "biological_replicates": "not_inferred_from_cellstate_columns",
+      "transformation": "none; preserve author-provided values",
+      "measurement_units": "requires_author_processing_review",
+      "count_likelihood_allowed": false
+    }
+  ],
+  "unique_soybean_acrs_across_tissues": 303197,
+  "unique_soybean_genes_across_tissues": 36514,
+  "same_cell_multiome_pairs": false,
+  "ready_for_sequence_training": false,
+  "remaining": [
+    "Verify author transformation and units; a filename containing CPM is insufficient",
+    "Confirm author assembly and coordinate convention",
+    "Extract version-matched sequence",
+    "Recover replicate-level metadata",
+    "Lock chromosome/source/species partitions"
+  ]
+}

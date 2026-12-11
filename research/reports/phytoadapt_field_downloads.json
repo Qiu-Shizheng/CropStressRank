@@ -1,0 +1,16 @@
+[
+  {
+    "resource": "sorghum2026_field_timecourse",
+    "file": "epicon-3-year-transcriptome-v1.0.tar.gz",
+    "url": "https://zenodo.org/api/records/17438045/files/epicon-3-year-transcriptome-v1.0.tar.gz/content",
+    "doi": "10.1111/tpj.70657",
+    "role": "field_drought_timecourse_archive_pending_sample_and_reference_audit",
+    "license": "Zenodo record 17438045 lists bsd-2-clause-netbsd; inspect included data terms before redistribution",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:39:55.430396+00:00",
+    "final_url": "https://zenodo.org/api/records/17438045/files/epicon-3-year-transcriptome-v1.0.tar.gz/content",
+    "status": "downloaded_validated",
+    "bytes": 1616754220,
+    "sha256": "b2b3c07fb89449be728d46fa3352bdb48f1ffa9aeb4d2436a18a84a2cd9076e9"
+  }
+]

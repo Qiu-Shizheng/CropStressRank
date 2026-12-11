@@ -1,0 +1,16 @@
+[
+  {
+    "resource": "plant2024_sequence_interventions",
+    "file": "supplementary_tables.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-024-01907-3/MediaObjects/41588_2024_1907_MOESM4_ESM.xlsx",
+    "doi": "10.1038/s41588-024-01907-3",
+    "role": "measured_sequence_reporter_and_edited_fragment_activity",
+    "license": "article CC BY 4.0; retain source attribution and inspect dataset terms",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T14:14:24.409036+00:00",
+    "final_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-024-01907-3/MediaObjects/41588_2024_1907_MOESM4_ESM.xlsx",
+    "status": "downloaded_validated",
+    "bytes": 12695463,
+    "sha256": "49e7be547d6175ef42e8def4dbda809b934459320444f1fda2b19c8a659b800b"
+  }
+]

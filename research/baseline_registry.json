@@ -1,0 +1,14 @@
+{
+  "resources": [
+    {
+      "id": "pasrga_drought",
+      "doi": "10.1111/tpj.70556",
+      "role": "published_drought_baseline_pending_compatibility_and_overlap_audit",
+      "license": "CC BY 4.0; Zenodo record 17172764",
+      "files": [
+        {"name": "inference.py", "url": "https://zenodo.org/api/records/17172764/files/inference.py/content", "md5": "de1db715d23f9500ce6bcec2754042be"},
+        {"name": "drought_0.9986.pth", "url": "https://zenodo.org/api/records/17172764/files/drought_0.9986.pth/content", "md5": "22ce9572c7287e111041d569a2c436a0"}
+      ]
+    }
+  ]
+}

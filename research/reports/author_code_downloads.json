@@ -1,0 +1,71 @@
+[
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "GSE252040_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/soft/GSE252040_family.soft.gz",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:30:46.059371+00:00",
+    "status": "downloaded_validated",
+    "bytes": 3087,
+    "sha256": "a8e0b041d40dac3ae9f8f8f7f3262761cfb7d4459f795770ba49866ea413a353"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "author_build_coverage_data.R",
+    "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/input_required_scripts/build_coverage_data.R",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:30:46.111355+00:00",
+    "final_url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/input_required_scripts/build_coverage_data.R",
+    "status": "downloaded_validated",
+    "bytes": 546,
+    "sha256": "8e217e8dce65a894da2be68958753de20f27106c03ef8370eb6b18cb960a01b3"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "author_README.md",
+    "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/README.md",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:30:46.059693+00:00",
+    "final_url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/README.md",
+    "status": "downloaded_validated",
+    "bytes": 641,
+    "sha256": "7a62fb768f47473f8a5ae8f6b044f33d75640241ecec4de98b77293b4d612156"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "author_plot_all_figures.R",
+    "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/plot_all_figures_cross_species_123123.R",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:31:22.642971+00:00",
+    "final_url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/plot_all_figures_cross_species_123123.R",
+    "status": "downloaded_validated",
+    "bytes": 457797,
+    "sha256": "cfec7ef4b77a900d9caa3848a0b82242494cb51527e7707ca7b1a57b09b0cdf6"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "author_code.zip",
+    "url": "https://api.github.com/repos/yanhaidong1/scATAC-seq_cross_species/zipball/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "sample_and_processing_metadata",
+    "license": "public GEO record",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:30:46.059551+00:00",
+    "final_url": "https://codeload.github.com/yanhaidong1/scATAC-seq_cross_species/legacy.zip/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb",
+    "status": "downloaded_validated",
+    "bytes": 292512,
+    "sha256": "ea5a23e28b4aa43b8356da3fa17994eded0d66caf088812fb2bdb0e8080d9938"
+  }
+]

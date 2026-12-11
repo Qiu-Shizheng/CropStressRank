@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "status": "implementation_tested_ready_for_main_to_launch",
+  "scope": "readiness_only_not_actual_full_count_audit",
+  "full_archive_run_performed": false,
+  "jobs_submitted": 0,
+  "core_files_modified": false,
+  "training_admitted": false,
+  "functional_labels_created": 0,
+  "tests": {
+    "file": "tests/test_phytoadapt_field_counts.py",
+    "passed": 18,
+    "failed": 0,
+    "command": "python -B -m unittest discover -s tests -p test_phytoadapt_field_counts.py -v",
+    "fixtures_only": true,
+    "two_worker_cli_tested": true
+  },
+  "implementation": {
+    "file": "research/phytoadapt/prepare_field_counts.py",
+    "sha256": "94558977dcc0677f237841874701bdd67f74129f62de4238e8ea9c17d37001b5",
+    "test_sha256": "3431f34387a3714ff012584337eb7555b685ce7298b2f12e2662174688e3d785",
+    "dependencies": "Python standard library only",
+    "source_edits_complete": true
+  },
+  "preflight": {
+    "status": "passed_without_reading_archive_body",
+    "archive": "research/data/public/sorghum2026_field_timecourse/epicon-3-year-transcriptome-v1.0.tar.gz",
+    "archive_bytes": 1616754220,
+    "expected_archive_sha256": "b2b3c07fb89449be728d46fa3352bdb48f1ffa9aeb4d2436a18a84a2cd9076e9",
+    "expected_hash_source": "existing successful phytoadapt_field_downloads.json entry",
+    "archive_hash_recomputed_this_task": false,
+    "inventory": "research/reports/phytoadapt_field_inventory.json",
+    "inventory_sha256": "ac8764b7d05723fe91b6242146a291a858291508d0dd200868c77894ea68e966",
+    "allowlisted_members": [
+      "epicon-3-year-transcriptome-v1.0/README.md",
+      "epicon-3-year-transcriptome-v1.0/data/counts_raw_btx642.csv",
+      "epicon-3-year-transcriptome-v1.0/data/counts_raw_rtx430.csv",
+      "epicon-3-year-transcriptome-v1.0/data/tableS4_metadata.csv"
+    ],
+    "selected_declared_bytes": 170410106,
+    "raw_sample_columns_from_inventory": 1508,
+    "paper_samples_caller_supplied": 1476,
+    "actual_metadata_intersection_samples": null,
+    "actual_count_numeric_validation": "pending_full_run"
+  },
+  "launch": {
+    "owner": "main",
+    "partitions": ["q04", "q05"],
+    "tasks": 1,
+    "cpus": 2,
+    "memory": "4G",
+    "time_limit": "00:15:00",
+    "working_directory": "CropStressRank",
+    "python_environment": "plant_fm",
+    "script": "research/phytoadapt/prepare_field_counts.py",
+    "arguments": [
+      "--archive", "research/data/public/sorghum2026_field_timecourse/epicon-3-year-transcriptome-v1.0.tar.gz",
+      "--inventory", "research/reports/phytoadapt_field_inventory.json",
+      "--archive-sha256", "b2b3c07fb89449be728d46fa3352bdb48f1ffa9aeb4d2436a18a84a2cd9076e9",
+      "--output", "research/data/phytoadapt_field_counts_v1",
+      "--report", "research/reports/phytoadapt_field_counts.json",
+      "--control-condition", "Control",
+      "--paper-samples", "1476",
+      "--workers", "2"
+    ],
+    "destinations_must_be_new": true,
+    "exit_zero": "audit completed, still not admitted to training",
+    "exit_one": "preflight or command failure",
+    "exit_two": "blocked audit with diagnostic report; inspect errors and numeric categories",
+    "walltime_fit_verified_on_real_archive": false
+  },
+  "audit_contract": {
+    "extract_exact_allowlist_only": true,
+    "selected_symlinks_hardlinks_sparse_files_rejected": true,
+    "author_code_executed": false,
+    "archive_sha256_and_gzip_crc_checked_during_full_run": true,
+    "stream_count_csv_rows": true,
+    "decimal_spelled_counts_checked_with_exact_decimal_arithmetic": true,
+    "fractional_values_rounded": false,
+    "exact_barcode_join_only": true,
+    "unmatched_and_extra_samples_reported": true,
+    "genotype_reassignment": false,
+    "reference_assumptions": false,
+    "library_or_plot_assumed_to_be_batch": false,
+    "control_pairings_created": false,
+    "functional_labels_activated": false
+  }
+}

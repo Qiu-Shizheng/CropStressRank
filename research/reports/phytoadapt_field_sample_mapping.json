@@ -1,0 +1,2631 @@
+{
+  "archive_evidence": {
+    "archive_members_extracted": 0,
+    "archive_sha256": "b2b3c07fb89449be728d46fa3352bdb48f1ffa9aeb4d2436a18a84a2cd9076e9",
+    "author_code_executed": false,
+    "compressed_bytes_read": 1616754220,
+    "gzip_eof_and_crc_verified": true,
+    "selected_bytes": 926366
+  },
+  "author_members": [
+    {
+      "bytes": 31781,
+      "member": "epicon-3-year-transcriptome-v1.0/_targets.R",
+      "sha256": "c569034dd32ee7ade72e0b702a17a52cb0256a955f26a2b5ba26cd7deedab3d9"
+    },
+    {
+      "bytes": 416233,
+      "member": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/leaf_meta.txt",
+      "sha256": "a58f6607bef0a432860de20010f6be32719f07c5fa6e4dbf69ef578667e3869e"
+    },
+    {
+      "bytes": 415798,
+      "member": "epicon-3-year-transcriptome-v1.0/data/reportsV5/mRNASeq/RemapYear123/data/root_meta.txt",
+      "sha256": "b411db3e4772f9593b8bd8ec74b95d994d9daac9117b583a462b3066c15997ec"
+    },
+    {
+      "bytes": 62554,
+      "member": "epicon-3-year-transcriptome-v1.0/src/target_functions.R",
+      "sha256": "edf433c081e93dbb5e12dee98b193440e66d1c45a484d3427f5519ce3cfcb32d"
+    }
+  ],
+  "code_evidence": [
+    {
+      "line_end": 31,
+      "line_start": 16,
+      "member": "epicon-3-year-transcriptome-v1.0/_targets.R",
+      "role": "Author conditions and source metadata files",
+      "sha256": "c569034dd32ee7ade72e0b702a17a52cb0256a955f26a2b5ba26cd7deedab3d9",
+      "text": "  tar_target(Genotypes, c(\"BTx642\", \"RTx430\")),\n  tar_target(Genotypes_Remote, c(\"BT642\", \"RT430\")),\n  tar_target(tissues_lc, c(\"leaf\", \"root\")), tar_target(Tissues, c(\"Leaf\", \"Root\")),\n  tar_target(conditions_lc, c(\"Pre\", \"Post\")), tar_target(Conditions, c(\"Preflowering\", \"Postflowering\", \"Control\")),\n  tar_target(DE_Conditions, setdiff(Conditions, \"Control\")),\n  tar_target(Years, paste0(\"Year\", c(1,2,3,123))),\n  tar_target(Directions, c(\"Down\", \"Up\")),\n  \n  ## Files\n  tar_target(color_scheme_file, \"data/color_scheme.csv\", format = \"file\"),\n  tar_target(gene_annotations_files, paste0(path, \"RemapYear123/data/gene_annotation_orthogroups.tsv\"), format = path_format),\n  tar_target(counts_files, paste0(path, \"RemapYear123/data/\", tissues_lc, \"Counts.zip\"), format = path_format,\n             pattern = cross(tissues_lc), iteration = \"list\"),\n  tar_target(counts_files_gt, paste0(path, Genotypes_Remote, \"Year123/data/\", tissues_lc, \"Counts.zip\"), format = path_format,\n             pattern = cross(Genotypes_Remote, tissues_lc), iteration = \"list\"),\n  tar_target(metadata_files, paste0(path, \"RemapYear123/data/\", tissues_lc, \"_meta.txt\"), format = path_format, pattern = map(tissues_lc), iteration = \"list\"),"
+    },
+    {
+      "line_end": 97,
+      "line_start": 75,
+      "member": "epicon-3-year-transcriptome-v1.0/_targets.R",
+      "role": "Published metadata fields and author barcode cleaning",
+      "sha256": "c569034dd32ee7ade72e0b702a17a52cb0256a955f26a2b5ba26cd7deedab3d9",
+      "text": "  tar_target(\n    metadata,\n    map_dfr(tar_read(metadata_files), read_tsv) %>%\n      select(Barcode = sampleName, Genotype, Condition, Tissue = Sample.type, Year, Time.Point, Library = libraryName, Plot = Block) %>%\n      mutate(Plot = str_replace(Plot, \"Block \", \"\") |> as.numeric()) |> \n      mutate(Genotype = case_when(\n        Genotype == \"BT642\" ~ \"BTx642\",\n        Genotype == \"RT430\" ~ \"RTx430\",\n        Genotype == \"GenoDiff\" ~ \"GenoDiff\")) %>%\n      mutate(Tissue = case_when(\n        Tissue == \"Roots\" ~ \"Root\",\n        Tissue == \"Leaves\" ~ \"Leaf\")) %>%\n      group_by(Genotype, Condition, Tissue, Time.Point) %>%\n      mutate(n_years = n_distinct(Year)) %>%\n      ungroup() %>%\n      mutate(Barcode = clean_epicon_barcode(Barcode)) %>%\n      mutate(Period = if_else(Time.Point > 56, \"Late\", \"Early\"),\n             Drought_Status = case_when(\n               Condition == \"Control\" ~ \"Watered\",\n               Condition == \"Preflowering\" & Period == \"Early\" ~ \"Drought\",\n               Condition == \"Preflowering\" & Period == \"Late\" ~ \"Recovery\",\n               Condition == \"Postflowering\" & Period == \"Early\" ~ \"Watered\",\n               Condition == \"Postflowering\" & Period == \"Late\" ~ \"Drought\"))),"
+    },
+    {
+      "line_end": 576,
+      "line_start": 555,
+      "member": "epicon-3-year-transcriptome-v1.0/_targets.R",
+      "role": "Table S4 export and Library-named expression columns",
+      "sha256": "c569034dd32ee7ade72e0b702a17a52cb0256a955f26a2b5ba26cd7deedab3d9",
+      "text": "  tar_target(tableS4_out, write_table(metadata, \"data/tableS4_metadata.csv\"), format = \"file\"),\n  \n  tar_target(counts_table_pg_btx642_out, annotated_counts_data %>%\n               filter(Genotype == \"BTx642\") %>%\n               select(Gene, Library, Expression) %>%\n               pivot_wider(names_from = \"Library\", values_from = \"Expression\", values_fill = 0) %>%\n               write_table(\"data/counts_table_pg_btx642.csv.bz2\")),\n  tar_target(counts_table_pg_rtx430_out, annotated_counts_data %>%\n               filter(Genotype == \"RTx430\") %>%\n               select(Gene, Library, Expression) %>%\n               pivot_wider(names_from = \"Library\", values_from = \"Expression\", values_fill = 0) %>%\n               write_table(\"data/counts_table_pg_rtx430.csv.bz2\")),\n  tar_target(counts_table_btx642_out, annotated_counts_data_gt %>%\n               filter(str_detect(Gene, \"SbiBTX642\")) %>%\n               select(Gene, Library, Expression) %>%\n               pivot_wider(names_from = \"Library\", values_from = \"Expression\", values_fill = 0) %>%\n               write_table(\"data/counts_table_gt_btx642.csv.bz2\")),\n  tar_target(counts_table_rtx430_out, annotated_counts_data_gt %>%\n               filter(str_detect(Gene, \"SbiRTX430\")) %>%\n               select(Gene, Library, Expression) %>%\n               pivot_wider(names_from = \"Library\", values_from = \"Expression\", values_fill = 0) %>%\n               write_table(\"data/counts_table_gt_rtx430.csv.bz2\")),"
+    },
+    {
+      "line_end": 26,
+      "line_start": 2,
+      "member": "epicon-3-year-transcriptome-v1.0/src/target_functions.R",
+      "role": "Figure 1 condition restriction, also requiring counts membership",
+      "sha256": "edf433c081e93dbb5e12dee98b193440e66d1c45a484d3427f5519ce3cfcb32d",
+      "text": "generate_figure1a <- function(sample_barcodes, metadata, color_scheme) {\n  conditions <- c(\"Postflowering\", \"Preflowering\", \"Control\")\n  time.points <- unique(metadata$Time.Point)\n  years <- paste0(\"Year\", 1:3)\n  tissues <- c(\"Root\", \"Leaf\")\n  genotypes <- c(\"BTx642\", \"RTx430\")\n  \n  exp.design <- expand_grid(\n    Condition = conditions, \n    Time.Point = 5:max(time.points+2), \n    Year = years,\n    Tissue = tissues,\n    Genotype = genotypes) %>% \n    mutate(is_watered = case_when(\n      Condition == \"Control\" ~ \"Watered\", \n      Condition == \"Preflowering\" & Time.Point <= 56 ~ \"Drought\", \n      Condition == \"Preflowering\" & Time.Point > 56 ~ \"Watered\", \n      Condition == \"Postflowering\" & Time.Point <= 56 ~ \"Watered\", \n      Condition == \"Postflowering\" & Time.Point > 56 ~ \"Drought\"))\n  \n  all_samples <- metadata %>% \n    filter(Barcode %in% sample_barcodes) %>% \n    filter(Condition %in% conditions) %>% \n    mutate(Condition = factor(Condition, levels = conditions)) %>% \n    select(Barcode, Condition, Genotype, Year, Time.Point, Tissue)"
+    },
+    {
+      "line_end": 1064,
+      "line_start": 1031,
+      "member": "epicon-3-year-transcriptome-v1.0/src/target_functions.R",
+      "role": "Author barcode parser, read only and not reproduced",
+      "sha256": "edf433c081e93dbb5e12dee98b193440e66d1c45a484d3427f5519ce3cfcb32d",
+      "text": "parse_epicon_barcode <- function(barcode, return_barcode = \"Clean\") {\n  parsed_barcode <- str_match(barcode, pattern = epicon_pattern()) %>% \n    as_tibble(.name_repair = ~c(\"Barcode\", \"Month\", \"Day\", \"Year\", \"Row\", \"Tissue\", \"Plot\")) %>% \n    type.convert(as.is = T)\n  \n  if(is.na(return_barcode) | return_barcode == \"None\") {\n    parsed_barcode <- select(parsed_barcode, -Barcode)\n  } else if(return_barcode == \"Clean\") {\n    parsed_barcode <- parsed_barcode %>% \n      mutate(Row = if_else(Row == 0, as.integer(2), Row)) %>% ## Corrects erroneous Row assignment (set to 2 if entered as 0)\n      mutate(Barcode = sprintf(\n        \"%02d%02d%02d%01d%s%02d\", \n        Month, Day, Year, Row, Tissue, Plot))\n  }\n  \n  return(parsed_barcode)\n}\n################################################################################\nclean_epicon_barcode <- function(barcode) {\n  cleaned_barcode <- parse_epicon_barcode(barcode, return_barcode = \"Clean\") %>% \n    pull(Barcode)\n  \n  return(cleaned_barcode)\n}\n################################################################################\nepicon_pattern <- function() {\n  paste0(\n    \"^(\\\\d{1,2})\", ## Month  ([06]22 16 3 L  01)\n    \"(\\\\d{2})\",    ## Day    ( 06[22]16 3 L  01)\n    \"(\\\\d{2})\",    ## Year   ( 06 22[16]3 L  01)\n    \"(\\\\d{1})\",    ## Row    ( 06 22 16[3]L  01)\n    \"([LRP])\",     ## Tissue ( 06 22 16 3[L] 01)\n    \"(\\\\d{2})\"     ## Plot   ( 06 22 16 3 L [01])\n  )"
+    }
+  ],
+  "inputs": {
+    "archive": "epicon-3-year-transcriptome-v1.0.tar.gz",
+    "count_header_sha256": {
+      "counts_raw_btx642.csv": "68e3a42877a97c0743bbaa91db4da6ab6c7cfc8547e7f5169dd7e11e6ef9c440",
+      "counts_raw_rtx430.csv": "3a1b66a69c1d7a2b8341ef179f7554691cb02eb26f087af8b2d4cc6798fc8b4a"
+    },
+    "files": [
+      {
+        "bytes": 80797553,
+        "file": "counts_raw_btx642.csv",
+        "sha256": "1ae38a43f60b068646270aecc15c340977ab8b45482e5daf9ad242319cfc3ab4",
+        "sha256_reverified": true
+      },
+      {
+        "bytes": 89503707,
+        "file": "counts_raw_rtx430.csv",
+        "sha256": "e9e1cd121bd190d7aec4ecdc8a07967d0c94aa01962fae12a045ced833d315d6",
+        "sha256_reverified": true
+      },
+      {
+        "bytes": 101547,
+        "file": "tableS4_metadata.csv",
+        "sha256": "26aaed7908df0096715839d59893a01e638e553971be34e2a9e1e836bd269791",
+        "sha256_reverified": true
+      }
+    ],
+    "previous_report": "phytoadapt_field_counts.json",
+    "previous_report_sha256": "625839a9cff51940740a6fd63934e3481e93ac977797fcd7efc3aa2be8dd2cf9"
+  },
+  "limitations": [
+    "Raw CSV export construction was not located in the reviewed author code; Library identity is verified from exact published tables and headers.",
+    "Figure 1 additionally intersects sample_barcodes from processed Counts.zip; those matrices were not read, so its exact membership is not independently reproduced.",
+    "QC flags describe these supplied metadata rows, not samples removed upstream.",
+    "No genotype/reference reassignment, gene ID mapping, family completeness, batch pairing or biological-replicate inference is established.",
+    "Library is a sample-library identifier, not an inferred batch label. Control contexts are descriptive only."
+  ],
+  "mapping_output": {
+    "file": "sample_mapping.jsonl",
+    "raw_column_ordinal_includes_GeneID": true,
+    "record_ordinals_exclude_header": true,
+    "rows": 1508,
+    "sha256": "e30c18b1609d055d5a3ddf8af56344d1b67d111db1f659699bb1b328f9500741"
+  },
+  "sample_audit": {
+    "author_identifier_differences": {
+      "Barcode": {
+        "count": 65,
+        "examples": [
+          {
+            "Library": "CWBTY",
+            "author_value": "0927173R17.2",
+            "tableS4_Barcode": "0927173R17"
+          },
+          {
+            "Library": "GGGYO",
+            "author_value": "0626184R20.2",
+            "tableS4_Barcode": "0626184R20"
+          },
+          {
+            "Library": "GPBPA",
+            "author_value": "0703182L17.1",
+            "tableS4_Barcode": "0703182L17"
+          },
+          {
+            "Library": "GPBPG",
+            "author_value": "0710183L17.1",
+            "tableS4_Barcode": "0710183L17"
+          },
+          {
+            "Library": "GPBPH",
+            "author_value": "0717184L01.1",
+            "tableS4_Barcode": "0717184L01"
+          },
+          {
+            "Library": "GPBPN",
+            "author_value": "0717184L05.1",
+            "tableS4_Barcode": "0717184L05"
+          },
+          {
+            "Library": "GPBPS",
+            "author_value": "0717184L12.1",
+            "tableS4_Barcode": "0717184L12"
+          },
+          {
+            "Library": "GPBPU",
+            "author_value": "0717184L14.1",
+            "tableS4_Barcode": "0717184L14"
+          },
+          {
+            "Library": "GPBPW",
+            "author_value": "0717184L17.1",
+            "tableS4_Barcode": "0717184L17"
+          },
+          {
+            "Library": "GPBPZ",
+            "author_value": "0717184L20.1",
+            "tableS4_Barcode": "0717184L20"
+          },
+          {
+            "Library": "GPBSA",
+            "author_value": "0724185L01.1",
+            "tableS4_Barcode": "0724185L01"
+          },
+          {
+            "Library": "GPBSH",
+            "author_value": "0724185L12.1",
+            "tableS4_Barcode": "0724185L12"
+          }
+        ]
+      },
+      "BarcodeJGI": {
+        "count": 179,
+        "examples": [
+          {
+            "Library": "CCHPZ",
+            "author_value": "0622162L02redo",
+            "tableS4_Barcode": "0622162L02"
+          },
+          {
+            "Library": "BZNPT",
+            "author_value": "0803169R15redo",
+            "tableS4_Barcode": "0803169R15"
+          },
+          {
+            "Library": "BOCWZ",
+            "author_value": "0810160L06",
+            "tableS4_Barcode": "0810162L06"
+          },
+          {
+            "Library": "BOCXA",
+            "author_value": "0810160R06",
+            "tableS4_Barcode": "0810162R06"
+          },
+          {
+            "Library": "BOCXB",
+            "author_value": "0810160L11",
+            "tableS4_Barcode": "0810162L11"
+          },
+          {
+            "Library": "BOCXC",
+            "author_value": "0810160R11",
+            "tableS4_Barcode": "0810162R11"
+          },
+          {
+            "Library": "BOCXN",
+            "author_value": "0810160L21",
+            "tableS4_Barcode": "0810162L21"
+          },
+          {
+            "Library": "BOCXO",
+            "author_value": "0810160R21",
+            "tableS4_Barcode": "0810162R21"
+          },
+          {
+            "Library": "BOCSX",
+            "author_value": "0810160L04",
+            "tableS4_Barcode": "0810162L04"
+          },
+          {
+            "Library": "BOCSY",
+            "author_value": "0810160R04",
+            "tableS4_Barcode": "0810162R04"
+          },
+          {
+            "Library": "BOCTB",
+            "author_value": "0810160L14",
+            "tableS4_Barcode": "0810162L14"
+          },
+          {
+            "Library": "BOCTC",
+            "author_value": "0810160R14",
+            "tableS4_Barcode": "0810162R14"
+          }
+        ]
+      },
+      "sampleName": {
+        "count": 60,
+        "examples": [
+          {
+            "Library": "CCHPZ",
+            "author_value": "0622162L02redo",
+            "tableS4_Barcode": "0622162L02"
+          },
+          {
+            "Library": "BZNPT",
+            "author_value": "0803169R15redo",
+            "tableS4_Barcode": "0803169R15"
+          },
+          {
+            "Library": "BOCWZ",
+            "author_value": "0810160L06",
+            "tableS4_Barcode": "0810162L06"
+          },
+          {
+            "Library": "BOCXA",
+            "author_value": "0810160R06",
+            "tableS4_Barcode": "0810162R06"
+          },
+          {
+            "Library": "BOCXB",
+            "author_value": "0810160L11",
+            "tableS4_Barcode": "0810162L11"
+          },
+          {
+            "Library": "BOCXC",
+            "author_value": "0810160R11",
+            "tableS4_Barcode": "0810162R11"
+          },
+          {
+            "Library": "BOCXN",
+            "author_value": "0810160L21",
+            "tableS4_Barcode": "0810162L21"
+          },
+          {
+            "Library": "BOCXO",
+            "author_value": "0810160R21",
+            "tableS4_Barcode": "0810162R21"
+          },
+          {
+            "Library": "BOCSX",
+            "author_value": "0810160L04",
+            "tableS4_Barcode": "0810162L04"
+          },
+          {
+            "Library": "BOCSY",
+            "author_value": "0810160R04",
+            "tableS4_Barcode": "0810162R04"
+          },
+          {
+            "Library": "BOCTB",
+            "author_value": "0810160L14",
+            "tableS4_Barcode": "0810162L14"
+          },
+          {
+            "Library": "BOCTC",
+            "author_value": "0810160R14",
+            "tableS4_Barcode": "0810162R14"
+          }
+        ]
+      }
+    },
+    "author_qc_flags": {
+      "Mislabeled": {
+        "FALSE": 1508
+      },
+      "badSamples": {
+        "FALSE": 1508
+      },
+      "isCorrectedBarcode": {
+        "FALSE": 1337,
+        "TRUE": 171
+      },
+      "questionableSamples": {
+        "FALSE": 1508
+      }
+    },
+    "barcode_difference_interpretation": "Table S4 is the explicit published crosswalk. The author cleans sampleName in _targets.R:90 using target_functions.R:1031-1064, including Row 0 to 2. No such transformation is executed or reimplemented here. Differing author Barcode/sampleName/BarcodeJGI values remain separate provenance fields.",
+    "condition_counts": {
+      "Control": 637,
+      "Postflowering": 311,
+      "Postrewater": 32,
+      "Preflowering": 528
+    },
+    "control_contexts": [
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "119",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "98",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "58",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "59",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "61",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "65",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "68",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "58",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "59",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "61",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "65",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "66",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "7",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "119",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "98",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "58",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "59",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "61",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "65",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "68",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "58",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "59",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "61",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "65",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "66",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "7",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "BTx642",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "112",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "119",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "98",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "58",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "59",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "61",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "65",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "68",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "58",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "59",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "61",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "65",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "66",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "7",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "86",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "98",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "112",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "119",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "98",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 1
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "58",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "59",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "61",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "65",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "68",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 4
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "105",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "14",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "21",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "28",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "35",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "42",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "49",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "56",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "58",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "59",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "61",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "63",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "65",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "66",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "7",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "70",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "77",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 3
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "84",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "86",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "91",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 5
+      },
+      {
+        "Genotype": "RTx430",
+        "Time.Point": "98",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 2
+      }
+    ],
+    "exact_Library_intersection": 1508,
+    "exact_author_libraryName_intersection": 1508,
+    "groups": [
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 40
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 21
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 39
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 52
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 26
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 47
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 57
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 23
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 48
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 39
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 21
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 36
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 58
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 26
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 49
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 54
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 24
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "BTx642",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 48
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 41
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 20
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year1",
+        "samples": 36
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 57
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 25
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year2",
+        "samples": 47
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 70
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 39
+      },
+      {
+        "Condition": "Postrewater",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 16
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Leaf",
+        "Year": "Year3",
+        "samples": 46
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 40
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 21
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year1",
+        "samples": 37
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 57
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 25
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year2",
+        "samples": 47
+      },
+      {
+        "Condition": "Control",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 72
+      },
+      {
+        "Condition": "Postflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 40
+      },
+      {
+        "Condition": "Postrewater",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 16
+      },
+      {
+        "Condition": "Preflowering",
+        "Genotype": "RTx430",
+        "Tissue": "Root",
+        "Year": "Year3",
+        "samples": 48
+      }
+    ],
+    "join_policy": "case-sensitive raw header == Table S4 Library == author libraryName; use the published Barcode verbatim",
+    "literal_Barcode_intersection": 0,
+    "mapping_is_bijective_and_roundtrips": true,
+    "metadata_only_libraries": [],
+    "metadata_rows": 1508,
+    "paper_comparison": {
+      "author_conditions": [
+        "Preflowering",
+        "Postflowering",
+        "Control"
+      ],
+      "condition_scope_equals_reported": true,
+      "condition_scope_samples": 1476,
+      "interpretation": "The published condition restriction explains the numerical difference. This is evidence for a condition-scope difference, not a recovered sample-level paper QC list. No samples are removed by this audit.",
+      "outside_condition_scope": [
+        {
+          "Barcode": "0814188L27",
+          "Library": "GOCZS",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0814188L29",
+          "Library": "GOCZX",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0814188R27",
+          "Library": "GOCZT",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0814188R29",
+          "Library": "GOCZY",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0821185L27",
+          "Library": "GOGAN",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0821185L29",
+          "Library": "GOGAT",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0821185R27",
+          "Library": "GOGAO",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0821185R29",
+          "Library": "GOGAU",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0823187L27",
+          "Library": "GOGBZ",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0823187L29",
+          "Library": "GOGCG",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0823187R27",
+          "Library": "GOGCA",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0823187R29",
+          "Library": "GOGCH",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0828189L27",
+          "Library": "GOGCW",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0828189L29",
+          "Library": "GOGGA",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0828189R27",
+          "Library": "GOGCX",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0828189R29",
+          "Library": "GOGGB",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0911183L27",
+          "Library": "GOGGS",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0911183L29",
+          "Library": "GOGGX",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0911183R27",
+          "Library": "GOGGT",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0911183R29",
+          "Library": "GOGGY",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0913182L27",
+          "Library": "GOGNC",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0913182L29",
+          "Library": "GOGNO",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0913182R27",
+          "Library": "GOGNG",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0913182R29",
+          "Library": "GOGNP",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "FALSE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0918181L27",
+          "Library": "GNXSG",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0918181L29",
+          "Library": "GNXSP",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0918181R27",
+          "Library": "GNXSH",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0918181R29",
+          "Library": "GNXSS",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0925182L27",
+          "Library": "GNXTA",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0925182L29",
+          "Library": "GNXTH",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0925182R27",
+          "Library": "GNXTB",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        },
+        {
+          "Barcode": "0925182R29",
+          "Library": "GNXTN",
+          "author_qc_flags": {
+            "Mislabeled": "FALSE",
+            "badSamples": "FALSE",
+            "isCorrectedBarcode": "TRUE",
+            "questionableSamples": "FALSE"
+          }
+        }
+      ],
+      "outside_condition_scope_groups": [
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "56",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "63",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "65",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "70",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "84",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "86",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "91",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "98",
+          "Tissue": "Leaf",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "56",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "63",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "65",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "70",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "84",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "86",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "91",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        },
+        {
+          "Condition": "Postrewater",
+          "Drought_Status": "NA",
+          "Genotype": "RTx430",
+          "Time.Point": "98",
+          "Tissue": "Root",
+          "Year": "Year3",
+          "samples": 2
+        }
+      ],
+      "outside_condition_scope_samples": 32,
+      "paper_exact_sample_membership_proven": false,
+      "qc_exclusion_inferred_from_count_difference": false,
+      "reported_number_source": "caller supplied; paper membership not independently verified",
+      "reported_samples": 1476
+    },
+    "per_matrix": [
+      {
+        "condition_scope_samples": 708,
+        "file": "counts_raw_btx642.csv",
+        "genotype_counts": {
+          "BTx642": 708
+        },
+        "samples": 708
+      },
+      {
+        "condition_scope_samples": 768,
+        "file": "counts_raw_rtx430.csv",
+        "genotype_counts": {
+          "RTx430": 800
+        },
+        "samples": 800
+      }
+    ],
+    "raw_only_libraries": [],
+    "raw_samples": 1508
+  },
+  "schema_version": 1,
+  "scope": {
+    "author_code_executed": false,
+    "batch_pairings_created": 0,
+    "expression_training_performed": false,
+    "full_count_numeric_audit_rerun": false,
+    "functional_labels_created": 0,
+    "gene_id_mapping_performed": false,
+    "old_report_modified": false,
+    "reference_mapping_performed": false,
+    "sample_filtering_applied": false,
+    "sample_id_normalization": false,
+    "training_admitted": false
+  },
+  "status": "field_sample_mapping_audited_not_admitted"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "resource": "soybean2025_cell_atlas",
+    "file": "root_gene_counts.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270392/suppl/GSE270392_Gm_atlas_Root_RNA_gene_cellstate_counts.txt.gz",
+    "doi": "10.1016/j.cell.2024.10.050",
+    "role": "heldout_regulatory_transfer_candidate",
+    "license": "public GEO data; redistribution terms require review",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T12:37:36.417496+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270392/suppl/GSE270392_Gm_atlas_Root_RNA_gene_cellstate_counts.txt.gz",
+    "status": "failed",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "rice_ACR_celltype_CPM.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/suppl/GSE252040_rice_scATAC_atlas_ACR_celltype_CPM.txt.gz",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "regulatory_pretraining_candidate",
+    "license": "public GEO data; redistribution terms require review",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T12:37:36.415344+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/suppl/GSE252040_rice_scATAC_atlas_ACR_celltype_CPM.txt.gz",
+    "status": "failed",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "resource": "rice2025_cis_atlas",
+    "file": "rice_celltype_specific_ACRs.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/suppl/GSE252040_rice_scATAC_atlas_cell_type_specific_ACRs.txt.gz",
+    "doi": "10.1038/s41477-025-02106-6",
+    "role": "regulatory_pretraining_candidate",
+    "license": "public GEO data; redistribution terms require review",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T12:37:36.415079+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/suppl/GSE252040_rice_scATAC_atlas_cell_type_specific_ACRs.txt.gz",
+    "status": "failed",
+    "error": "TimeoutError: The read operation timed out"
+  }
+]

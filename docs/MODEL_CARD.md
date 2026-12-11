@@ -1,5 +1,7 @@
 # CropStressRank model card
 
+December 2026 audit: the metrics below describe the historical release and are retained as development references. The reconstructed source tables contain identical-sequence and background-family overlap between some splits; the historical family protocol does not isolate every background family. See the [current audit and redesign](../research/RESEARCH_DESIGN_ZH.md). New confirmatory claims require independently locked evaluation data.
+
 ## Model summary
 
 CropStressRank is a sequence-based ensemble for general abiotic-stress gene prioritization and six stress-type binary scores. It uses promoter DNA and a frozen protein-language-model representation. Species names, gene identifiers, dataset identifiers and target stress names are not encoder inputs.

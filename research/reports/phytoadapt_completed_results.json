@@ -1,0 +1,317 @@
+{
+  "model": "PhytoAdaptFM",
+  "status": "development_experiments_completed_not_functionally_validated",
+  "public_encoder_weights_used": false,
+  "sequence_runs": {
+    "diagnostic": {
+      "status": "representation_pretraining_complete",
+      "config": {
+        "width": 384,
+        "heads": 8,
+        "layers": 6,
+        "slots": 32,
+        "dna_patch": 16,
+        "protein_patch": 4,
+        "context_dim": 16,
+        "intervention_dim": 4,
+        "regulatory_outputs": 2,
+        "stresses": 6,
+        "dropout": 0.1,
+        "multiscale": true,
+        "interaction": true,
+        "condition_readback": true
+      },
+      "records_sha256": "6553456729524a77604acfd97d560359800eb07329d2fa74c19ea4811c54991c",
+      "parameters": 25301734,
+      "optimized_parameters": 23515740,
+      "trained_tasks": [
+        "masked_nucleotide",
+        "masked_amino_acid"
+      ],
+      "untrained_tasks": [
+        "functional",
+        "stress_type",
+        "regulatory_delta",
+        "intervention_stress_interaction"
+      ],
+      "samples": {
+        "train": 156407,
+        "val": 27636
+      },
+      "training": {
+        "epochs": 6,
+        "batch_size": 128,
+        "seed": 42,
+        "learning_rate": 0.0002,
+        "mask_probability": 0.2,
+        "sampler": "species_source_modality_balanced_with_replacement",
+        "selection": "macro_validation_reconstruction_loss"
+      },
+      "completed_epochs": 6,
+      "best_macro_validation_reconstruction": 0.9692196965591581,
+      "elapsed_seconds": 2723.9488094821572,
+      "peak_allocated_gib": 8.296586990356445,
+      "peak_reserved_gib": 22.064453125,
+      "development_only": true
+    },
+    "coverage": {
+      "status": "representation_pretraining_complete",
+      "config": {
+        "width": 384,
+        "heads": 8,
+        "layers": 6,
+        "slots": 32,
+        "dna_patch": 16,
+        "protein_patch": 4,
+        "context_dim": 16,
+        "intervention_dim": 4,
+        "regulatory_outputs": 2,
+        "stresses": 6,
+        "dropout": 0.1,
+        "multiscale": true,
+        "interaction": true,
+        "condition_readback": true
+      },
+      "records_sha256": "6553456729524a77604acfd97d560359800eb07329d2fa74c19ea4811c54991c",
+      "parameters": 25301734,
+      "optimized_parameters": 23515740,
+      "trained_tasks": [
+        "masked_nucleotide",
+        "masked_amino_acid"
+      ],
+      "untrained_tasks": [
+        "functional",
+        "stress_type",
+        "regulatory_delta",
+        "intervention_stress_interaction"
+      ],
+      "samples": {
+        "train": 156407,
+        "val": 27636
+      },
+      "training": {
+        "epochs": 6,
+        "batch_size": 256,
+        "val_batch_size": 128,
+        "seed": 42,
+        "learning_rate": 0.0002,
+        "mask_probability": 0.2,
+        "sampler": "complete_coverage_plus_capped_mixture",
+        "extra_fraction": 0.25,
+        "selection": "macro_validation_reconstruction_loss",
+        "draws_per_epoch": 195509,
+        "validation_mask_seed": 1907
+      },
+      "completed_epochs": 6,
+      "best_epoch": 6,
+      "best_macro_validation_reconstruction": 0.9506223046756516,
+      "elapsed_seconds": 3065.212444037199,
+      "peak_allocated_gib": 16.263296604156494,
+      "peak_reserved_gib": 31.716796875,
+      "development_only": true
+    }
+  },
+  "reporter_transfer": {
+    "audit": {
+      "passed": true,
+      "rows": 4787,
+      "source_genes": 910,
+      "interpretation": "same_study_reporter_label_gene_holdout_not_unseen_pretraining_genes_or_external_species"
+    },
+    "seed": 42,
+    "scope": "development_regulatory_sequence_intervention_not_stress_gene_benchmark",
+    "units": "published_log2_reporter_activity_difference",
+    "selection": "source_gene_balanced_validation_MSE_only",
+    "metric_weighting": "equal_source_gene_total_weight_except_explicitly_pooled_spearman",
+    "split_sizes": {
+      "train": 3473,
+      "val": 598,
+      "test": 716
+    },
+    "training": {
+      "epochs": 15,
+      "patience": 4,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "seed": 42
+    },
+    "records_sha256": "23401e5d981b12f5b8dedb92fdaa02c6e89be56e360a5388b0d9607e2d143ac3",
+    "models": {
+      "Zero change": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 1.2437387400226037,
+            "mae": 0.8723364690864691,
+            "r2": -0.009760580761597915,
+            "pooled_spearman": null,
+            "direction_accuracy": 0.0
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 1.7104547210113117,
+            "mae": 0.9751752313343222,
+            "r2": -9.744340174111521e-05,
+            "pooled_spearman": null,
+            "direction_accuracy": 0.0016899766899766899
+          }
+        }
+      },
+      "Training mean": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 1.232103458717144,
+            "mae": 0.8289919076767582,
+            "r2": -0.0003141849629819671,
+            "pooled_spearman": null,
+            "direction_accuracy": 0.750975035065944
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 1.714983876130579,
+            "mae": 0.9344157710587411,
+            "r2": -0.002745626016520175,
+            "pooled_spearman": null,
+            "direction_accuracy": 0.753947063037972
+          }
+        }
+      },
+      "Exact 4-mer Ridge": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 0.2618180493216447,
+            "mae": 0.3772685630890703,
+            "r2": 0.7874364309564821,
+            "pooled_spearman": 0.7824316270114109,
+            "direction_accuracy": 0.9417955781592143
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 0.31344185826002646,
+            "mae": 0.4054689254299804,
+            "r2": 0.8167315408877928,
+            "pooled_spearman": 0.77298866339842,
+            "direction_accuracy": 0.9530320689411598
+          }
+        },
+        "alpha": 0.1,
+        "validation_mse": 0.2731389632740839
+      },
+      "GATC motif Ridge": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 0.23234531630459376,
+            "mae": 0.3619147895440362,
+            "r2": 0.8113646106056808,
+            "pooled_spearman": 0.7541339489616908,
+            "direction_accuracy": 0.9426697040333403
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 0.2747278229218885,
+            "mae": 0.36968329673894373,
+            "r2": 0.8393675144039724,
+            "pooled_spearman": 0.7763230313857968,
+            "direction_accuracy": 0.9545419227237408
+          }
+        },
+        "alpha": 0.01,
+        "features": [
+          "reference_motif_count",
+          "motif_count_delta",
+          "length_delta"
+        ],
+        "motif_source": "10.1038/s41588-024-01907-3",
+        "validation_mse": 0.27551862465397375
+      },
+      "PhytoAdaptFM_from_scratch": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 0.27237425953179806,
+            "mae": 0.3994398188711392,
+            "r2": 0.7788661061692586,
+            "pooled_spearman": 0.7621755312976931,
+            "direction_accuracy": 0.9338401497492407
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 0.3391295554713044,
+            "mae": 0.42204212829569615,
+            "r2": 0.8017120259060178,
+            "pooled_spearman": 0.7684936191732455,
+            "direction_accuracy": 0.9450766405311859
+          }
+        },
+        "best_epoch": 5,
+        "completed_epochs": 9,
+        "validation_mse": 0.28939336439938934,
+        "pretraining_epoch": null
+      },
+      "PhytoAdaptFM_pretrained": {
+        "test": {
+          "delta_35S": {
+            "n_variants": 716,
+            "mse": 0.2815883951409884,
+            "mae": 0.4026151446765584,
+            "r2": 0.7713853784050151,
+            "pooled_spearman": 0.7522482991467516,
+            "direction_accuracy": 0.9318976478067387
+          },
+          "delta_pTRP1": {
+            "n_variants": 716,
+            "mse": 0.36026891610462475,
+            "mae": 0.43063274785167643,
+            "r2": 0.7893519088770028,
+            "pooled_spearman": 0.766259426424044,
+            "direction_accuracy": 0.9477961432506886
+          }
+        },
+        "best_epoch": 6,
+        "completed_epochs": 10,
+        "validation_mse": 0.2956679521350968,
+        "pretraining_epoch": 6
+      }
+    }
+  },
+  "encoding_integration": {
+    "model": "PhytoAdaptFM",
+    "task": "representation_only",
+    "records": 5,
+    "dimensions": 384,
+    "checkpoint_epoch": 6,
+    "checkpoint_sha256": "2ab60ac9fe7228b7277362b6cf125439097fa986faddf31aec23421a8487666c",
+    "input_sha256": "7be758462408c431ee5801cb548c9be6775b3f791638d37eceeac0ced5e3fdc6",
+    "inference_seconds_excluding_model_load": 5.94104980211705,
+    "untrained_tasks": [
+      "functional",
+      "stress_type",
+      "regulatory_delta",
+      "intervention_stress_interaction"
+    ],
+    "stress_predictions_emitted": false,
+    "input_limits": {
+      "max_bp": 2048,
+      "max_aa": 6144,
+      "dna_truncation": "TSS_proximal_suffix",
+      "protein_truncation": "N_terminal_prefix"
+    },
+    "truncated_records": {
+      "dna": 0,
+      "protein": 0
+    }
+  },
+  "external_functional_performance": null,
+  "stress_type_performance": null,
+  "new_similarity_partition_trained": false,
+  "interpretation": "Masked-sequence pretraining has not improved this reporter task over the same randomly initialized architecture. All comparisons are retained; these are not stress-gene classification results.",
+  "input_artifact_sha256": {
+    "runs/phytoadapt_sequence_v1/completed.json": "193906105f9550b8c3a3a715603e4d7ed96bc963305ba862d957175359327d90",
+    "runs/phytoadapt_sequence_coverage_v2/completed.json": "5998250e47f152c7e7f59ef9ce214289e14da06081a4d8176d2d32287970e1f6",
+    "runs/phytoadapt_reporter_comparison_v1/results.json": "7fa7073ac7f6898925f655153a35710b10271ab058775d5cf600e16e0a074006",
+    "runs/phytoadapt_encode_coverage.json": "df71b852b201d723930975c85d9beaf11191e4634818ccd5aac0720f552c0ec1"
+  }
+}

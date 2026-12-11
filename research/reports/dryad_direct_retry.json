@@ -1,0 +1,52 @@
+[
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "files.json",
+    "url": "https://datadryad.org/api/v2/versions/400541/files",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:13:02.141439+00:00",
+    "status": "downloaded_validated",
+    "bytes": 1468,
+    "sha256": "1e72b2ab38b46ea1626c27221b8616cb469408411e0f2df3063ceca9f48958ba"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "record.json",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.qrfj6q5s4",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:13:02.141229+00:00",
+    "status": "downloaded_validated",
+    "bytes": 3742,
+    "sha256": "b9b60790b5adc78a1012c2aee19777c60e078cfa59577057c336e4dbe296b3ba"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "Archive.zip",
+    "url": "https://datadryad.org/api/v2/files/4397729/download",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:13:02.163915+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+    "resource": "arabidopsis2025_complete_screen",
+    "file": "README.md",
+    "url": "https://datadryad.org/api/v2/files/4397732/download",
+    "doi": "10.5061/dryad.qrfj6q5s4",
+    "role": "complete_perturbation_screen_candidate",
+    "license": "CC0-1.0",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:13:02.172817+00:00",
+    "status": "failed",
+    "error": "HTTPError: HTTP Error 401: Unauthorized"
+  }
+]

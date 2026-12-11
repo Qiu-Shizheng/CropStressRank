@@ -1,0 +1,49 @@
+{
+  "resources": [
+    {
+      "id": "plant2024_sequence_interventions",
+      "doi": "10.1038/s41588-024-01907-3",
+      "role": "measured_sequence_reporter_and_edited_fragment_activity",
+      "license": "article CC BY 4.0; retain source attribution and inspect dataset terms",
+      "files": [{"name": "supplementary_tables.xlsx", "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-024-01907-3/MediaObjects/41588_2024_1907_MOESM4_ESM.xlsx"}]
+    },
+    {
+      "id": "phytoexpr2024",
+      "doi": "10.1073/pnas.2319811121",
+      "role": "multispecies_sequence_expression_and_reporter_candidate",
+      "license": "verify Figshare dataset license; article CC BY-NC-ND 4.0",
+      "files": [{"name": "figshare_record.json", "url": "https://api.figshare.com/v2/articles/24417085/versions/1"}]
+    },
+    {
+      "id": "rice2017_hkt_alleles",
+      "doi": "10.1371/journal.pgen.1006823",
+      "role": "ion_partition_phenotypes_and_allele_experiments_not_generic_stress_labels",
+      "license": "CC BY",
+      "files": [
+        {"name": "phenotypes.xlsx", "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006823.s025"},
+        {"name": "variants.xlsx", "url": "https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=10.1371/journal.pgen.1006823.s028"}
+      ]
+    },
+    {
+      "id": "rice2026_drought_salinity_leaf",
+      "doi": "10.1111/nph.71378",
+      "role": "matched_condition_regulatory_pretraining_candidate_not_functional_gene_labels",
+      "license": "public GEO metadata; verify processed-data reuse terms separately",
+      "files": [{"name": "GSE313726_family.soft.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/soft/GSE313726_family.soft.gz"}]
+    },
+    {
+      "id": "arabidopsis2026_leaf_drought",
+      "doi": "10.1038/s41477-026-02254-3",
+      "role": "development_stage_matched_drought_response_candidate",
+      "license": "public GEO metadata; verify processed-data reuse terms separately",
+      "files": [{"name": "GSE290214_family.soft.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE290nnn/GSE290214/soft/GSE290214_family.soft.gz"}]
+    },
+    {
+      "id": "sorghum2026_field_timecourse",
+      "doi": "10.1111/tpj.70657",
+      "role": "genotype_by_drought_by_year_response_candidate",
+      "license": "check archive metadata before redistribution",
+      "files": [{"name": "zenodo_record.json", "url": "https://zenodo.org/api/records/17438045"}]
+    }
+  ]
+}

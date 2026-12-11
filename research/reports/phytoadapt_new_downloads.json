@@ -1,0 +1,44 @@
+[
+  {
+    "resource": "arabidopsis2026_leaf_drought",
+    "file": "GSE290214_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE290nnn/GSE290214/soft/GSE290214_family.soft.gz",
+    "doi": "10.1038/s41477-026-02254-3",
+    "role": "development_stage_matched_drought_response_candidate",
+    "license": "public GEO metadata; verify processed-data reuse terms separately",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:56:28.613586+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE290nnn/GSE290214/soft/GSE290214_family.soft.gz",
+    "status": "downloaded_validated",
+    "bytes": 4213,
+    "sha256": "a896b60049793940b4a9c1dc34abe754ed7ee0f6f43b4e66b3beec9e696d3083"
+  },
+  {
+    "resource": "sorghum2026_field_timecourse",
+    "file": "zenodo_record.json",
+    "url": "https://zenodo.org/api/records/17438045",
+    "doi": "10.1111/tpj.70657",
+    "role": "genotype_by_drought_by_year_response_candidate",
+    "license": "check archive metadata before redistribution",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:56:28.616074+00:00",
+    "final_url": "https://zenodo.org/api/records/17438045",
+    "status": "downloaded_validated",
+    "bytes": 3729,
+    "sha256": "702fdc1de4a11bbe90c5f0deb298f714ce93fd0fccfc68ad852a796f4c1c6d47"
+  },
+  {
+    "resource": "rice2026_drought_salinity_leaf",
+    "file": "GSE313726_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/soft/GSE313726_family.soft.gz",
+    "doi": "10.1111/nph.71378",
+    "role": "matched_condition_regulatory_pretraining_candidate_not_functional_gene_labels",
+    "license": "public GEO metadata; verify processed-data reuse terms separately",
+    "admission": "quarantine",
+    "retrieved_at": "2026-12-11T13:56:28.609463+00:00",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/soft/GSE313726_family.soft.gz",
+    "status": "downloaded_validated",
+    "bytes": 5169,
+    "sha256": "a481054d8f6512c87037e79df398bc581bc709c1d7e697299362ec4267e73cd6"
+  }
+]

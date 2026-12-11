@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-11",
+  "status": "author_annotated_object_located_not_extracted",
+  "series": "GSE313726",
+  "doi": "10.1111/nph.71378",
+  "informational_registry_only": true,
+  "formal_condition_pretraining_authorized": false,
+  "large_downloads_performed": false,
+  "jobs_submitted": 0,
+  "rna_relabeling_performed": false,
+  "functional_labels_created": 0,
+  "existing_outputs_modified": false,
+  "resources": [
+    {
+      "id": "geo_family_metadata",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313726&targ=all&form=text&view=full",
+      "status": "http_200_read_in_memory",
+      "bytes": 230239,
+      "response_sha256": "f62cbae275379c9ae049ad2c9fb9d67ae40a363cb94ad1da3bff7a91c4911b9a",
+      "samples": 11,
+      "sample_processing_matches_existing_registry": 11
+    },
+    {
+      "id": "author_annotated_seurat_object",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/GSE313726_OsLeafStressIntegrated.rds",
+      "status": "head_http_200_body_not_downloaded",
+      "content_length_bytes": 897951595,
+      "body_sha256": null,
+      "reported_format": "Seurat v5 R object",
+      "reported_annotation_columns": ["TissueSystem", "CellAnnotation"],
+      "annotation_column_evidence": "GEO sample data_processing fields; object itself not inspected",
+      "object_contents_verified": false,
+      "barcode_to_celltype_mapping_extracted": false,
+      "unverified": [
+        "sample identity metadata column",
+        "original barcode to Seurat cell-name mapping",
+        "retained-cell set and per-sample exclusions",
+        "annotation vocabulary and missing annotations",
+        "raw RNA count assay and layers",
+        "object loading memory requirement"
+      ]
+    },
+    {
+      "id": "geo_supplement_directory",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/",
+      "status": "http_200_listing_inspected",
+      "bytes": 802,
+      "response_sha256": "c05558ae49a1b8c2d2e64fb3085a01a89814a1c514c385e5a2b9297e9fbc35bb",
+      "standalone_annotation_table_listed": false
+    },
+    {
+      "id": "geo_filelist",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/filelist.txt",
+      "status": "http_200_read_in_memory",
+      "bytes": 2783,
+      "response_sha256": "96d5e9fab2864df62e0a6713e70024c7c838a10f2d2fb72c60ecaf7214024a06",
+      "raw_tar_bytes": 664094720,
+      "listed_sample_files": 33,
+      "local_files_matching_listed_sizes": 33
+    },
+    {
+      "id": "primary_article",
+      "url": "https://doi.org/10.1111/nph.71378",
+      "publisher_url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71378",
+      "status": "publisher_full_text_inspected",
+      "reported_final_nuclei": 126139,
+      "reported_broad_tissue_proportions": "conserved across treatments and biological replicates",
+      "current_population_composition_verified": false
+    },
+    {
+      "id": "lab_public_repositories",
+      "url": "https://api.github.com/orgs/Wilkins-Lab/repos?per_page=100",
+      "human_url": "https://github.com/Wilkins-Lab",
+      "status": "http_200_public_listing_inspected",
+      "bytes": 10855,
+      "response_sha256": "6715af4ef1f4037ad239db874d460940d42e6b307bceb028d3135349fba0306b",
+      "repositories_returned": ["Poplar2021", "SegmentGRN2023"],
+      "rice_study_pipeline_located": false,
+      "absence_claim_scope": "inspected public organization listing and exact study searches only"
+    },
+    {
+      "id": "ggplantmap_visualization_code",
+      "url": "https://github.com/leonardojo/ggPlantmap",
+      "inspected_commit": "48dd0fcc2d211469b3db888d81938c350211ac2d",
+      "readme_url": "https://github.com/leonardojo/ggPlantmap/blob/48dd0fcc2d211469b3db888d81938c350211ac2d/README.md",
+      "status": "readme_and_untruncated_repository_tree_inspected",
+      "tree_response_sha256": "887c3824e42428399bc1a4ab19afe623d075e72cfa6cfe42e37da594ed59a3fb",
+      "rice_object": "ggPm.Os.leaf.crosssection",
+      "role": "anatomical_polygon_visualization_not_nucleus_barcode_annotation"
+    },
+    {
+      "id": "rice_efp_entry_point",
+      "url": "https://bar.utoronto.ca/efp_rice/cgi-bin/efpWeb.cgi?dataSource=rice_single_cell",
+      "status": "http_200_browser_html_only_dataset_values_not_validated",
+      "bytes": 4860,
+      "response_sha256": "3c881b716acd4ae34fd8297597d5de55143a25889b195e46fc6bb4b35c420ec1",
+      "barcode_mapping_found": false
+    },
+    {
+      "id": "supplementary_figures_and_methods",
+      "url": "https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.71378&file=nph71378-sup-0001-FigureS1-S20.pdf",
+      "status": "publisher_listing_only_not_downloaded",
+      "listed_size": "14.7 MB",
+      "qc_targets": ["Figure S6", "Figure S7", "Methods S1"]
+    },
+    {
+      "id": "supplementary_tables",
+      "url": "https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.71378&file=nph71378-sup-0002-TableS1-S14.xlsx",
+      "status": "publisher_listing_verified_web_tool_retrieval_unavailable_not_downloaded",
+      "listed_size": "5.9 MB",
+      "qc_target": "Table S1",
+      "table_contents_inspected": false,
+      "marker_or_DEG_labels_activated": false
+    }
+  ],
+  "local_qc": {
+    "current_nuclei": 142567,
+    "paper_final_nuclei": 126139,
+    "unreconciled_nuclei_difference": 16428,
+    "difference_fraction_of_current": 0.11523003219538884,
+    "cause_of_difference_verified": false,
+    "counts_dtype": "int64",
+    "union_features": 34893,
+    "max_gene_sample_sum": 1343677,
+    "sample_totals_matching_existing_audit": 11,
+    "current_matrix_headers_matching_existing_audit": 11,
+    "recorded_hashes_matching_successful_download_records": 33,
+    "matrix_bodies_rescanned_this_task": false,
+    "obvious_local_truncation_detected": false,
+    "upstream_completeness_certified": false,
+    "per_cell_chloroplast_threshold_evaluated": false,
+    "celltype_composition_evaluated": false,
+    "prefix_summaries_are_new_biological_labels": false
+  },
+  "preserved_local_fingerprints": [
+    {
+      "path": "research/data/phytoadapt_rice/sample_counts.npz",
+      "sha256": "aede540f6eba5496b0cabb13f7b6780561b3d5697bfd80a0a9b98cc454bbfdd5"
+    },
+    {
+      "path": "research/data/phytoadapt_rice_contrasts/contrasts.npz",
+      "sha256": "170bd96b4848a86951b8ae2db3a42e9b7ab6b857bf829f0dc2ce1b25c7b9cc9a"
+    },
+    {
+      "path": "research/reports/phytoadapt_rice_counts.json",
+      "sha256": "f9d1b0fc3b2f7232cbb21a31d8f48efbe9db80ad4382b809f4a202a36d13807f"
+    },
+    {
+      "path": "research/reports/phytoadapt_rice_reproducibility.json",
+      "sha256": "5ddddfcc056400d13e1e5748e9392f929be85cd48188cdfe8a86131544b7ab81"
+    }
+  ],
+  "next_action_if_separately_authorized": "Recover author metadata and retained barcodes; verify exact sample-plus-barcode joins before any new cell-type pseudobulk diagnostic.",
+  "required_mapping_fields": [
+    "original sample or GSM accession",
+    "original barcode",
+    "Seurat cell name",
+    "author retained-cell or QC membership",
+    "TissueSystem",
+    "CellAnnotation"
+  ],
+  "measurement_ceiling_estimated": false,
+  "biological_replicates_per_condition": 2,
+  "gene_correlations_are_descriptive": true,
+  "pseudoreplication_confidence_intervals": false,
+  "family_completeness_established": false,
+  "external_performance_claim": false
+}

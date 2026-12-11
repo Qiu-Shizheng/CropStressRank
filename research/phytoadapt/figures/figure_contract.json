@@ -1,0 +1,24 @@
+{
+  "architecture": {
+    "claim": "Architectural information flow, not validated biological mechanisms",
+    "archetype": "schematic",
+    "dimensions_inches": [
+      7.2,
+      7.2
+    ],
+    "text_box_bounds_checked": true
+  },
+  "pretraining": {
+    "claim": "Observed sequence reconstruction learning relative to train-fitted unigram baselines",
+    "archetype": "quantitative_grid",
+    "independent_runs": 1,
+    "confidence_intervals": "not_available_single_seed",
+    "not_functional_performance": true
+  },
+  "backend": "Python matplotlib",
+  "exports": [
+    "PNG300dpi",
+    "PDF",
+    "SVG_editable_text"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "10.1111/nph.71378",
+  "accession": "GSE313726",
+  "status": "hold_formal_condition_supervision_pending_cell_type_and_noise_review",
+  "inputs_retained": true,
+  "development_targets_retained": true,
+  "source_data_rejected": false,
+  "functional_labels_created": 0,
+  "audit_report": "phytoadapt_rice_reproducibility.json",
+  "joint_replicate_spearman": {
+    "mild_drought": 0.2957420991357803,
+    "moderate_drought": 0.04887200682248302,
+    "mild_salt": 0.21844070177423147,
+    "moderate_salt": 0.20893651705432903
+  },
+  "interpretation": "The current whole-sample log2(CPM+1) response representation mixes developmental composition, within-cell changes and measurement noise. Low agreement across all genes is a diagnostic, not a universal biological signal ceiling or proof the original study is poor quality.",
+  "required_actions": [
+    "Recover author cell-type and final QC barcode annotations",
+    "Reconstruct sample-by-celltype pseudobulk with biological replicates retained",
+    "Specify expression/noise filtering without validation-outcome selection",
+    "Compare train-only normalization and count-based response models",
+    "Check source-independent replicate reproducibility before formal task admission"
+  ],
+  "forbidden_shortcuts": [
+    "Treating cells as independent biological replicates",
+    "Selecting genes by favorable validation response agreement",
+    "Turning DEG or response direction into validated resistance labels",
+    "Calling development same-study gene validation an independent external experiment"
+  ]
+}

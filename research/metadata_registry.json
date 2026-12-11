@@ -1,0 +1,36 @@
+{
+  "resources": [
+    {
+      "id": "rice2025_cis_atlas",
+      "doi": "10.1038/s41477-025-02106-6",
+      "role": "sample_and_processing_metadata",
+      "license": "public GEO record",
+      "files": [
+        {"name": "GSE252040_family.soft.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE252nnn/GSE252040/soft/GSE252040_family.soft.gz"},
+        {"name": "author_code.zip", "url": "https://api.github.com/repos/yanhaidong1/scATAC-seq_cross_species/zipball/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb"},
+        {"name": "author_README.md", "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/README.md"},
+        {"name": "author_build_coverage_data.R", "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/input_required_scripts/build_coverage_data.R"},
+        {"name": "author_plot_all_figures.R", "url": "https://raw.githubusercontent.com/yanhaidong1/scATAC-seq_cross_species/adbb740eb7816560a7a2ec48b0dda58dc4f66bdb/plot_all_figures_cross_species_123123.R"}
+      ]
+    },
+    {
+      "id": "soybean2025_cell_atlas",
+      "doi": "10.1016/j.cell.2024.10.050",
+      "role": "sample_and_processing_metadata",
+      "license": "public GEO record",
+      "files": [{"name": "GSE270392_family.soft.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE270nnn/GSE270392/soft/GSE270392_family.soft.gz"}]
+    },
+    {
+      "id": "arabidopsis2025_complete_screen",
+      "doi": "10.5061/dryad.qrfj6q5s4",
+      "role": "complete_perturbation_screen_candidate",
+      "license": "CC0-1.0",
+      "files": [
+        {"name": "record.json", "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.qrfj6q5s4"},
+        {"name": "files.json", "url": "https://datadryad.org/api/v2/versions/400541/files"},
+        {"name": "Archive.zip", "url": "https://datadryad.org/downloads/file_stream/4397729", "sha256": "34a7d477b112889a70883de2015c9458643b00e39a488bf531c99ebb79d7725c"},
+        {"name": "README.md", "url": "https://datadryad.org/downloads/file_stream/4397732", "sha256": "d83ea73f966e0828221084bd86f38a4133be6367710065a1ece5f86448a10c71"}
+      ]
+    }
+  ]
+}

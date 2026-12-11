@@ -1,0 +1,59 @@
+{
+  "train_records": 156407,
+  "groups": 46,
+  "smallest_group": 1,
+  "largest_group": 90785,
+  "original": {
+    "expected_unique_records": 24390.686831176597,
+    "expected_unique_fraction": 0.1559437034862672,
+    "effective_sample_size": 220.14900187725974,
+    "max_probability_over_uniform": 3400.1521739130444,
+    "min_probability_over_uniform": 0.03745279698092245
+  },
+  "mixture": {
+    "expected_unique_records": 87856.6757367838,
+    "expected_unique_fraction": 0.5617183101573702,
+    "effective_sample_size": 48293.785319534814,
+    "max_probability_over_uniform": 20.0,
+    "min_probability_over_uniform": 0.7187960284163954
+  },
+  "original_simulated_epochs": [
+    {
+      "epoch": 1,
+      "unique_records": 24579,
+      "cumulative_unique_records": 24579
+    },
+    {
+      "epoch": 2,
+      "unique_records": 24288,
+      "cumulative_unique_records": 36785
+    },
+    {
+      "epoch": 3,
+      "unique_records": 24403,
+      "cumulative_unique_records": 45943
+    },
+    {
+      "epoch": 4,
+      "unique_records": 24387,
+      "cumulative_unique_records": 53512
+    },
+    {
+      "epoch": 5,
+      "unique_records": 24282,
+      "cumulative_unique_records": 60094
+    },
+    {
+      "epoch": 6,
+      "unique_records": 24572,
+      "cumulative_unique_records": 66005
+    }
+  ],
+  "coverage_sampler_extra_fraction": 0.25,
+  "coverage_sampler": {
+    "draws": 195509,
+    "unique_records": 156407,
+    "complete_coverage": true,
+    "interpretation": "All training records once, followed by capped group-mixture enrichment; counts reflect sampling only, not model performance."
+  }
+}

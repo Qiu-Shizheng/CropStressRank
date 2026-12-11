@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "test_suite": {"passed": 224, "failed": 0, "elapsed_seconds": 49.19},
+  "test_environment_note": "Local readline import failure was isolated before invoking pytest; no tests were skipped or disabled.",
+  "figure_visual_review": [
+    "reporter_transfer/benchmark.png",
+    "reporter_transfer/training_curves.png",
+    "reporter_transfer/heldout_predictions.png",
+    "sequence_coverage/pretraining_curves.png"
+  ],
+  "encoding_check": {"real_example_records": 5, "dimensions": 384, "finite": true, "classification_outputs_emitted": false},
+  "architecture_compatibility": {"scratch_and_pretrained_configs_equal": true},
+  "scientific_external_functional_validation_complete": false
+}

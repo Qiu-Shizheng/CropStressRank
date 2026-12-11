@@ -1,0 +1,24 @@
+{
+  "retrieval_date": "2026-12-11",
+  "resources": [
+    {
+      "id": "plantcad2_small",
+      "title": "PlantCAD2: A DNA foundation model for interpreting genomes across flowering plants",
+      "doi": "10.1016/j.xgen.2026.101329",
+      "role": "candidate_pretrained_dna_backbone",
+      "license": "Apache-2.0 per checkpoint metadata",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "files": [
+        {"name": "config.json", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/config.json"},
+        {"name": "README.md", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/README.md"},
+        {"name": "configuration_caduceus.py", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/configuration_caduceus.py"},
+        {"name": "modeling_caduceus.py", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/modeling_caduceus.py"},
+        {"name": "modeling_rcps.py", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/modeling_rcps.py"},
+        {"name": "special_tokens_map.json", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/special_tokens_map.json"},
+        {"name": "tokenizer.json", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/tokenizer.json"},
+        {"name": "tokenizer_config.json", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/tokenizer_config.json"},
+        {"name": "pytorch_model.bin", "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768/resolve/f756c255cb76e9f538c3acec04acf4214ed03fb3/pytorch_model.bin"}
+      ]
+    }
+  ]
+}

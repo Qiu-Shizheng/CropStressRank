@@ -1,0 +1,179 @@
+{
+  "evaluation_scope": {
+    "description": "Same-study reporter-label-held-out source-gene connected groups",
+    "functional_stress_labels": false,
+    "held_out_species_test": false,
+    "independent_external_test": false,
+    "limitations": [
+      "Not a stress intervention or whole-plant tolerance label",
+      "Exact-sequence/gene grouping is not a homology-held-out test",
+      "Report parent/gene-balanced metrics; variants are not independent replicates",
+      "Matched reference/edited activities are labels, not sequence-model input features"
+    ],
+    "stage_A_unlabeled_pretraining_may_see_source_genes": true
+  },
+  "matches_verified_workbook_cohort": true,
+  "method": {
+    "delta_interpretation": "log2 reporter activity ratio edited/reference",
+    "experimental_repeats_design": 3,
+    "mix2_biosamples_35S": [
+      "SAMN37144164",
+      "SAMN37144166",
+      "SAMN37144168"
+    ],
+    "mix2_biosamples_pTRP1": [
+      "SAMN37144165",
+      "SAMN37144167",
+      "SAMN37144169"
+    ],
+    "motif_counting": "nonoverlapping matches after uppercase conversion",
+    "motif_direction_filter": false,
+    "motif_regex": "[CT][ACG]GATC[CGT][AG]",
+    "parent_join": "S4.Sequence index OP1 == S3.Sequence index OP1 (exact ID, not row number)",
+    "replicate_aggregation": "Published aggregate values; no invented replicate values, counts per row or SEs",
+    "replicate_measurements_in_records": false,
+    "reporter_effect_sign_filter": false,
+    "s3_activities_used": false,
+    "s3_fields_read": [
+      "Sequence index OP1",
+      "Sequence",
+      "Origin",
+      "Origin relative position"
+    ],
+    "script": "research/phytoadapt/prepare_reporter.py",
+    "script_sha256": "3fa875506b41a540051e254d105ac17d82773533c75478a1693c7b67a3b13ce2",
+    "selection": "S4 add_ or eliminateGATC_{c2a,empty,shuffle}_; four finite matched activities",
+    "sequence_truncation": false,
+    "targets": {
+      "delta_35S": "S4.modified_35S - S4.unmodified_35S",
+      "delta_pTRP1": "S4.modified_pTRP1 - S4.unmodified_pTRP1"
+    },
+    "unit": "log2_activity",
+    "zero_net_motif_changes_retained": true
+  },
+  "outputs": {
+    "records.csv": {
+      "bytes": 2898174,
+      "sha256": "e31edeb36de474deb8893ffcb2175e69ddccfa561139d12353c5a239ab823fcd"
+    },
+    "records.jsonl": {
+      "bytes": 5722055,
+      "sha256": "23401e5d981b12f5b8dedb92fdaa02c6e89be56e360a5388b0d9607e2d143ac3"
+    }
+  },
+  "schema_version": 1,
+  "selection_counts": {
+    "gatc_design_rows": 4814,
+    "incomplete_two_backbone_rows": 27,
+    "missing_modified_35S": 4,
+    "missing_modified_pTRP1": 23,
+    "missing_unmodified_35S": 4,
+    "missing_unmodified_pTRP1": 23,
+    "outside_gatc_design": 13115,
+    "s3_parent_rows": 11986,
+    "s4_rows": 17929
+  },
+  "source": {
+    "article_url": "https://www.nature.com/articles/s41588-024-01907-3",
+    "bioproject": "PRJNA1009032",
+    "doi": "10.1038/s41588-024-01907-3",
+    "host_accession": "Col-0",
+    "host_species": "Arabidopsis thaliana",
+    "license": "CC-BY-4.0",
+    "license_scope": "Publisher article and supplementary material; not inferred for raw SRA data",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "non_maize_non_soybean_targets_only": true,
+    "source_species": "Arabidopsis thaliana",
+    "title": "Widespread position-dependent transcriptional regulatory sequences in plants",
+    "workbook_bytes": 12695463,
+    "workbook_filename": "supplementary_tables.xlsx",
+    "workbook_sha256": "49e7be547d6175ef42e8def4dbda809b934459320444f1fda2b19c8a659b800b",
+    "workbook_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-024-01907-3/MediaObjects/41588_2024_1907_MOESM4_ESM.xlsx"
+  },
+  "split_policy": {
+    "assignment": "first 64 bits of sha256('42|' + group_id); [0,.70), [.70,.85), [.85,1)",
+    "components": 910,
+    "cross_split_overlap_counts": {
+      "gene": 0,
+      "parent": 0,
+      "sequence": 0
+    },
+    "fractions_are_expected_not_exact": true,
+    "group_id": "sha256(compact JSON of sorted unique [kind,value] grouping tokens)",
+    "grouping": [
+      "source_gene",
+      "parent_id",
+      "identical_sequence_across_ref_and_alt_roles"
+    ],
+    "largest_component_records": 45,
+    "seed": 42,
+    "target_fractions": {
+      "test": 0.15,
+      "train": 0.7,
+      "val": 0.15
+    }
+  },
+  "splits": {
+    "test": {
+      "components": 143,
+      "functional_stress_labels": 0,
+      "host_species": {
+        "arabidopsis": 716
+      },
+      "parents": 158,
+      "records": 716,
+      "reporter_delta_labels": 1432,
+      "source_genes": 143,
+      "source_species": {
+        "arabidopsis": 716
+      },
+      "zero_net_motif_controls": 2
+    },
+    "train": {
+      "components": 648,
+      "functional_stress_labels": 0,
+      "host_species": {
+        "arabidopsis": 3473
+      },
+      "parents": 724,
+      "records": 3473,
+      "reporter_delta_labels": 6946,
+      "source_genes": 648,
+      "source_species": {
+        "arabidopsis": 3473
+      },
+      "zero_net_motif_controls": 9
+    },
+    "val": {
+      "components": 119,
+      "functional_stress_labels": 0,
+      "host_species": {
+        "arabidopsis": 598
+      },
+      "parents": 131,
+      "records": 598,
+      "reporter_delta_labels": 1196,
+      "source_genes": 119,
+      "source_species": {
+        "arabidopsis": 598
+      },
+      "zero_net_motif_controls": 1
+    }
+  },
+  "task": "matched_reporter_sequence_edit_delta",
+  "totals": {
+    "components": 910,
+    "functional_stress_labels": 0,
+    "host_species": {
+      "arabidopsis": 4787
+    },
+    "parents": 1013,
+    "records": 4787,
+    "reporter_delta_labels": 9574,
+    "source_genes": 910,
+    "source_species": {
+      "arabidopsis": 4787
+    },
+    "zero_net_motif_controls": 12
+  }
+}

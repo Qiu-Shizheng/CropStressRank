@@ -1,0 +1,36 @@
+{
+  "records": 184043,
+  "connected_components": 53691,
+  "split_counts": {
+    "train": 159012,
+    "val": 25031
+  },
+  "cross_partition_component_count": 0,
+  "species_split_counts": {
+    "train:rice": 30439,
+    "val:rice": 4955,
+    "val:foxtail_millet": 626,
+    "train:foxtail_millet": 3589,
+    "train:sorghum": 3815,
+    "val:sorghum": 653,
+    "train:switchgrass": 4549,
+    "val:switchgrass": 783,
+    "train:arabidopsis": 23340,
+    "val:arabidopsis": 4005,
+    "train:wheat": 93280,
+    "val:wheat": 14009
+  },
+  "records_without_protein_similarity_coverage": 14079,
+  "changed_split_records": 45153,
+  "seed": 42,
+  "validation_fraction_target": 0.15,
+  "labels_used_to_partition": false,
+  "model_trained_on_new_partition": false,
+  "biological_orthology_established": false,
+  "strict_complete_family_claim": false,
+  "warning": "Operational similarity holdout only. DNA-only records retain incomplete family coverage. Retraining is mandatory; previous checkpoints have seen the new validation set.",
+  "input_sha256": "6553456729524a77604acfd97d560359800eb07329d2fa74c19ea4811c54991c",
+  "output_sha256": "f7b4d29cd0a3f9c35a20f21680547d8bd9dc147e7643662350451e5cf47aa101",
+  "clusters_sha256": "db4676db9ffdbaa629dae728cf8e4c4d4898fb2876e75f9cd928d98f56258fee",
+  "worker_sha256": "5db9ce135d47ad0740ed176b326fbbe9cf856d49ba57ea6cfd78bc80bfc6b92f"
+}

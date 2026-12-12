@@ -1,6 +1,8 @@
 # PhytoAdaptFM
 
-**Current evaluation** · [Task map and measured transfer results (中文)](research/phytoadapt/TRANSFER_ZH.md) · [Figure](research/phytoadapt/figures/transfer/transfer.pdf) · [Source tables](research/reports/transfer/)
+**Current evaluation** · [Cross-study drought prediction (中文)](research/phytoadapt/STUDY_TRANSFER_ZH.md) · [Run the CPU models](research/phytoadapt/STUDY_REPLAY.md) · [Data and results](research/reports/study/) · [Earlier task map](research/phytoadapt/TRANSFER_ZH.md)
+
+StudySet and RepeatSet learn from historical expression measurements. The research bundle includes held-species weights and a maize example. Its scores describe transcriptional changes, not crop tolerance. See the [study figure](research/phytoadapt/figures/study/study.pdf).
 
 **Research update, December 2026:** [PhytoAdaptFM](research/phytoadapt/README.md) is the new from-scratch plant adaptation model. It develops raw DNA/protein representations, condition-guided regulatory prediction and experimentally grounded functional transfer. Read the [detailed Chinese design](research/phytoadapt/README_ZH.md) and [measured status](research/phytoadapt/STATUS_ZH.md). No public-model weights are used by the new encoder, and new external functional performance has not yet been established.
 

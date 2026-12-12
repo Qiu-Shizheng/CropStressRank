@@ -1,0 +1,15 @@
+{
+  "model": "97410b988fadd97844f1d1eeb3e6cf681d391c8a9fc4884f5a8eb152f6972d03",
+  "fits": "868c4a52c149b28b5dbaa79ef25d45ac690744a147a0a7125c624c2ebf47b7ae",
+  "weights": {
+    "arabidopsis_history_42.npz": "49338cb654b2df85df6a62eddb9631e30ba306d0c7e1e2b974f4b304d18ee176",
+    "arabidopsis_history_43.npz": "2bf8fe220b075f3ebe4c60aaa472cf16b7de4a896c8c2657e72fbd6b5f3112ec",
+    "arabidopsis_history_44.npz": "6be98d5a8450bbccd82ae74d6c86158e397ce8a6cc5cc7c2fce9e9bbd7a0d44d",
+    "maize_history_42.npz": "c92c048ec3dc9e5f3c3185ebecab31a78f84d52f365a67e3266c14a6c74ec940",
+    "maize_history_43.npz": "531c431863a71e5ae88bf83110503a1f356516aebeddde210b2d6a54451896e2",
+    "maize_history_44.npz": "82b750b89ea5f3b9f6e7acc30f7137fa571c2a8578d7745c76e02edcfb3b1328",
+    "rice_history_42.npz": "d086189209f04ad00220b74ff8bb5f7c3d00af16c63e9a007039b90e1ee0fc35",
+    "rice_history_43.npz": "4b18d5093bf9f5edf00c59f91a3b937986ff04b3536f67c300604b1ab26d5c84",
+    "rice_history_44.npz": "7d73733b072fcb02a38cb5d97a6b35b15403b8b4642db69710feccb4ca322993"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "trainer": "2369c87db23e896294c56683b203753673865a782074aaf69a606446505adc24",
+  "cohort": "248d3b92773eb845ef395bc59510c2c5a43fd2451f298360aa401b7302ca009e",
+  "weights": {
+    "arabidopsis_repeat_42.npz": "e46a6aa3c25a1fd1f73b39c4b8e00139b4b30fbb44ed0aefb486a8df0abae226",
+    "arabidopsis_repeat_43.npz": "f65b76e3bf407781119d7c669b3e62170d52b89a1ef11973390d121fd1d48f9a",
+    "arabidopsis_repeat_44.npz": "5c5cd5257f0aa2d8d0f45e16c111927479041b64b4ad9f7c7e46b430b3af860c",
+    "maize_repeat_42.npz": "d0692aabc1e7d5f68e3b3076f8b6ba66c537c8c0c4927931fe648d21a02cf4a8",
+    "maize_repeat_43.npz": "19da20f5ecc0fdd8a0c7a1e0f1c8f2b0ca5f5c9f36d3db11e1a7225252076562",
+    "maize_repeat_44.npz": "e7e6383ade4b9c62cb658cb33c279feff269daef787996729d54298ef4c5ea04",
+    "rice_repeat_42.npz": "5fa904d4e8a279c5c6a4fb86dc8a89cabc217a4544a343f1da85d25dd7e2dd42",
+    "rice_repeat_43.npz": "9cef7b630e8325f16fc73854229243f880c1f3690825bb4a6002325e46e3bc1b",
+    "rice_repeat_44.npz": "7c9b2d7478dafd8725dd9329e3797cc47bce517fcc15d298c82b969c069e88f5"
+  }
+}

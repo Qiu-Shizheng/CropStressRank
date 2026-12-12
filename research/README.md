@@ -1,6 +1,6 @@
 # PhytoAdaptFM research rebuild
 
-Start with the [current task register, negative results and replication guide](phytoadapt/TRANSFER_ZH.md). All new models are research experiments. The released package is unchanged.
+Start with [masked-study transfer](phytoadapt/STUDY_TRANSFER_ZH.md), the [CPU reproduction guide](phytoadapt/STUDY_REPLAY.md) and [prior task register](phytoadapt/TRANSFER_ZH.md). All new models are research experiments. The released package is unchanged.
 
 The active main model is [PhytoAdaptFM](phytoadapt/README.md), implemented and pretrained from scratch. Its [Chinese design](phytoadapt/README_ZH.md) supersedes the public-backbone candidate described in the initial audit. The released inference model remains available through `cropstressrank`; research checkpoints have separate provenance and are not replacements for release weights.
 

@@ -1,6 +1,6 @@
 # PhytoAdaptFM
 
-**Latest evidence** · [Transfer study and replication guide](TRANSFER_ZH.md) · [Results](../reports/transfer/) · [Figure](figures/transfer/transfer.pdf).
+**Latest evidence** · [Drought study](STUDY_TRANSFER_ZH.md) · [Run the two CPU models](STUDY_REPLAY.md) · [Results](../reports/study/) · [Figure](figures/study/study.pdf) · [Previous experiments](TRANSFER_ZH.md).
 
 The paired sequence and temporal models are separate experimental systems. A catalogue rank estimates retrieval of an annotation. The field model needs historical expression data. Neither is a validated predictor of crop tolerance.
 

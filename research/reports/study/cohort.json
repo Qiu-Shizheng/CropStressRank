@@ -1,0 +1,2009 @@
+{
+  "species": {
+    "arabidopsis": {
+      "contrasts": [
+        {
+          "control": {
+            "SAMD00218962": [
+              "DRR221901"
+            ],
+            "SAMD00218963": [
+              "DRR221902"
+            ]
+          },
+          "drought": {
+            "SAMD00218964": [
+              "DRR221903"
+            ],
+            "SAMD00218965": [
+              "DRR221904"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJDB9678",
+          "source": "PRJDB9678",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "whole_plant"
+        },
+        {
+          "control": {
+            "SAMEA3554078": [
+              "ERR1025325"
+            ],
+            "SAMEA3554079": [
+              "ERR1025326"
+            ]
+          },
+          "drought": {
+            "SAMEA3554080": [
+              "ERR1025327"
+            ],
+            "SAMEA3554081": [
+              "ERR1025328"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJEB10930",
+          "source": "PRJEB10930",
+          "stage": "",
+          "subclass": "t11",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA3554082": [
+              "ERR1025329"
+            ],
+            "SAMEA3554083": [
+              "ERR1025330"
+            ],
+            "SAMEA3554084": [
+              "ERR1025331"
+            ]
+          },
+          "drought": {
+            "SAMEA3554085": [
+              "ERR1025332"
+            ],
+            "SAMEA3554086": [
+              "ERR1025333"
+            ],
+            "SAMEA3554087": [
+              "ERR1025334"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJEB10930",
+          "source": "PRJEB10930",
+          "stage": "",
+          "subclass": "t13",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA3554088": [
+              "ERR1025335"
+            ],
+            "SAMEA3554089": [
+              "ERR1025336"
+            ],
+            "SAMEA3554090": [
+              "ERR1025337"
+            ]
+          },
+          "drought": {
+            "SAMEA3554091": [
+              "ERR1025338"
+            ],
+            "SAMEA3554092": [
+              "ERR1025339"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJEB10930",
+          "source": "PRJEB10930",
+          "stage": "",
+          "subclass": "t15",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA3554093": [
+              "ERR1025340"
+            ],
+            "SAMEA3554094": [
+              "ERR1025341"
+            ],
+            "SAMEA3554095": [
+              "ERR1025342"
+            ]
+          },
+          "drought": {
+            "SAMEA3554096": [
+              "ERR1025343"
+            ],
+            "SAMEA3554097": [
+              "ERR1025344"
+            ],
+            "SAMEA3554098": [
+              "ERR1025345"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJEB10930",
+          "source": "PRJEB10930",
+          "stage": "",
+          "subclass": "t17",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN05504885": [
+              "SRR3993528"
+            ],
+            "SAMN05504886": [
+              "SRR3993529"
+            ],
+            "SAMN05504887": [
+              "SRR3993540"
+            ]
+          },
+          "drought": {
+            "SAMN05504888": [
+              "SRR3993549"
+            ],
+            "SAMN05504889": [
+              "SRR3993550"
+            ],
+            "SAMN05504890": [
+              "SRR3993551"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA336152",
+          "source": "PRJNA336152",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN09948148": [
+              "SRR7779227"
+            ],
+            "SAMN09948149": [
+              "SRR7779226"
+            ],
+            "SAMN09948150": [
+              "SRR7779225"
+            ]
+          },
+          "drought": {
+            "SAMN09948121": [
+              "SRR7779219"
+            ],
+            "SAMN09948154": [
+              "SRR7779221"
+            ],
+            "SAMN09948155": [
+              "SRR7779220"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA489081",
+          "source": "PRJNA489081",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "root"
+        },
+        {
+          "control": {
+            "SAMN15719209": [
+              "SRR12380984"
+            ],
+            "SAMN15719210": [
+              "SRR12380983"
+            ]
+          },
+          "drought": {
+            "SAMN15719213": [
+              "SRR12380980"
+            ],
+            "SAMN15719214": [
+              "SRR12380979"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA651514",
+          "source": "PRJNA651514",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN21872910": [
+              "SRR16090792"
+            ],
+            "SAMN21872911": [
+              "SRR16090793"
+            ],
+            "SAMN21872912": [
+              "SRR16090794"
+            ]
+          },
+          "drought": {
+            "SAMN21872907": [
+              "SRR16090789"
+            ],
+            "SAMN21872908": [
+              "SRR16090790"
+            ],
+            "SAMN21872909": [
+              "SRR16090791"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA766686",
+          "source": "PRJNA766686",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN29906932": [
+              "SRR20440100"
+            ],
+            "SAMN29906933": [
+              "SRR20440101"
+            ]
+          },
+          "drought": {
+            "SAMN29906926": [
+              "SRR20440094"
+            ],
+            "SAMN29906928": [
+              "SRR20440096"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA861282",
+          "source": "PRJNA861282",
+          "stage": "",
+          "subclass": "em",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN29906920": [
+              "SRR20440088"
+            ],
+            "SAMN29906922": [
+              "SRR20440090"
+            ]
+          },
+          "drought": {
+            "SAMN29906914": [
+              "SRR20440082"
+            ],
+            "SAMN29906915": [
+              "SRR20440083"
+            ],
+            "SAMN29906916": [
+              "SRR20440084"
+            ]
+          },
+          "genotype": "Col-0",
+          "project": "PRJNA861282",
+          "source": "PRJNA861282",
+          "stage": "",
+          "subclass": "exp",
+          "tissue": "leaf"
+        }
+      ],
+      "projects": {
+        "PRJDB9678": {
+          "accepted_runs": 4,
+          "ena_sha256": "5c9364bb4612f0f79a4c5314826da1d7e8a0d7cda038ce781a8527f7b21d50d7",
+          "excluded": {
+            "unmatched_material_or_condition": 12
+          },
+          "screened": 16
+        },
+        "PRJEB10930": {
+          "accepted_runs": 21,
+          "ena_sha256": "4034130135d044146e405087418151dcedaa096eba2f366b97628d089bf80327",
+          "excluded": {},
+          "screened": 21
+        },
+        "PRJEB15161": {
+          "accepted_runs": 0,
+          "excluded": {
+            "one BioSample per arm": 16
+          },
+          "screened": 16
+        },
+        "PRJNA315516": {
+          "accepted_runs": 0,
+          "excluded": {
+            "combined treatments": 59
+          },
+          "screened": 59
+        },
+        "PRJNA336152": {
+          "accepted_runs": 6,
+          "ena_sha256": "75d05ddf4f6562bf31d2f1c813047a42c346ac72a4d7ad17a46ab8e897a36314",
+          "excluded": {
+            "unmatched_material_or_condition": 10
+          },
+          "screened": 16
+        },
+        "PRJNA394661": {
+          "accepted_runs": 0,
+          "excluded": {
+            "chemical treatments": 28
+          },
+          "screened": 28
+        },
+        "PRJNA489081": {
+          "accepted_runs": 6,
+          "ena_sha256": "d0afc4e6297449821692078039ee74760e62c9c60dee6ebba0aab8fc29bb6f59",
+          "excluded": {
+            "unmatched_material_or_condition": 5
+          },
+          "screened": 11
+        },
+        "PRJNA494179": {
+          "accepted_runs": 0,
+          "excluded": {
+            "time zero comparator and mixed library designs": 19
+          },
+          "screened": 19
+        },
+        "PRJNA511671": {
+          "accepted_runs": 0,
+          "excluded": {
+            "shared cross-species experiment": 19
+          },
+          "screened": 19
+        },
+        "PRJNA592062": {
+          "accepted_runs": 0,
+          "excluded": {
+            "co-treatment, insufficient distinct samples": 12
+          },
+          "screened": 12
+        },
+        "PRJNA651514": {
+          "accepted_runs": 4,
+          "ena_sha256": "b4a9f6eede7394a53004999c442445a73692f4cd6fd58971cfd16f3ea8b0c3a4",
+          "excluded": {},
+          "screened": 4
+        },
+        "PRJNA664437": {
+          "accepted_runs": 0,
+          "excluded": {
+            "one BioSample per wild-type arm": 18
+          },
+          "screened": 18
+        },
+        "PRJNA766686": {
+          "accepted_runs": 6,
+          "ena_sha256": "723b640d1a078b0260e4db43829c6a844e7aaa7aedec5ed6613937c10178ff67",
+          "excluded": {
+            "unmatched_material_or_condition": 6
+          },
+          "screened": 12
+        },
+        "PRJNA818809": {
+          "accepted_runs": 0,
+          "excluded": {
+            "PEG proxy": 5
+          },
+          "screened": 5
+        },
+        "PRJNA861282": {
+          "accepted_runs": 9,
+          "ena_sha256": "326127987293a321b21df4d49360967f4c243ebbbae509faf17f3697f34e433f",
+          "excluded": {
+            "unmatched_material_or_condition": 10
+          },
+          "screened": 19
+        }
+      },
+      "runs": 56,
+      "samples": 56,
+      "sha256": "356b0b08024968ffad6fd86d270563cab573fd4cd5b26510240461ef72733cb5",
+      "source": {
+        "annotations": {
+          "insufficient_runs": 102,
+          "mapping_below_50_or_unresolved": 209,
+          "matrix_runs_without_annotation": 0,
+          "not_in_matrix": 32,
+          "selected_runs": 275,
+          "unclassified": 174,
+          "unspecified_background": 541
+        },
+        "arrays_sha256": "1fdfd9b01130e858727e6c281cf360206ea57176d57ef37b238bd03941f1fd9f",
+        "dna": {
+          "matched": 26166,
+          "upstream_sha256": "32e923806e719956ee6b36fde072749c553d81259bd52ba20e76af62b4fae7e1",
+          "valid": 20626
+        },
+        "genes": 27537,
+        "invalid_totals": [],
+        "runs": 1301,
+        "sha256": "6861e14dcc14dc5f66ec48c0ccba7e64ad1ec21b0843bbc3670eeec2eada3f49",
+        "source": "378673c5322d275c7b88366ad776259b9c334bb3c0d31b7ceb9b468a107308ad",
+        "totals": [
+          0.0,
+          999999.9998620087,
+          1000000.0000049972,
+          1000000.0001339999,
+          1000000.6129429963
+        ]
+      },
+      "sources": [
+        "PRJDB9678",
+        "PRJEB10930",
+        "PRJNA336152",
+        "PRJNA489081",
+        "PRJNA651514",
+        "PRJNA766686",
+        "PRJNA861282"
+      ],
+      "unique_projects": 7
+    },
+    "maize": {
+      "contrasts": [
+        {
+          "control": {
+            "SAMEA5414933": [
+              "ERR3212285"
+            ],
+            "SAMEA5414934": [
+              "ERR3212286"
+            ],
+            "SAMEA5414935": [
+              "ERR3212287"
+            ]
+          },
+          "drought": {
+            "SAMEA5414921": [
+              "ERR3212273"
+            ],
+            "SAMEA5414922": [
+              "ERR3212274"
+            ],
+            "SAMEA5414923": [
+              "ERR3212275"
+            ]
+          },
+          "genotype": "RIL89",
+          "project": "PRJEB31651",
+          "source": "PRJEB31651",
+          "stage": "seedling",
+          "subclass": "4daa",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA5414936": [
+              "ERR3212288"
+            ],
+            "SAMEA5414937": [
+              "ERR3212289"
+            ],
+            "SAMEA5414938": [
+              "ERR3212290"
+            ]
+          },
+          "drought": {
+            "SAMEA5414924": [
+              "ERR3212276"
+            ],
+            "SAMEA5414925": [
+              "ERR3212277"
+            ],
+            "SAMEA5414926": [
+              "ERR3212278"
+            ]
+          },
+          "genotype": "RIL89",
+          "project": "PRJEB31651",
+          "source": "PRJEB31651",
+          "stage": "seedling",
+          "subclass": "5daa",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA5414939": [
+              "ERR3212291"
+            ],
+            "SAMEA5414940": [
+              "ERR3212292"
+            ],
+            "SAMEA5414941": [
+              "ERR3212293"
+            ]
+          },
+          "drought": {
+            "SAMEA5414927": [
+              "ERR3212279"
+            ],
+            "SAMEA5414928": [
+              "ERR3212280"
+            ],
+            "SAMEA5414929": [
+              "ERR3212281"
+            ]
+          },
+          "genotype": "RIL89",
+          "project": "PRJEB31651",
+          "source": "PRJEB31651",
+          "stage": "seedling",
+          "subclass": "6daa",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMEA5414942": [
+              "ERR3212294"
+            ],
+            "SAMEA5414945": [
+              "ERR3212297"
+            ]
+          },
+          "drought": {
+            "SAMEA5414930": [
+              "ERR3212282"
+            ],
+            "SAMEA5414931": [
+              "ERR3212283"
+            ],
+            "SAMEA5414932": [
+              "ERR3212284"
+            ]
+          },
+          "genotype": "RIL89",
+          "project": "PRJEB31651",
+          "source": "PRJEB31651",
+          "stage": "seedling",
+          "subclass": "7daa",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN06560325": [
+              "SRR5344453"
+            ],
+            "SAMN06560326": [
+              "SRR5344560",
+              "SRR5344568"
+            ]
+          },
+          "drought": {
+            "SAMN06560327": [
+              "SRR5344570",
+              "SRR5344571"
+            ],
+            "SAMN06560328": [
+              "SRR5344572"
+            ]
+          },
+          "genotype": "B73",
+          "project": "PRJNA378714",
+          "source": "PRJNA378714",
+          "stage": "seedling",
+          "subclass": "3d",
+          "tissue": "seedling"
+        },
+        {
+          "control": {
+            "SAMN06618421": [
+              "SRR5358814"
+            ],
+            "SAMN06618422": [
+              "SRR5358813"
+            ]
+          },
+          "drought": {
+            "SAMN06618417": [
+              "SRR5358818"
+            ],
+            "SAMN06618418": [
+              "SRR5358817"
+            ]
+          },
+          "genotype": "H082183",
+          "project": "PRJNA379712",
+          "source": "PRJNA379712",
+          "stage": "vegetative",
+          "subclass": "m",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN06618429": [
+              "SRR5358806"
+            ],
+            "SAMN06618430": [
+              "SRR5358805"
+            ]
+          },
+          "drought": {
+            "SAMN06618425": [
+              "SRR5358810"
+            ],
+            "SAMN06618426": [
+              "SRR5358809"
+            ]
+          },
+          "genotype": "H082183",
+          "project": "PRJNA379712",
+          "source": "PRJNA379712",
+          "stage": "vegetative",
+          "subclass": "s",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN06618423": [
+              "SRR5358812"
+            ],
+            "SAMN06618424": [
+              "SRR5358811"
+            ]
+          },
+          "drought": {
+            "SAMN06618419": [
+              "SRR5358816"
+            ],
+            "SAMN06618420": [
+              "SRR5358815"
+            ]
+          },
+          "genotype": "Lv28",
+          "project": "PRJNA379712",
+          "source": "PRJNA379712",
+          "stage": "vegetative",
+          "subclass": "m",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN06618431": [
+              "SRR5358804"
+            ],
+            "SAMN06618432": [
+              "SRR5358803"
+            ]
+          },
+          "drought": {
+            "SAMN06618427": [
+              "SRR5358808"
+            ],
+            "SAMN06618428": [
+              "SRR5358807"
+            ]
+          },
+          "genotype": "Lv28",
+          "project": "PRJNA379712",
+          "source": "PRJNA379712",
+          "stage": "vegetative",
+          "subclass": "s",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN07210979": [
+              "SRR5674383"
+            ],
+            "SAMN07210980": [
+              "SRR5674384"
+            ],
+            "SAMN07210981": [
+              "SRR5674385"
+            ]
+          },
+          "drought": {
+            "SAMN07210985": [
+              "SRR5674389"
+            ],
+            "SAMN07210986": [
+              "SRR5674376"
+            ],
+            "SAMN07210987": [
+              "SRR5674377"
+            ]
+          },
+          "genotype": "B73",
+          "project": "PRJNA389717",
+          "source": "PRJNA389717",
+          "stage": "grain_filling",
+          "subclass": "time1",
+          "tissue": "ear"
+        },
+        {
+          "control": {
+            "SAMN07210982": [
+              "SRR5674386"
+            ],
+            "SAMN07210983": [
+              "SRR5674387"
+            ],
+            "SAMN07210984": [
+              "SRR5674388"
+            ]
+          },
+          "drought": {
+            "SAMN07210988": [
+              "SRR5674378"
+            ],
+            "SAMN07210989": [
+              "SRR5674379"
+            ],
+            "SAMN07210990": [
+              "SRR5674375"
+            ]
+          },
+          "genotype": "B73",
+          "project": "PRJNA389717",
+          "source": "PRJNA389717",
+          "stage": "grain_filling",
+          "subclass": "time2",
+          "tissue": "ear"
+        },
+        {
+          "control": {
+            "SAMN11940235": [
+              "SRR9185069"
+            ],
+            "SAMN11940236": [
+              "SRR9185068"
+            ]
+          },
+          "drought": {
+            "SAMN11940229": [
+              "SRR9185075"
+            ],
+            "SAMN11940230": [
+              "SRR9185074"
+            ]
+          },
+          "genotype": "B104",
+          "project": "PRJNA545969",
+          "source": "PRJNA545969",
+          "stage": "vegetative",
+          "subclass": "matched",
+          "tissue": "ear"
+        },
+        {
+          "control": {
+            "SAMN11940233": [
+              "SRR9185071"
+            ],
+            "SAMN11940234": [
+              "SRR9185070"
+            ]
+          },
+          "drought": {
+            "SAMN11940227": [
+              "SRR9185077"
+            ],
+            "SAMN11940228": [
+              "SRR9185076"
+            ]
+          },
+          "genotype": "B104",
+          "project": "PRJNA545969",
+          "source": "PRJNA545969",
+          "stage": "reproductive",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN12797619": [
+              "SRR10153101"
+            ],
+            "SAMN12797621": [
+              "SRR10153100"
+            ]
+          },
+          "drought": {
+            "SAMN12797603": [
+              "SRR10153113"
+            ],
+            "SAMN12797604": [
+              "SRR10153112"
+            ]
+          },
+          "genotype": "B104",
+          "project": "PRJNA573054",
+          "source": "PRJNA573054",
+          "stage": "vegetative",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN12797614": [
+              "SRR10153105"
+            ],
+            "SAMN12797615": [
+              "SRR10153104"
+            ]
+          },
+          "drought": {
+            "SAMN12797628": [
+              "SRR10153117"
+            ],
+            "SAMN12797629": [
+              "SRR10153116"
+            ]
+          },
+          "genotype": "DH4866",
+          "project": "PRJNA573054",
+          "source": "PRJNA573054",
+          "stage": "vegetative",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN12797607": [
+              "SRR10153109"
+            ],
+            "SAMN12797608": [
+              "SRR10153108"
+            ]
+          },
+          "drought": {
+            "SAMN12797624": [
+              "SRR10153121"
+            ],
+            "SAMN12797625": [
+              "SRR10153120"
+            ]
+          },
+          "genotype": "W22",
+          "project": "PRJNA573054",
+          "source": "PRJNA573054",
+          "stage": "vegetative",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144793": [
+              "SRR11933380"
+            ],
+            "SAMN15144794": [
+              "SRR11933369"
+            ]
+          },
+          "drought": {
+            "SAMN15144790": [
+              "SRR11933414"
+            ],
+            "SAMN15144791": [
+              "SRR11933402"
+            ]
+          },
+          "genotype": "B11",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144814": [
+              "SRR11932921"
+            ],
+            "SAMN15144815": [
+              "SRR11932920"
+            ]
+          },
+          "drought": {
+            "SAMN15144810": [
+              "SRR11932926"
+            ],
+            "SAMN15144811": [
+              "SRR11932924"
+            ]
+          },
+          "genotype": "By804",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144823": [
+              "SRR11932911"
+            ],
+            "SAMN15144824": [
+              "SRR11932910"
+            ]
+          },
+          "drought": {
+            "SAMN15144819": [
+              "SRR11932916"
+            ],
+            "SAMN15144820": [
+              "SRR11932915"
+            ]
+          },
+          "genotype": "By813",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144832": [
+              "SRR11932877"
+            ],
+            "SAMN15144833": [
+              "SRR11932876"
+            ]
+          },
+          "drought": {
+            "SAMN15144828": [
+              "SRR11932906"
+            ],
+            "SAMN15144829": [
+              "SRR11932881"
+            ]
+          },
+          "genotype": "CHANG72",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144929": [
+              "SRR11932950"
+            ],
+            "SAMN15144930": [
+              "SRR11932949"
+            ]
+          },
+          "drought": {
+            "SAMN15144925": [
+              "SRR11932978"
+            ],
+            "SAMN15144926": [
+              "SRR11932953"
+            ]
+          },
+          "genotype": "CIMBL22",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144935": [
+              "SRR11932943"
+            ],
+            "SAMN15144936": [
+              "SRR11932942"
+            ]
+          },
+          "drought": {
+            "SAMN15144931": [
+              "SRR11932947"
+            ],
+            "SAMN15144932": [
+              "SRR11932946"
+            ]
+          },
+          "genotype": "CIMBL23",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144944": [
+              "SRR11932932"
+            ],
+            "SAMN15144945": [
+              "SRR11932931"
+            ]
+          },
+          "drought": {
+            "SAMN15144940": [
+              "SRR11932938"
+            ],
+            "SAMN15144941": [
+              "SRR11932935"
+            ]
+          },
+          "genotype": "CIMBL28",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15144987": [
+              "SRR11932848"
+            ],
+            "SAMN15144988": [
+              "SRR11932847"
+            ]
+          },
+          "drought": {
+            "SAMN15144984": [
+              "SRR11932851"
+            ],
+            "SAMN15144985": [
+              "SRR11932850"
+            ]
+          },
+          "genotype": "CIMBL56",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15145079": [
+              "SRR11933176"
+            ],
+            "SAMN15145080": [
+              "SRR11933175"
+            ]
+          },
+          "drought": {
+            "SAMN15145075": [
+              "SRR11933180"
+            ],
+            "SAMN15145076": [
+              "SRR11933179"
+            ]
+          },
+          "genotype": "CML163",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15145119": [
+              "SRR11933132"
+            ],
+            "SAMN15145120": [
+              "SRR11933131"
+            ]
+          },
+          "drought": {
+            "SAMN15145115": [
+              "SRR11933136"
+            ],
+            "SAMN15145116": [
+              "SRR11933135"
+            ]
+          },
+          "genotype": "CML360",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15145269": [
+              "SRR11933371"
+            ],
+            "SAMN15145270": [
+              "SRR11933370"
+            ]
+          },
+          "drought": {
+            "SAMN15145265": [
+              "SRR11933375"
+            ],
+            "SAMN15145266": [
+              "SRR11933374"
+            ]
+          },
+          "genotype": "J4112",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15145327": [
+              "SRR11933307"
+            ],
+            "SAMN15145328": [
+              "SRR11933306"
+            ]
+          },
+          "drought": {
+            "SAMN15145324": [
+              "SRR11933310"
+            ],
+            "SAMN15145325": [
+              "SRR11933309"
+            ]
+          },
+          "genotype": "S22",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN15145412": [
+              "SRR11932965"
+            ],
+            "SAMN15145413": [
+              "SRR11932964"
+            ]
+          },
+          "drought": {
+            "SAMN15145408": [
+              "SRR11932970"
+            ],
+            "SAMN15145409": [
+              "SRR11932969"
+            ]
+          },
+          "genotype": "Zheng58",
+          "project": "PRJNA637522",
+          "source": "PRJNA637522",
+          "stage": "seedling",
+          "subclass": "matched",
+          "tissue": "leaf"
+        }
+      ],
+      "projects": {
+        "PRJEB31651": {
+          "accepted_runs": 23,
+          "ena_sha256": "501e9a78ba33604d4eaca03cb77bd2fdffe5f2ba5751ca481edf89a34a476eda",
+          "excluded": {
+            "unmatched_material_or_condition": 2
+          },
+          "screened": 25
+        },
+        "PRJEB50145": {
+          "accepted_runs": 0,
+          "excluded": {
+            "opaque sample numbers": 18
+          },
+          "screened": 18
+        },
+        "PRJNA274333": {
+          "accepted_runs": 0,
+          "excluded": {
+            "transgenic time series without matching controls": 6
+          },
+          "screened": 6
+        },
+        "PRJNA291919": {
+          "accepted_runs": 0,
+          "ena_sha256": "3170eb31adca036ba7eae513efcd3265c38026778c20e5f9a77ed6d6dc0e8ce7",
+          "excluded": {
+            "fewer_than_two_samples_per_arm": 33
+          },
+          "screened": 33
+        },
+        "PRJNA378714": {
+          "accepted_runs": 6,
+          "ena_sha256": "b1f323e36e480509aec3ff4928b74b303d2f82882f1f0fd1091a663d93366df4",
+          "excluded": {
+            "fewer_than_two_samples_per_arm": 3,
+            "unmatched_material_or_condition": 3
+          },
+          "screened": 12
+        },
+        "PRJNA379712": {
+          "accepted_runs": 16,
+          "ena_sha256": "ec181727fb93c9a093576317d75acd9a449d6be73364e6d0536315e36b65c11d",
+          "excluded": {},
+          "screened": 16
+        },
+        "PRJNA389717": {
+          "accepted_runs": 12,
+          "ena_sha256": "af20174f5b23670cace8ba558daf76647c63c5b7a45ec5ed9ce32ac71f6ccad7",
+          "excluded": {
+            "unmatched_material_or_condition": 3
+          },
+          "screened": 15
+        },
+        "PRJNA511671": {
+          "accepted_runs": 0,
+          "excluded": {
+            "shared cross-species experiment": 14
+          },
+          "screened": 14
+        },
+        "PRJNA545969": {
+          "accepted_runs": 8,
+          "ena_sha256": "25e70329b9de25179f58f9f5b2c3f7d58b5221c4c57874cb64a4c1f04807a490",
+          "excluded": {
+            "unmatched_material_or_condition": 4
+          },
+          "screened": 12
+        },
+        "PRJNA573054": {
+          "accepted_runs": 12,
+          "ena_sha256": "1c0cb6a51c4b7a6ba4788ac662776e03fc732a465dd1d082eaac1d45d631af1c",
+          "excluded": {
+            "unmatched_material_or_condition": 12
+          },
+          "screened": 24
+        },
+        "PRJNA637522": {
+          "accepted_runs": 52,
+          "ena_sha256": "c8537ead78322d7eb5e4901d9edabb41d11168d41eca8d403363f5da0c51d9ef",
+          "excluded": {
+            "fewer_than_two_samples_per_arm": 12,
+            "unmatched_material_or_condition": 28
+          },
+          "screened": 92
+        }
+      },
+      "runs": 129,
+      "samples": 127,
+      "sha256": "83aa981bb2a1ce6033dca281754a6892210de097f27e3d12740ae118d61d4612",
+      "source": {
+        "annotations": {
+          "insufficient_runs": 577,
+          "mapping_below_50_or_unresolved": 84,
+          "matrix_runs_without_annotation": 0,
+          "not_in_matrix": 107,
+          "selected_runs": 267,
+          "unclassified": 662,
+          "unspecified_background": 4
+        },
+        "arrays_sha256": "0535f8798236427d0d096bbce6417602f2b3afda935c39f5f0d9b1ea5237a827",
+        "dna": {
+          "matched": 39086,
+          "upstream_sha256": "a023d1b0ba4bc08fa1f8c51dc33575329665a3351859d719f384b6ffb8f3eaed",
+          "valid": 37473
+        },
+        "genes": 39092,
+        "invalid_totals": [],
+        "runs": 1594,
+        "sha256": "5f7fc42c34fa35e549f6c72fd172c48c962971df68b11e6d4baf486d0687382b",
+        "source": "378673c5322d275c7b88366ad776259b9c334bb3c0d31b7ceb9b468a107308ad",
+        "totals": [
+          0.0,
+          999999.999896651,
+          1000000.0000000002,
+          1000000.0001003494,
+          1000000.0002139995
+        ]
+      },
+      "sources": [
+        "PRJEB31651",
+        "PRJNA378714",
+        "PRJNA379712",
+        "PRJNA389717",
+        "PRJNA545969",
+        "PRJNA573054",
+        "PRJNA637522"
+      ],
+      "unique_projects": 7
+    },
+    "rice": {
+      "contrasts": [
+        {
+          "control": {
+            "SAMN03285353": [
+              "SRR1761530"
+            ],
+            "SAMN03285356": [
+              "SRR1761531"
+            ]
+          },
+          "drought": {
+            "SAMN03285354": [
+              "SRR1761529"
+            ],
+            "SAMN03285355": [
+              "SRR1761528"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA272723",
+          "source": "rice_WW_DR",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN03285370": [
+              "SRR1761791"
+            ],
+            "SAMN03285371": [
+              "SRR1761790"
+            ]
+          },
+          "drought": {
+            "SAMN03285366": [
+              "SRR1761789"
+            ],
+            "SAMN03285368": [
+              "SRR1761788"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA272732",
+          "source": "rice_WW_DR",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN03285357": [
+              "SRR1761782"
+            ],
+            "SAMN03285359": [
+              "SRR1761783"
+            ]
+          },
+          "drought": {
+            "SAMN03285361": [
+              "SRR1761781"
+            ],
+            "SAMN03285364": [
+              "SRR1761780"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA272733",
+          "source": "rice_WW_DR",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04364256": [
+              "SRR3051740"
+            ],
+            "SAMN04364257": [
+              "SRR3051741"
+            ]
+          },
+          "drought": {
+            "SAMN04364254": [
+              "SRR3051738"
+            ],
+            "SAMN04364255": [
+              "SRR3051739"
+            ]
+          },
+          "genotype": "IRAT109",
+          "project": "PRJNA306542",
+          "source": "PRJNA306542",
+          "stage": "",
+          "subclass": "a",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04364266": [
+              "SRR3051750"
+            ],
+            "SAMN04364267": [
+              "SRR3051751"
+            ]
+          },
+          "drought": {
+            "SAMN04364264": [
+              "SRR3051748"
+            ],
+            "SAMN04364265": [
+              "SRR3051749"
+            ]
+          },
+          "genotype": "IRAT109",
+          "project": "PRJNA306542",
+          "source": "PRJNA306542",
+          "stage": "",
+          "subclass": "c",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04364271": [
+              "SRR3051755"
+            ],
+            "SAMN04364272": [
+              "SRR3051756"
+            ],
+            "SAMN04364273": [
+              "SRR3051757"
+            ]
+          },
+          "drought": {
+            "SAMN04364268": [
+              "SRR3051752"
+            ],
+            "SAMN04364269": [
+              "SRR3051753"
+            ],
+            "SAMN04364270": [
+              "SRR3051754"
+            ]
+          },
+          "genotype": "IRAT109",
+          "project": "PRJNA306542",
+          "source": "PRJNA306542",
+          "stage": "",
+          "subclass": "d",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04364277": [
+              "SRR3051761"
+            ],
+            "SAMN04364278": [
+              "SRR3051762"
+            ]
+          },
+          "drought": {
+            "SAMN04364274": [
+              "SRR3051758"
+            ],
+            "SAMN04364275": [
+              "SRR3051759"
+            ]
+          },
+          "genotype": "IRAT109",
+          "project": "PRJNA306542",
+          "source": "PRJNA306542",
+          "stage": "",
+          "subclass": "e",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04537013": [
+              "SRR3209769"
+            ],
+            "SAMN04537014": [
+              "SRR3209770"
+            ],
+            "SAMN04537021": [
+              "SRR3209777"
+            ]
+          },
+          "drought": {
+            "SAMN04537015": [
+              "SRR3209771"
+            ],
+            "SAMN04537016": [
+              "SRR3209772"
+            ],
+            "SAMN04537022": [
+              "SRR3209778"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA314526",
+          "source": "PRJNA314526",
+          "stage": "",
+          "subclass": "long",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN04537017": [
+              "SRR3209773"
+            ],
+            "SAMN04537018": [
+              "SRR3209774"
+            ],
+            "SAMN04537023": [
+              "SRR3209779"
+            ]
+          },
+          "drought": {
+            "SAMN04537019": [
+              "SRR3209775"
+            ],
+            "SAMN04537020": [
+              "SRR3209776"
+            ],
+            "SAMN04537024": [
+              "SRR3209780"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA314526",
+          "source": "PRJNA314526",
+          "stage": "",
+          "subclass": "short",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN14177864": [
+              "SRR11176514"
+            ],
+            "SAMN14177865": [
+              "SRR11176513"
+            ],
+            "SAMN14177866": [
+              "SRR11176512"
+            ],
+            "SAMN14177867": [
+              "SRR11176511"
+            ]
+          },
+          "drought": {
+            "SAMN14177860": [
+              "SRR11176518"
+            ],
+            "SAMN14177861": [
+              "SRR11176517"
+            ],
+            "SAMN14177862": [
+              "SRR11176516"
+            ],
+            "SAMN14177863": [
+              "SRR11176515"
+            ]
+          },
+          "genotype": "Swarna",
+          "project": "PRJNA608550",
+          "source": "rice_Swarna",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "flag leaf"
+        },
+        {
+          "control": {
+            "SAMN14177987": [
+              "SRR11176816"
+            ],
+            "SAMN14177988": [
+              "SRR11176815"
+            ],
+            "SAMN14177989": [
+              "SRR11176814"
+            ],
+            "SAMN14177990": [
+              "SRR11176813"
+            ]
+          },
+          "drought": {
+            "SAMN14177983": [
+              "SRR11176820"
+            ],
+            "SAMN14177984": [
+              "SRR11176819"
+            ],
+            "SAMN14177985": [
+              "SRR11176818"
+            ],
+            "SAMN14177986": [
+              "SRR11176817"
+            ]
+          },
+          "genotype": "Swarna",
+          "project": "PRJNA608552",
+          "source": "rice_Swarna",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "panicle"
+        },
+        {
+          "control": {
+            "SAMN15659838": [
+              "SRR12339149"
+            ],
+            "SAMN15659839": [
+              "SRR12339146"
+            ],
+            "SAMN15659840": [
+              "SRR12339145"
+            ]
+          },
+          "drought": {
+            "SAMN15659832": [
+              "SRR12339155"
+            ],
+            "SAMN15659833": [
+              "SRR12339154"
+            ],
+            "SAMN15659834": [
+              "SRR12339153"
+            ]
+          },
+          "genotype": "IAPAR9",
+          "project": "PRJNA649154",
+          "source": "rice_idr",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN16512402": [
+              "SRR12873463"
+            ],
+            "SAMN16512403": [
+              "SRR12873462"
+            ],
+            "SAMN16512404": [
+              "SRR12873461"
+            ]
+          },
+          "drought": {
+            "SAMN16512395": [
+              "SRR12873469"
+            ],
+            "SAMN16512396": [
+              "SRR12873468"
+            ],
+            "SAMN16512397": [
+              "SRR12873467"
+            ]
+          },
+          "genotype": "IAPAR9",
+          "project": "PRJNA670511",
+          "source": "rice_idr",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        },
+        {
+          "control": {
+            "SAMN19551276": [
+              "SRR14728706"
+            ],
+            "SAMN19551277": [
+              "SRR14728763"
+            ],
+            "SAMN19551278": [
+              "SRR14728762"
+            ]
+          },
+          "drought": {
+            "SAMN19551279": [
+              "SRR14728761"
+            ],
+            "SAMN19551280": [
+              "SRR14728760"
+            ],
+            "SAMN19551281": [
+              "SRR14728759"
+            ]
+          },
+          "genotype": "Liaoyan 241",
+          "project": "PRJNA734967",
+          "source": "PRJNA734967",
+          "stage": "",
+          "subclass": "14h",
+          "tissue": "shoot"
+        },
+        {
+          "control": {
+            "SAMN19551270": [
+              "SRR14728742"
+            ],
+            "SAMN19551271": [
+              "SRR14728731"
+            ],
+            "SAMN19551272": [
+              "SRR14728720"
+            ]
+          },
+          "drought": {
+            "SAMN19551273": [
+              "SRR14728709"
+            ],
+            "SAMN19551274": [
+              "SRR14728708"
+            ],
+            "SAMN19551275": [
+              "SRR14728707"
+            ]
+          },
+          "genotype": "Liaoyan 241",
+          "project": "PRJNA734967",
+          "source": "PRJNA734967",
+          "stage": "",
+          "subclass": "8h",
+          "tissue": "shoot"
+        },
+        {
+          "control": {
+            "SAMN19551291": [
+              "SRR14728748"
+            ],
+            "SAMN19551292": [
+              "SRR14728747"
+            ],
+            "SAMN19551293": [
+              "SRR14728746"
+            ]
+          },
+          "drought": {
+            "SAMN19551294": [
+              "SRR14728745"
+            ],
+            "SAMN19551295": [
+              "SRR14728744"
+            ],
+            "SAMN19551296": [
+              "SRR14728743"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA734967",
+          "source": "PRJNA734967",
+          "stage": "",
+          "subclass": "14h",
+          "tissue": "shoot"
+        },
+        {
+          "control": {
+            "SAMN19551285": [
+              "SRR14728755"
+            ],
+            "SAMN19551286": [
+              "SRR14728754"
+            ],
+            "SAMN19551287": [
+              "SRR14728752"
+            ]
+          },
+          "drought": {
+            "SAMN19551288": [
+              "SRR14728751"
+            ],
+            "SAMN19551289": [
+              "SRR14728750"
+            ],
+            "SAMN19551290": [
+              "SRR14728749"
+            ]
+          },
+          "genotype": "Nipponbare",
+          "project": "PRJNA734967",
+          "source": "PRJNA734967",
+          "stage": "",
+          "subclass": "8h",
+          "tissue": "shoot"
+        },
+        {
+          "control": {
+            "SAMN30181337": [
+              "SRR21019288"
+            ],
+            "SAMN30181338": [
+              "SRR21019287"
+            ]
+          },
+          "drought": {
+            "SAMN30181339": [
+              "SRR21019286"
+            ],
+            "SAMN30181340": [
+              "SRR21019285"
+            ],
+            "SAMN30181341": [
+              "SRR21019284"
+            ]
+          },
+          "genotype": "MR303",
+          "project": "PRJNA866990",
+          "source": "PRJNA866990",
+          "stage": "",
+          "subclass": "matched",
+          "tissue": "leaf"
+        }
+      ],
+      "projects": {
+        "PRJNA272723": {
+          "accepted_runs": 4,
+          "ena_sha256": "19955882d85d03cc689f3218f641ef60973e674ded92673680adde330f882532",
+          "excluded": {},
+          "screened": 4
+        },
+        "PRJNA272732": {
+          "accepted_runs": 4,
+          "ena_sha256": "477adcce4eceae24123679e349d5388231071af91c0dc3cae3274ac0870e51ea",
+          "excluded": {
+            "unmatched_material_or_condition": 4
+          },
+          "screened": 8
+        },
+        "PRJNA272733": {
+          "accepted_runs": 4,
+          "ena_sha256": "3c9c9d61600e246d45a2b10ab1e4bdf4060f1e576b624cfcef2148c62a5a0b56",
+          "excluded": {
+            "unmatched_material_or_condition": 4
+          },
+          "screened": 8
+        },
+        "PRJNA300502": {
+          "accepted_runs": 0,
+          "excluded": {
+            "time zero and genotype mismatch": 6
+          },
+          "screened": 6
+        },
+        "PRJNA306542": {
+          "accepted_runs": 18,
+          "ena_sha256": "e87962835ac19c63eaf745ed4417df57f1b15dd82febdfb026a067b7b5ceb71f",
+          "excluded": {
+            "fewer_than_two_samples_per_arm": 4,
+            "unmatched_material_or_condition": 23
+          },
+          "screened": 45
+        },
+        "PRJNA314526": {
+          "accepted_runs": 12,
+          "ena_sha256": "a5996e85a847d54dd8a77e1045df98eff4b80f71d26151591dc192da515293c6",
+          "excluded": {},
+          "screened": 12
+        },
+        "PRJNA449939": {
+          "accepted_runs": 0,
+          "excluded": {
+            "not admitted at metadata freeze": 8
+          },
+          "screened": 8
+        },
+        "PRJNA527848": {
+          "accepted_runs": 0,
+          "excluded": {
+            "not admitted at metadata freeze": 6
+          },
+          "screened": 6
+        },
+        "PRJNA530826": {
+          "accepted_runs": 0,
+          "excluded": {
+            "20% PEG-6000 proxy; DOI 10.1007/s13205-019-1880-8": 7
+          },
+          "screened": 7
+        },
+        "PRJNA608550": {
+          "accepted_runs": 8,
+          "ena_sha256": "cdf4e71573710402bb70f5a908701167524c4a6fbdc441c281155ffe72689e8d",
+          "excluded": {},
+          "screened": 8
+        },
+        "PRJNA608552": {
+          "accepted_runs": 8,
+          "ena_sha256": "7a22f0d91039296b088192875c933e80525cec54f76be651730fc76f9468320f",
+          "excluded": {},
+          "screened": 8
+        },
+        "PRJNA649154": {
+          "accepted_runs": 6,
+          "ena_sha256": "2f636b9641c2969d4e21e46a163d5906267460c6333c7a6c2bdd3ee25c51cf9a",
+          "excluded": {
+            "unmatched_material_or_condition": 6
+          },
+          "screened": 12
+        },
+        "PRJNA670511": {
+          "accepted_runs": 6,
+          "ena_sha256": "647c59d3d80412cadd656a3e1dd0f6a3e8a5e975d2117b5b8f3fc4a4ab706f72",
+          "excluded": {
+            "unmatched_material_or_condition": 6
+          },
+          "screened": 12
+        },
+        "PRJNA734967": {
+          "accepted_runs": 24,
+          "ena_sha256": "4eb075aaf00ff912ebe7dac338197fa2bd781a40b0bd26ea29ab21ee06d472bb",
+          "excluded": {
+            "unmatched_material_or_condition": 6
+          },
+          "screened": 30
+        },
+        "PRJNA805197": {
+          "accepted_runs": 0,
+          "excluded": {
+            "complex vector backgrounds": 13
+          },
+          "screened": 13
+        },
+        "PRJNA865102": {
+          "accepted_runs": 0,
+          "excluded": {
+            "one wild-type sample per arm": 4
+          },
+          "screened": 4
+        },
+        "PRJNA866990": {
+          "accepted_runs": 5,
+          "ena_sha256": "a9c55a3b158d88a59d29cc426a202703a11744e34431557f142db7545af3a13b",
+          "excluded": {},
+          "screened": 5
+        }
+      },
+      "runs": 99,
+      "samples": 99,
+      "sha256": "c72f895e664a0de2c5c8747056492d636ff2a3e7b56eb4b4f8667ec303096dce",
+      "source": {
+        "annotations": {
+          "insufficient_runs": 119,
+          "mapping_below_50_or_unresolved": 100,
+          "matrix_runs_without_annotation": 0,
+          "not_in_matrix": 1,
+          "selected_runs": 196,
+          "unclassified": 74,
+          "unspecified_background": 490
+        },
+        "arrays_sha256": "2b9bdf9fff26bf1107531522181843d8cca40d2b4d5015393fb38861b594940f",
+        "dna": {
+          "gtf_sha256": "3ed95432af45d1eb68ca1059cf7bfd86e77e72cbbb325e6be6c71c1f43e2511e",
+          "matched": 35003,
+          "unique_crossrefs": 35533,
+          "upstream_sha256": "382651ead53aa072470eaad8140e634d102c7d6c73e2b325cedaeea23fd9bcf1",
+          "valid": 32964
+        },
+        "genes": 35411,
+        "invalid_totals": [],
+        "runs": 979,
+        "sha256": "ad6684e288bf59569e074a09f6206e9cacd715fd86e3a8accd5ad9674b3a1875",
+        "source": "378673c5322d275c7b88366ad776259b9c334bb3c0d31b7ceb9b468a107308ad",
+        "totals": [
+          0.0,
+          999999.9998919066,
+          999999.9999990064,
+          1000000.0001039958,
+          1000000.0002929983
+        ]
+      },
+      "sources": [
+        "PRJNA306542",
+        "PRJNA314526",
+        "PRJNA734967",
+        "PRJNA866990",
+        "rice_Swarna",
+        "rice_WW_DR",
+        "rice_idr"
+      ],
+      "unique_projects": 11
+    }
+  },
+  "worker": "491bff07780b09ebd79b67690ab4c3f5a00ddbce2455176c9cb3ee31221a341c"
+}

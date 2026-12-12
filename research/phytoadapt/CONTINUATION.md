@@ -1,6 +1,8 @@
 # Scientific Continuation Record
 
-**Read first:** [Phase II task map and reproduction](TRANSFER_ZH.md) and [aggregated results](../reports/transfer/). The status below predates cell annotation recovery, paired GO retrieval, Ribo-seq warm starts, the two field studies and frozen saturation inference. Rice retrieval and the third season are now exposed for research and must not be used as fresh confirmatory tests. No downstream result authorizes a crop tolerance claim.
+**Phase III:** [Masked-study transfer](STUDY_TRANSFER_ZH.md), [public replay](STUDY_REPLAY.md), [results](../reports/study/). Use the corrected 21-source cohort (`contrast_v2`) and runs `study_v2` and `repeat_v2`; always pass the repeat destination explicitly. The preliminary cohort retained a PEG proxy and is superseded. Both phases used the same sorghum series. The 21 source groups and the field data are exposed; freeze new evaluations before testing additional sources. The response models are separate from the sequence encoder.
+
+**Earlier:** [Phase II task map and reproduction](TRANSFER_ZH.md) and [aggregated results](../reports/transfer/). The status below predates cell annotation recovery, paired GO retrieval, Ribo-seq warm starts, the two field studies and frozen saturation inference. Rice retrieval and the third season are now exposed for research and must not be used as fresh confirmatory tests. No downstream result authorizes a crop tolerance claim.
 
 Updated 2026-12-12. This file records reproducible research state, not a conversation transcript.
 

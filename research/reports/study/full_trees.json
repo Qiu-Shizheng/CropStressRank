@@ -1,0 +1,12 @@
+{
+  "cohort": "248d3b92773eb845ef395bc59510c2c5a43fd2451f298360aa401b7302ca009e",
+  "code": "55f232cf437f959c4b35d0bf730fd99a96bd734173a3cba0113a6b4e616a5f63",
+  "params": {
+    "learning_rate": 0.06,
+    "l2_regularization": 1.0,
+    "max_iter": 120,
+    "max_leaf_nodes": 15,
+    "random_state": 42,
+    "early_stopping": false
+  }
+}

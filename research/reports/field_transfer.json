@@ -1,0 +1,7062 @@
+{
+  "by": {
+    "condition": {
+      "Postflowering": {
+        "contexts": 24,
+        "gene_contexts": 836592,
+        "mean_prior": {
+          "lower_rmse_than_zero": 18,
+          "mae": 0.17603556750932295,
+          "pearson": 0.5915591581500415,
+          "pearson_defined": 24,
+          "rmse": 0.2893229654264489,
+          "sign_agreement": 0.6714107790426781,
+          "spearman": 0.45482611247380705,
+          "spearman_defined": 24
+        },
+        "year1": {
+          "lower_rmse_than_zero": 13,
+          "mae": 0.21926007955602708,
+          "pearson": 0.5645120911060587,
+          "pearson_defined": 24,
+          "rmse": 0.35905651675500144,
+          "sign_agreement": 0.6704196614415463,
+          "spearman": 0.4327033897887263,
+          "spearman_defined": 24
+        },
+        "year2": {
+          "lower_rmse_than_zero": 15,
+          "mae": 0.2029445966439164,
+          "pearson": 0.4830452644174503,
+          "pearson_defined": 24,
+          "rmse": 0.3373685452623203,
+          "sign_agreement": 0.6498970881640059,
+          "spearman": 0.35874174872790104,
+          "spearman_defined": 24
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.2086338413375838,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.37389756043497213,
+          "sign_agreement": 0.18570218636925054,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "Preflowering": {
+        "contexts": 48,
+        "gene_contexts": 1673184,
+        "mean_prior": {
+          "lower_rmse_than_zero": 28,
+          "mae": 0.20174976180172044,
+          "pearson": 0.49049013910118894,
+          "pearson_defined": 48,
+          "rmse": 0.32837496159218577,
+          "sign_agreement": 0.6536466097624992,
+          "spearman": 0.39146943697222075,
+          "spearman_defined": 48
+        },
+        "year1": {
+          "lower_rmse_than_zero": 18,
+          "mae": 0.24967376713529502,
+          "pearson": 0.413518601896435,
+          "pearson_defined": 48,
+          "rmse": 0.4096527481654068,
+          "sign_agreement": 0.64135544855721,
+          "spearman": 0.3314727148888921,
+          "spearman_defined": 48
+        },
+        "year2": {
+          "lower_rmse_than_zero": 25,
+          "mae": 0.2129469405911862,
+          "pearson": 0.46520502282735854,
+          "pearson_defined": 48,
+          "rmse": 0.3453344734213219,
+          "sign_agreement": 0.6523002816274553,
+          "spearman": 0.3651639913169715,
+          "spearman_defined": 48
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.22192635609324016,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.37768760196599516,
+          "sign_agreement": 0.1791867814707102,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    },
+    "condition_status": {
+      "Postflowering:Drought": {
+        "contexts": 24,
+        "gene_contexts": 836592,
+        "mean_prior": {
+          "lower_rmse_than_zero": 18,
+          "mae": 0.17603556750932295,
+          "pearson": 0.5915591581500415,
+          "pearson_defined": 24,
+          "rmse": 0.2893229654264489,
+          "sign_agreement": 0.6714107790426781,
+          "spearman": 0.45482611247380705,
+          "spearman_defined": 24
+        },
+        "year1": {
+          "lower_rmse_than_zero": 13,
+          "mae": 0.21926007955602708,
+          "pearson": 0.5645120911060587,
+          "pearson_defined": 24,
+          "rmse": 0.35905651675500144,
+          "sign_agreement": 0.6704196614415463,
+          "spearman": 0.4327033897887263,
+          "spearman_defined": 24
+        },
+        "year2": {
+          "lower_rmse_than_zero": 15,
+          "mae": 0.2029445966439164,
+          "pearson": 0.4830452644174503,
+          "pearson_defined": 24,
+          "rmse": 0.3373685452623203,
+          "sign_agreement": 0.6498970881640059,
+          "spearman": 0.35874174872790104,
+          "spearman_defined": 24
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.2086338413375838,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.37389756043497213,
+          "sign_agreement": 0.18570218636925054,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "Preflowering:Drought": {
+        "contexts": 24,
+        "gene_contexts": 836592,
+        "mean_prior": {
+          "lower_rmse_than_zero": 17,
+          "mae": 0.21689633492923618,
+          "pearson": 0.5494524819025594,
+          "pearson_defined": 24,
+          "rmse": 0.35437014845595255,
+          "sign_agreement": 0.6823812397987381,
+          "spearman": 0.46924335441594023,
+          "spearman_defined": 24
+        },
+        "year1": {
+          "lower_rmse_than_zero": 15,
+          "mae": 0.2665843132087909,
+          "pearson": 0.501716298606301,
+          "pearson_defined": 24,
+          "rmse": 0.43935268524475607,
+          "sign_agreement": 0.6733836183664418,
+          "spearman": 0.4325035273423799,
+          "spearman_defined": 24
+        },
+        "year2": {
+          "lower_rmse_than_zero": 16,
+          "mae": 0.23173093362341882,
+          "pearson": 0.5274033432269686,
+          "pearson_defined": 24,
+          "rmse": 0.37788977626181514,
+          "sign_agreement": 0.6751055442471134,
+          "spearman": 0.43433154470174523,
+          "spearman_defined": 24
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.2638740774941599,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.4489091019118332,
+          "sign_agreement": 0.17537620262543205,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "Preflowering:Recovery": {
+        "contexts": 24,
+        "gene_contexts": 836592,
+        "mean_prior": {
+          "lower_rmse_than_zero": 11,
+          "mae": 0.1866031886742047,
+          "pearson": 0.4315277962998186,
+          "pearson_defined": 24,
+          "rmse": 0.302379774728419,
+          "sign_agreement": 0.6249119797262602,
+          "spearman": 0.3136955195285012,
+          "spearman_defined": 24
+        },
+        "year1": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.23276322106179914,
+          "pearson": 0.32532090518656925,
+          "pearson_defined": 24,
+          "rmse": 0.37995281108605755,
+          "sign_agreement": 0.6093272787479784,
+          "spearman": 0.2304419024354043,
+          "spearman_defined": 24
+        },
+        "year2": {
+          "lower_rmse_than_zero": 9,
+          "mae": 0.19416294755895355,
+          "pearson": 0.40300670242774855,
+          "pearson_defined": 24,
+          "rmse": 0.31277917058082855,
+          "sign_agreement": 0.629495019007797,
+          "spearman": 0.29599643793219793,
+          "spearman_defined": 24
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.17997863469232045,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3064661020201573,
+          "sign_agreement": 0.18299736031598832,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    },
+    "genotype": {
+      "BTx642": {
+        "contexts": 36,
+        "gene_contexts": 1264140,
+        "mean_prior": {
+          "lower_rmse_than_zero": 20,
+          "mae": 0.1986273829473812,
+          "pearson": 0.49086045272621576,
+          "pearson_defined": 36,
+          "rmse": 0.32502991406710774,
+          "sign_agreement": 0.6485468381666588,
+          "spearman": 0.37312449239937445,
+          "spearman_defined": 36
+        },
+        "year1": {
+          "lower_rmse_than_zero": 16,
+          "mae": 0.23870317185317086,
+          "pearson": 0.44052931573225496,
+          "pearson_defined": 36,
+          "rmse": 0.3913692634851956,
+          "sign_agreement": 0.6437261695698261,
+          "spearman": 0.3348740141141829,
+          "spearman_defined": 36
+        },
+        "year2": {
+          "lower_rmse_than_zero": 17,
+          "mae": 0.2147096207284393,
+          "pearson": 0.44796952130954537,
+          "pearson_defined": 36,
+          "rmse": 0.3513989617997415,
+          "sign_agreement": 0.6463057889157846,
+          "spearman": 0.33844945194028736,
+          "spearman_defined": 36
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.21452370217534372,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3701966057234766,
+          "sign_agreement": 0.18576739918047047,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "RTx430": {
+        "contexts": 36,
+        "gene_contexts": 1245636,
+        "mean_prior": {
+          "lower_rmse_than_zero": 26,
+          "mae": 0.18772934446112802,
+          "pearson": 0.5574991715087304,
+          "pearson_defined": 36,
+          "rmse": 0.30568534500677264,
+          "sign_agreement": 0.670589160878459,
+          "spearman": 0.45205216521279123,
+          "spearman_defined": 36
+        },
+        "year1": {
+          "lower_rmse_than_zero": 15,
+          "mae": 0.24036857069790718,
+          "pearson": 0.48717021420036427,
+          "pearson_defined": 36,
+          "rmse": 0.39420541190534775,
+          "sign_agreement": 0.6583608694674847,
+          "spearman": 0.3955585322634908,
+          "spearman_defined": 36
+        },
+        "year2": {
+          "lower_rmse_than_zero": 23,
+          "mae": 0.20451603115575318,
+          "pearson": 0.49433401873856614,
+          "pearson_defined": 36,
+          "rmse": 0.3339593662702346,
+          "sign_agreement": 0.6566926453634929,
+          "spearman": 0.38759703563427544,
+          "spearman_defined": 36
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.22046733350736572,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3826519038544985,
+          "sign_agreement": 0.17694976702664342,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    },
+    "status": {
+      "Drought": {
+        "contexts": 48,
+        "gene_contexts": 1673184,
+        "mean_prior": {
+          "lower_rmse_than_zero": 35,
+          "mae": 0.19646595121927957,
+          "pearson": 0.5705058200263003,
+          "pearson_defined": 48,
+          "rmse": 0.32184655694120073,
+          "sign_agreement": 0.6768960094207083,
+          "spearman": 0.4620347334448736,
+          "spearman_defined": 48
+        },
+        "year1": {
+          "lower_rmse_than_zero": 28,
+          "mae": 0.24292219638240897,
+          "pearson": 0.5331141948561798,
+          "pearson_defined": 48,
+          "rmse": 0.3992046009998787,
+          "sign_agreement": 0.671901639903994,
+          "spearman": 0.4326034585655531,
+          "spearman_defined": 48
+        },
+        "year2": {
+          "lower_rmse_than_zero": 31,
+          "mae": 0.21733776513366757,
+          "pearson": 0.5052243038222094,
+          "pearson_defined": 48,
+          "rmse": 0.3576291607620678,
+          "sign_agreement": 0.6625013162055597,
+          "spearman": 0.3965366467148231,
+          "spearman_defined": 48
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.23625395941587188,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.41140333117340266,
+          "sign_agreement": 0.18053919449734127,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "Recovery": {
+        "contexts": 24,
+        "gene_contexts": 836592,
+        "mean_prior": {
+          "lower_rmse_than_zero": 11,
+          "mae": 0.1866031886742047,
+          "pearson": 0.4315277962998186,
+          "pearson_defined": 24,
+          "rmse": 0.302379774728419,
+          "sign_agreement": 0.6249119797262602,
+          "spearman": 0.3136955195285012,
+          "spearman_defined": 24
+        },
+        "year1": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.23276322106179914,
+          "pearson": 0.32532090518656925,
+          "pearson_defined": 24,
+          "rmse": 0.37995281108605755,
+          "sign_agreement": 0.6093272787479784,
+          "spearman": 0.2304419024354043,
+          "spearman_defined": 24
+        },
+        "year2": {
+          "lower_rmse_than_zero": 9,
+          "mae": 0.19416294755895355,
+          "pearson": 0.40300670242774855,
+          "pearson_defined": 24,
+          "rmse": 0.31277917058082855,
+          "sign_agreement": 0.629495019007797,
+          "spearman": 0.29599643793219793,
+          "spearman_defined": 24
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.17997863469232045,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3064661020201573,
+          "sign_agreement": 0.18299736031598832,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    },
+    "time_point": {
+      "105": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 5,
+          "mae": 0.18542187918486175,
+          "pearson": 0.5434675080966891,
+          "pearson_defined": 8,
+          "rmse": 0.30547937463174846,
+          "sign_agreement": 0.6688321915091497,
+          "spearman": 0.4318743993258386,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 2,
+          "mae": 0.23452879832540596,
+          "pearson": 0.4505878987124275,
+          "pearson_defined": 8,
+          "rmse": 0.378450275922912,
+          "sign_agreement": 0.6524187430941903,
+          "spearman": 0.35417426465171686,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.20164472641745104,
+          "pearson": 0.5177621491403417,
+          "pearson_defined": 8,
+          "rmse": 0.3360670427222379,
+          "sign_agreement": 0.6666151451458653,
+          "spearman": 0.40604204620684037,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.19584896937540194,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.34396659699360665,
+          "sign_agreement": 0.1955469608885984,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "21": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.21095011035796174,
+          "pearson": -0.10087117784917296,
+          "pearson_defined": 4,
+          "rmse": 0.3444773013107289,
+          "sign_agreement": 0.5259112140026456,
+          "spearman": -0.06886200550607474,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.25086657837164184,
+          "pearson": -0.08400688211027244,
+          "pearson_defined": 4,
+          "rmse": 0.42287544471572364,
+          "sign_agreement": 0.5416002568414606,
+          "spearman": -0.032111262589277975,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.24556404506285184,
+          "pearson": -0.09482803848929586,
+          "pearson_defined": 4,
+          "rmse": 0.39470767410362934,
+          "sign_agreement": 0.5201829624423746,
+          "spearman": -0.10035939853073755,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.14164722795505144,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.22569650002668293,
+          "sign_agreement": 0.18139078902799413,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "28": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 1,
+          "mae": 0.2014092183195916,
+          "pearson": 0.3463753956302197,
+          "pearson_defined": 4,
+          "rmse": 0.3254898011691512,
+          "sign_agreement": 0.6102357230640073,
+          "spearman": 0.25270091041932013,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 1,
+          "mae": 0.24388332255158673,
+          "pearson": 0.2210411628506033,
+          "pearson_defined": 4,
+          "rmse": 0.39229495734570496,
+          "sign_agreement": 0.5857107592120442,
+          "spearman": 0.1479096123074966,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 1,
+          "mae": 0.2013283560645547,
+          "pearson": 0.41344766652404075,
+          "pearson_defined": 4,
+          "rmse": 0.3277212760388578,
+          "sign_agreement": 0.6296108739033044,
+          "spearman": 0.3023783655655945,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.17500808084945385,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3025168297987972,
+          "sign_agreement": 0.17726165181216846,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "35": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.2547460737776127,
+          "pearson": 0.6816170171851528,
+          "pearson_defined": 4,
+          "rmse": 0.41519053159142505,
+          "sign_agreement": 0.7072426638023048,
+          "spearman": 0.5786717633204628,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.2865963074452462,
+          "pearson": 0.6577573906330895,
+          "pearson_defined": 4,
+          "rmse": 0.4729433202355608,
+          "sign_agreement": 0.7106862096001247,
+          "spearman": 0.5681299889235026,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.2812669578072378,
+          "pearson": 0.5902335569593106,
+          "pearson_defined": 4,
+          "rmse": 0.46022580842325544,
+          "sign_agreement": 0.6845863761837861,
+          "spearman": 0.4859118990486482,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.34682828920561637,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.5847646548279477,
+          "sign_agreement": 0.17643455833432847,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "42": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.23437027270369104,
+          "pearson": 0.7416368031560628,
+          "pearson_defined": 4,
+          "rmse": 0.38342264989630626,
+          "sign_agreement": 0.7387243118570684,
+          "spearman": 0.6384951725451087,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.27768204434680455,
+          "pearson": 0.6954543952181597,
+          "pearson_defined": 4,
+          "rmse": 0.458164319782038,
+          "sign_agreement": 0.7268914367714979,
+          "spearman": 0.6033715445797946,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.2577644985968772,
+          "pearson": 0.6940017898433728,
+          "pearson_defined": 4,
+          "rmse": 0.4162930972137345,
+          "sign_agreement": 0.7257356432027953,
+          "spearman": 0.5843052997045812,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.3668718783717794,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.6136451024422718,
+          "sign_agreement": 0.1716042053964122,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "49": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.1925885585563305,
+          "pearson": 0.7966196623272941,
+          "pearson_defined": 4,
+          "rmse": 0.3202456869129547,
+          "sign_agreement": 0.750483459404091,
+          "spearman": 0.685381028490171,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 2,
+          "mae": 0.2584845430920232,
+          "pearson": 0.7396416414355227,
+          "pearson_defined": 4,
+          "rmse": 0.4302061844834662,
+          "sign_agreement": 0.7283486416534347,
+          "spearman": 0.6300629722874426,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.21909132314650234,
+          "pearson": 0.7297255737001258,
+          "pearson_defined": 4,
+          "rmse": 0.3675462363472879,
+          "sign_agreement": 0.7277280332253588,
+          "spearman": 0.6147971525143084,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.25360172623152316,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.44289114150178555,
+          "sign_agreement": 0.1760632214959906,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "56": {
+        "contexts": 4,
+        "gene_contexts": 139432,
+        "mean_prior": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.20731377586022953,
+          "pearson": 0.8313371909657997,
+          "pearson_defined": 4,
+          "rmse": 0.33739491985514924,
+          "sign_agreement": 0.761690066662312,
+          "spearman": 0.7290732572266535,
+          "spearman_defined": 4
+        },
+        "year1": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.2819930834454428,
+          "pearson": 0.7804100836107024,
+          "pearson_defined": 4,
+          "rmse": 0.45963188490604295,
+          "sign_agreement": 0.7470644061200886,
+          "spearman": 0.6776583085453209,
+          "spearman_defined": 4
+        },
+        "year2": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.18537042106248908,
+          "pearson": 0.8318395108242568,
+          "pearson_defined": 4,
+          "rmse": 0.3008445654441261,
+          "sign_agreement": 0.7627893765250621,
+          "spearman": 0.7189559499080762,
+          "spearman_defined": 4
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.2992872623515352,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.5239403828735141,
+          "sign_agreement": 0.16950278968569843,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "63": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.1542412841252525,
+          "pearson": 0.29355162050538625,
+          "pearson_defined": 8,
+          "rmse": 0.24624833752052477,
+          "sign_agreement": 0.5921735784732015,
+          "spearman": 0.19357626042196197,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.20496811354626548,
+          "pearson": 0.1686682567597442,
+          "pearson_defined": 8,
+          "rmse": 0.3295115427335762,
+          "sign_agreement": 0.5709676895399689,
+          "spearman": 0.09092959096058871,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.14846120224869236,
+          "pearson": 0.37559067947909036,
+          "pearson_defined": 8,
+          "rmse": 0.23683667415823823,
+          "sign_agreement": 0.6281804835246708,
+          "spearman": 0.28095341242158417,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.14010823050019314,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.24075170149765396,
+          "sign_agreement": 0.17969130969725403,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "70": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.16757048125098478,
+          "pearson": 0.5343382216568658,
+          "pearson_defined": 8,
+          "rmse": 0.2759477889717109,
+          "sign_agreement": 0.650678115167411,
+          "spearman": 0.3992361567549697,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 2,
+          "mae": 0.2196942720802139,
+          "pearson": 0.45042844555990835,
+          "pearson_defined": 8,
+          "rmse": 0.36440906920426785,
+          "sign_agreement": 0.6362005408677907,
+          "spearman": 0.32524673215053146,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.17625258438414287,
+          "pearson": 0.4587232401369654,
+          "pearson_defined": 8,
+          "rmse": 0.2899516563762512,
+          "sign_agreement": 0.6479813909404666,
+          "spearman": 0.36314970405327857,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.16935277474556948,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.29064562289010454,
+          "sign_agreement": 0.17627991506913482,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "77": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 6,
+          "mae": 0.18322975700421978,
+          "pearson": 0.6094708724973443,
+          "pearson_defined": 8,
+          "rmse": 0.2922893007611992,
+          "sign_agreement": 0.6630334856233338,
+          "spearman": 0.45177791582304727,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 2,
+          "mae": 0.23894435738523156,
+          "pearson": 0.5032864403054593,
+          "pearson_defined": 8,
+          "rmse": 0.3923441738679407,
+          "sign_agreement": 0.6463079519450685,
+          "spearman": 0.375258152930189,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 5,
+          "mae": 0.19701546569620865,
+          "pearson": 0.5400379636329469,
+          "pearson_defined": 8,
+          "rmse": 0.3149917698239053,
+          "sign_agreement": 0.6575207268271118,
+          "spearman": 0.3849102214613191,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.20460069529950375,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.3589997445679932,
+          "sign_agreement": 0.18199501750232755,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "84": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 6,
+          "mae": 0.20695900347672785,
+          "pearson": 0.5563165149666487,
+          "pearson_defined": 8,
+          "rmse": 0.3389025779780527,
+          "sign_agreement": 0.663000872730602,
+          "spearman": 0.4147021094480843,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 6,
+          "mae": 0.23513217790331864,
+          "pearson": 0.5442164277412077,
+          "pearson_defined": 8,
+          "rmse": 0.383223799454751,
+          "sign_agreement": 0.6671445494894518,
+          "spearman": 0.411380874960774,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 5,
+          "mae": 0.24173177728647188,
+          "pearson": 0.42150057282872067,
+          "pearson_defined": 8,
+          "rmse": 0.39505644019475616,
+          "sign_agreement": 0.6259657030815646,
+          "spearman": 0.28492373802312443,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.24871625882506115,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.4360685285740158,
+          "sign_agreement": 0.18383877571249452,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "91": {
+        "contexts": 8,
+        "gene_contexts": 278864,
+        "mean_prior": {
+          "lower_rmse_than_zero": 5,
+          "mae": 0.1904938635085363,
+          "pearson": 0.5321161256266456,
+          "pearson_defined": 8,
+          "rmse": 0.31624084060136776,
+          "sign_agreement": 0.6512500328031168,
+          "spearman": 0.41439805423302306,
+          "spearman_defined": 8
+        },
+        "year1": {
+          "lower_rmse_than_zero": 4,
+          "mae": 0.22280218261304302,
+          "pearson": 0.5523115197991371,
+          "pearson_defined": 8,
+          "rmse": 0.3690891223397292,
+          "sign_agreement": 0.6662013456321041,
+          "spearman": 0.43244626101859174,
+          "spearman_defined": 8
+        },
+        "year2": {
+          "lower_rmse_than_zero": 3,
+          "mae": 0.22621687657564293,
+          "pearson": 0.34454129531753164,
+          "pearson_defined": 8,
+          "rmse": 0.37753956425405794,
+          "sign_agreement": 0.6119128719957299,
+          "spearman": 0.24423543781415033,
+          "spearman_defined": 8
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.20721049934398325,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.370658792842014,
+          "sign_agreement": 0.18874666118590727,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    },
+    "tissue": {
+      "Leaf": {
+        "contexts": 36,
+        "gene_contexts": 1254888,
+        "mean_prior": {
+          "lower_rmse_than_zero": 20,
+          "mae": 0.17992488483800165,
+          "pearson": 0.4536780907965269,
+          "pearson_defined": 36,
+          "rmse": 0.2971460667381304,
+          "sign_agreement": 0.6430799168351865,
+          "spearman": 0.3458947256607114,
+          "spearman_defined": 36
+        },
+        "year1": {
+          "lower_rmse_than_zero": 13,
+          "mae": 0.21899209707759998,
+          "pearson": 0.41197443190664573,
+          "pearson_defined": 36,
+          "rmse": 0.3637240806186331,
+          "sign_agreement": 0.6391993343221367,
+          "spearman": 0.31262370866745104,
+          "spearman_defined": 36
+        },
+        "year2": {
+          "lower_rmse_than_zero": 17,
+          "mae": 0.19718619536640758,
+          "pearson": 0.3823037980276223,
+          "pearson_defined": 36,
+          "rmse": 0.32568426033351094,
+          "sign_agreement": 0.6320216523437946,
+          "spearman": 0.2837891707438025,
+          "spearman_defined": 36
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.18656485373307666,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.32522569671162443,
+          "sign_agreement": 0.19904295750598017,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      },
+      "Root": {
+        "contexts": 36,
+        "gene_contexts": 1254888,
+        "mean_prior": {
+          "lower_rmse_than_zero": 26,
+          "mae": 0.20643184257050756,
+          "pearson": 0.5946815334384193,
+          "pearson_defined": 36,
+          "rmse": 0.33356919233575,
+          "sign_agreement": 0.6760560822099311,
+          "spearman": 0.4792819319514543,
+          "spearman_defined": 36
+        },
+        "year1": {
+          "lower_rmse_than_zero": 18,
+          "mae": 0.26007964547347806,
+          "pearson": 0.5157250980259734,
+          "pearson_defined": 36,
+          "rmse": 0.4218505947719103,
+          "sign_agreement": 0.6628877047151742,
+          "spearman": 0.4178088377102226,
+          "spearman_defined": 36
+        },
+        "year2": {
+          "lower_rmse_than_zero": 23,
+          "mae": 0.2220394565177849,
+          "pearson": 0.5599997420204892,
+          "pearson_defined": 36,
+          "rmse": 0.3596740677364651,
+          "sign_agreement": 0.6709767819354829,
+          "spearman": 0.44225731683076036,
+          "spearman_defined": 36
+        },
+        "zero": {
+          "lower_rmse_than_zero": 0,
+          "mae": 0.2484261819496328,
+          "pearson": null,
+          "pearson_defined": 0,
+          "rmse": 0.4276228128663507,
+          "sign_agreement": 0.16367420870113375,
+          "spearman": null,
+          "spearman_defined": 0
+        }
+      }
+    }
+  },
+  "coverage": {
+    "candidate_treatment_keys": 127,
+    "complete": 72,
+    "excluded": 55,
+    "in_author_conditions": 1476,
+    "libraries_by_condition": {
+      "Control": 637,
+      "Postflowering": 311,
+      "Postrewater": 32,
+      "Preflowering": 528
+    },
+    "missing_arms_nonexclusive": {
+      "Year1:control": 30,
+      "Year1:treatment": 32,
+      "Year2:control": 29,
+      "Year2:treatment": 31,
+      "Year3:control": 23,
+      "Year3:treatment": 25
+    },
+    "with_singleton_arm": 11,
+    "year3_with_control": 102
+  },
+  "excluded": [
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          2,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "14",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "58",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "59",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "61",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          2
+        ],
+        "Year3": [
+          2,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "65",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "66",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "68",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "98",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "98",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "112",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "112",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "119",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "119",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          2,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "14",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "58",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          2
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "59",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "61",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "65",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "66",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "68",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "98",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "98",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "112",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "112",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "119",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "BTx642",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "119",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          2,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "14",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year2:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          0,
+          4
+        ],
+        "Year3": [
+          2,
+          5
+        ]
+      },
+      "status": "Watered",
+      "time_point": "56",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "58",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "59",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "61",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          4,
+          5
+        ]
+      },
+      "status": "Drought",
+      "time_point": "65",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "66",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "68",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          2,
+          2
+        ]
+      },
+      "status": "Drought",
+      "time_point": "86",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          2,
+          2
+        ]
+      },
+      "status": "Drought",
+      "time_point": "98",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          2
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "98",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "112",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "119",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "119",
+      "tissue": "Leaf"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          2,
+          1
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "14",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year2:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          3
+        ],
+        "Year2": [
+          0,
+          4
+        ],
+        "Year3": [
+          2,
+          5
+        ]
+      },
+      "status": "Watered",
+      "time_point": "56",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "58",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          2
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "59",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "61",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "status": "Drought",
+      "time_point": "65",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "status": "Drought",
+      "time_point": "66",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "68",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year1:treatment",
+        "Year1:control",
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          0,
+          0
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          2,
+          2
+        ]
+      },
+      "status": "Drought",
+      "time_point": "86",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          2,
+          2
+        ]
+      },
+      "status": "Drought",
+      "time_point": "98",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          2
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "98",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "112",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "112",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Postflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Drought",
+      "time_point": "119",
+      "tissue": "Root"
+    },
+    {
+      "condition": "Preflowering",
+      "genotype": "RTx430",
+      "missing": [
+        "Year2:treatment",
+        "Year2:control",
+        "Year3:treatment",
+        "Year3:control"
+      ],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          0,
+          0
+        ],
+        "Year3": [
+          0,
+          0
+        ]
+      },
+      "status": "Recovery",
+      "time_point": "119",
+      "tissue": "Root"
+    }
+  ],
+  "inputs": {
+    "author_flags_true": {
+      "Mislabeled": 0,
+      "badSamples": 0,
+      "isCorrectedBarcode": 171,
+      "questionableSamples": 0
+    },
+    "libraries": 1508,
+    "mapping_audit_sha256": "d59c4f511cc5303ce235797057600293babc23dd89bd9af4da4252fa151fa1a4",
+    "matrices": {
+      "counts_raw_btx642.csv": {
+        "controls_used_twice": 110,
+        "count_values": 24861420,
+        "genes": 35115,
+        "genes_removed": 0,
+        "libraries": 708,
+        "library_depth_range": [
+          1907960,
+          60284452
+        ],
+        "library_disposition": {
+          "control_without_complete_context": 85,
+          "treatment_without_complete_context": 86,
+          "used": 537
+        },
+        "used_by_year": {
+          "Year1": 162,
+          "Year2": 196,
+          "Year3": 179
+        },
+        "year_plots_used": 30
+      },
+      "counts_raw_rtx430.csv": {
+        "controls_used_twice": 124,
+        "count_values": 27680800,
+        "genes": 34601,
+        "genes_removed": 0,
+        "libraries": 800,
+        "library_depth_range": [
+          3758995,
+          87804621
+        ],
+        "library_disposition": {
+          "control_without_complete_context": 101,
+          "outside_author_conditions": 32,
+          "treatment_without_complete_context": 100,
+          "used": 567
+        },
+        "used_by_year": {
+          "Year1": 160,
+          "Year2": 196,
+          "Year3": 211
+        },
+        "year_plots_used": 34
+      }
+    },
+    "sha256_verified": {
+      "counts_raw_btx642.csv": "1ae38a43f60b068646270aecc15c340977ab8b45482e5daf9ad242319cfc3ab4",
+      "counts_raw_rtx430.csv": "e9e1cd121bd190d7aec4ecdc8a07967d0c94aa01962fae12a045ced833d315d6",
+      "sample_mapping.jsonl": "e30c18b1609d055d5a3ddf8af56344d1b67d111db1f659699bb1b328f9500741",
+      "tableS4_metadata.csv": "26aaed7908df0096715839d59893a01e638e553971be34e2a9e1e836bd269791"
+    }
+  },
+  "limitations": [
+    "Only one held-out season at one station, previously observed genotypes and genes.",
+    "A shared nominal time does not guarantee identical developmental or stress exposure.",
+    "Library composition, batches, field heterogeneity and lack of plots can affect transfer.",
+    "No cross-genotype gene mapping, differential expression testing or functional inference."
+  ],
+  "macro": {
+    "contexts": 72,
+    "gene_contexts": 2509776,
+    "mean_prior": {
+      "lower_rmse_than_zero": 46,
+      "mae": 0.19317836370425465,
+      "pearson": 0.5241798121174731,
+      "pearson_defined": 72,
+      "rmse": 0.3153576295369402,
+      "sign_agreement": 0.6595679995225588,
+      "spearman": 0.41258832880608287,
+      "spearman_defined": 72
+    },
+    "year1": {
+      "lower_rmse_than_zero": 31,
+      "mae": 0.239535871275539,
+      "pearson": 0.4638497649663096,
+      "pearson_defined": 72,
+      "rmse": 0.3927873376952717,
+      "sign_agreement": 0.6510435195186555,
+      "spearman": 0.3652162731888368,
+      "spearman_defined": 72
+    },
+    "year2": {
+      "lower_rmse_than_zero": 40,
+      "mae": 0.20961282594209626,
+      "pearson": 0.4711517700240557,
+      "pearson_defined": 72,
+      "rmse": 0.34267916403498805,
+      "sign_agreement": 0.6514992171396388,
+      "spearman": 0.3630232437872814,
+      "spearman_defined": 72
+    },
+    "zero": {
+      "lower_rmse_than_zero": 0,
+      "mae": 0.21749551784135474,
+      "pearson": null,
+      "pearson_defined": 0,
+      "rmse": 0.37642425478898756,
+      "sign_agreement": 0.181358583103557,
+      "spearman": null,
+      "spearman_defined": 0
+    }
+  },
+  "matched": [
+    {
+      "artifact": "BTx642_Leaf_Preflowering_21.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.08958831904321218,
+        "Year2": 0.12847228583828887,
+        "Year3": 0.13373554288603617
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.25272664091560726,
+          "pearson": -0.3160966215245224,
+          "rmse": 0.4226737142027167,
+          "sign_agreement": 0.4884807062508899,
+          "spearman": -0.2446964502726684
+        },
+        "year1": {
+          "mae": 0.30343058456086935,
+          "pearson": -0.18970818400298528,
+          "rmse": 0.5416876405110821,
+          "sign_agreement": 0.5483126868859461,
+          "spearman": -0.059759470946375036
+        },
+        "year2": {
+          "mae": 0.2506159713794346,
+          "pearson": -0.3780131204202797,
+          "rmse": 0.39843071498524424,
+          "sign_agreement": 0.45217143670795956,
+          "spearman": -0.3697816968390296
+        },
+        "zero": {
+          "mae": 0.18168104719095637,
+          "pearson": null,
+          "rmse": 0.295677539083708,
+          "sign_agreement": 0.20620817314537948,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "21",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7241
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_28.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.10571925061911434,
+        "Year2": 0.10986259071796764,
+        "Year3": 0.08927122838291228
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1678874098459466,
+          "pearson": -0.02472564009592054,
+          "rmse": 0.29165865982534706,
+          "sign_agreement": 0.5267834258863734,
+          "spearman": -0.07979389114711913
+        },
+        "year1": {
+          "mae": 0.2092777328587905,
+          "pearson": -0.15748494434356142,
+          "rmse": 0.3538465379216432,
+          "sign_agreement": 0.5062224120746119,
+          "spearman": -0.17742235071512513
+        },
+        "year2": {
+          "mae": 0.16672670463057687,
+          "pearson": 0.13296390389569912,
+          "rmse": 0.2884751586744524,
+          "sign_agreement": 0.5749679624092269,
+          "spearman": 0.06055558057196755
+        },
+        "zero": {
+          "mae": 0.09903059267311935,
+          "pearson": null,
+          "rmse": 0.18815032690346023,
+          "sign_agreement": 0.20435711234515164,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "28",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7176
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_35.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.1356218971331236,
+        "Year2": 0.13083735892980794,
+        "Year3": 0.1434476788208906
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.32526939573318026,
+          "pearson": 0.48753796891548234,
+          "rmse": 0.5286290985495385,
+          "sign_agreement": 0.6416061512174285,
+          "spearman": 0.3720203797959006
+        },
+        "year1": {
+          "mae": 0.3235229687368295,
+          "pearson": 0.5154531653330275,
+          "rmse": 0.5280669008828869,
+          "sign_agreement": 0.6717357254734444,
+          "spearman": 0.4251131798328694
+        },
+        "year2": {
+          "mae": 0.3566531685350201,
+          "pearson": 0.3481656989221884,
+          "rmse": 0.579595331209971,
+          "sign_agreement": 0.6144952299587071,
+          "spearman": 0.24584920886513786
+        },
+        "zero": {
+          "mae": 0.359771654537717,
+          "pearson": null,
+          "rmse": 0.6000205512194885,
+          "sign_agreement": 0.20444254592054678,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "35",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7179
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_42.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.09544839672599026,
+        "Year2": 0.12338187274859014,
+        "Year3": 0.1539589456766659
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2770830416728367,
+          "pearson": 0.5660733605992166,
+          "rmse": 0.43670627798361344,
+          "sign_agreement": 0.6439982913284921,
+          "spearman": 0.35941500263096887
+        },
+        "year1": {
+          "mae": 0.2747312136674155,
+          "pearson": 0.5867264210610322,
+          "rmse": 0.4424101332378627,
+          "sign_agreement": 0.6634771465185818,
+          "spearman": 0.40856221727798536
+        },
+        "year2": {
+          "mae": 0.3192340326016005,
+          "pearson": 0.45812117112904494,
+          "rmse": 0.4984306591423057,
+          "sign_agreement": 0.6218140395842233,
+          "spearman": 0.2567188461123811
+        },
+        "zero": {
+          "mae": 0.2925220107984539,
+          "pearson": null,
+          "rmse": 0.4939736059082569,
+          "sign_agreement": 0.19906023067065357,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "42",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6990
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_49.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.12552482416141572,
+        "Year3": 0.1526080437043237
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.15435665626372322,
+          "pearson": 0.7941329522998285,
+          "rmse": 0.259826910009373,
+          "sign_agreement": 0.7295742560159476,
+          "spearman": 0.6268033449610003
+        },
+        "year1": {
+          "mae": 0.16322509752590056,
+          "pearson": 0.7868051674885108,
+          "rmse": 0.26961440942587206,
+          "sign_agreement": 0.7175281218852342,
+          "spearman": 0.6109450943364519
+        },
+        "year2": {
+          "mae": 0.20135188629582035,
+          "pearson": 0.6936469047808214,
+          "rmse": 0.3469027707450587,
+          "sign_agreement": 0.6979353552612844,
+          "spearman": 0.5254886054433856
+        },
+        "zero": {
+          "mae": 0.19277193186821096,
+          "pearson": null,
+          "rmse": 0.35610954828284197,
+          "sign_agreement": 0.196070055531824,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "49",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6885
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_56.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.128034588861762,
+        "Year2": 0.12558865325003069,
+        "Year3": 0.15634436456248277
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.15490500190614423,
+          "pearson": 0.8502218452549262,
+          "rmse": 0.2645960835457885,
+          "sign_agreement": 0.7602164317243343,
+          "spearman": 0.7178323058692431
+        },
+        "year1": {
+          "mae": 0.21211363178834408,
+          "pearson": 0.816974230704676,
+          "rmse": 0.3639778919827096,
+          "sign_agreement": 0.7477716075751103,
+          "spearman": 0.6727132945033395
+        },
+        "year2": {
+          "mae": 0.1442980594433483,
+          "pearson": 0.8294838292553729,
+          "rmse": 0.24568969411892078,
+          "sign_agreement": 0.7584508044995016,
+          "spearman": 0.6964156400150372
+        },
+        "zero": {
+          "mae": 0.22745739031936832,
+          "pearson": null,
+          "rmse": 0.4160686941493115,
+          "sign_agreement": 0.18279937348711378,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "56",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6419
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_63.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.10387912506368129,
+        "Year2": 0.13321878759819694,
+        "Year3": 0.10425161321472354
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.09774305673422239,
+          "pearson": 0.069426040919263,
+          "rmse": 0.15028173905369563,
+          "sign_agreement": 0.5545208600313256,
+          "spearman": 0.03170870683902493
+        },
+        "year1": {
+          "mae": 0.14034643324213056,
+          "pearson": 0.030880916896124513,
+          "rmse": 0.217770832840802,
+          "sign_agreement": 0.5464331482272533,
+          "spearman": -0.027964743021658075
+        },
+        "year2": {
+          "mae": 0.09920825887319377,
+          "pearson": 0.07480956751604095,
+          "rmse": 0.15682919548012753,
+          "sign_agreement": 0.5897194930941193,
+          "spearman": 0.10642785527163869
+        },
+        "zero": {
+          "mae": 0.07352807129046682,
+          "pearson": null,
+          "rmse": 0.11711732114903359,
+          "sign_agreement": 0.1998006549907447,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "63",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7016
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_63.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.1296570354640457,
+        "Year2": 0.14101509930340228,
+        "Year3": 0.140453295467999
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18221498620792462,
+          "pearson": 0.571808804482314,
+          "rmse": 0.2906789041718751,
+          "sign_agreement": 0.6621671650291898,
+          "spearman": 0.44811606659516734
+        },
+        "year1": {
+          "mae": 0.2779256280791118,
+          "pearson": 0.2841813366927214,
+          "rmse": 0.45868012034300837,
+          "sign_agreement": 0.592738146091414,
+          "spearman": 0.14814411712361847
+        },
+        "year2": {
+          "mae": 0.15200156428796802,
+          "pearson": 0.7505747477238172,
+          "rmse": 0.2296761408386125,
+          "sign_agreement": 0.7212587213441549,
+          "spearman": 0.6143104427668241
+        },
+        "zero": {
+          "mae": 0.18936595375534324,
+          "pearson": null,
+          "rmse": 0.3074866522450897,
+          "sign_agreement": 0.2071479424747259,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "63",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7274
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_70.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.13314045878599184,
+        "Year2": 0.13089932127297088,
+        "Year3": 0.1183719472152486
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.14354963878920232,
+          "pearson": 0.29238675124441194,
+          "rmse": 0.24488540299201542,
+          "sign_agreement": 0.6076320660686316,
+          "spearman": 0.2231103128778972
+        },
+        "year1": {
+          "mae": 0.14603135845249152,
+          "pearson": 0.574208995600187,
+          "rmse": 0.24357421329995357,
+          "sign_agreement": 0.6758080592339456,
+          "spearman": 0.44900667034711567
+        },
+        "year2": {
+          "mae": 0.20238440221348689,
+          "pearson": -0.24151476433030766,
+          "rmse": 0.35552239808408387,
+          "sign_agreement": 0.5184394133561157,
+          "spearman": -0.1385501592862205
+        },
+        "zero": {
+          "mae": 0.13132934867494792,
+          "pearson": null,
+          "rmse": 0.22286030461348028,
+          "sign_agreement": 0.20546774882528834,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "70",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7215
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_70.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.11836246930092838,
+        "Year2": 0.12999216722806234,
+        "Year3": 0.10682122821849234
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21311433846145503,
+          "pearson": 0.2282948038159372,
+          "rmse": 0.35416864320365093,
+          "sign_agreement": 0.5623807489676776,
+          "spearman": 0.10244325525091814
+        },
+        "year1": {
+          "mae": 0.24887560838897704,
+          "pearson": 0.12974563588293828,
+          "rmse": 0.4071101601638859,
+          "sign_agreement": 0.5520717642033319,
+          "spearman": -0.005343410602428274
+        },
+        "year2": {
+          "mae": 0.23577361332807406,
+          "pearson": 0.22729780910956024,
+          "rmse": 0.390197950418618,
+          "sign_agreement": 0.5894062366510039,
+          "spearman": 0.17937891033156803
+        },
+        "zero": {
+          "mae": 0.1859784894166262,
+          "pearson": null,
+          "rmse": 0.3222793218026978,
+          "sign_agreement": 0.19498789691015236,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "70",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6847
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_77.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.11038989429845283,
+        "Year2": 0.1457699168957045,
+        "Year3": 0.11832752149607645
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.13898526409232279,
+          "pearson": 0.7803079540283495,
+          "rmse": 0.22766210860197034,
+          "sign_agreement": 0.7228819592766624,
+          "spearman": 0.6149830543518444
+        },
+        "year1": {
+          "mae": 0.16545947764838093,
+          "pearson": 0.7501492612044558,
+          "rmse": 0.27841844357527856,
+          "sign_agreement": 0.7118325501922256,
+          "spearman": 0.565337277402993
+        },
+        "year2": {
+          "mae": 0.2075632950227976,
+          "pearson": 0.581996757804375,
+          "rmse": 0.34404387971991673,
+          "sign_agreement": 0.684607717499644,
+          "spearman": 0.45333745231825523
+        },
+        "zero": {
+          "mae": 0.1755848363731324,
+          "pearson": null,
+          "rmse": 0.32944052231531856,
+          "sign_agreement": 0.20142389292325216,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "77",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7073
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_77.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.11307591439425459,
+        "Year2": 0.14691156479189516,
+        "Year3": 0.1098934143370968
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18858808998446083,
+          "pearson": 0.2326350018510632,
+          "rmse": 0.30181364761050283,
+          "sign_agreement": 0.5630357397123736,
+          "spearman": 0.08995563790945828
+        },
+        "year1": {
+          "mae": 0.2137358984341116,
+          "pearson": 0.23687992916573916,
+          "rmse": 0.34755168522748,
+          "sign_agreement": 0.5742275380891357,
+          "spearman": 0.11292015645276025
+        },
+        "year2": {
+          "mae": 0.20496330792711379,
+          "pearson": 0.13637320111666787,
+          "rmse": 0.32445318955947117,
+          "sign_agreement": 0.5522141534956572,
+          "spearman": 0.01928675120663793
+        },
+        "zero": {
+          "mae": 0.15599438660681464,
+          "pearson": null,
+          "rmse": 0.25630849081344287,
+          "sign_agreement": 0.1939626940054108,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "77",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6811
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_84.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.1505710502004989,
+        "Year3": 0.16079859856293183
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2175730641354464,
+          "pearson": 0.6509448735622525,
+          "rmse": 0.374214008144105,
+          "sign_agreement": 0.6914424035312544,
+          "spearman": 0.4989275167812068
+        },
+        "year1": {
+          "mae": 0.24602718184148512,
+          "pearson": 0.5914192774548395,
+          "rmse": 0.41370088870934485,
+          "sign_agreement": 0.6776875978926384,
+          "spearman": 0.44858975229670844
+        },
+        "year2": {
+          "mae": 0.23472907132964577,
+          "pearson": 0.5901188987980498,
+          "rmse": 0.4020153204884908,
+          "sign_agreement": 0.6719635483411648,
+          "spearman": 0.4225926522985499
+        },
+        "zero": {
+          "mae": 0.27258412683617533,
+          "pearson": null,
+          "rmse": 0.4926122971909653,
+          "sign_agreement": 0.19746547059661113,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "84",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6934
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_84.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12042141118927532,
+        "Year2": 0.13482933585421958,
+        "Year3": 0.12521338742325794
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.24016315231143742,
+          "pearson": 0.017240228620356866,
+          "rmse": 0.3935109725410231,
+          "sign_agreement": 0.5394845507617827,
+          "spearman": -0.037389191954276646
+        },
+        "year1": {
+          "mae": 0.23378956966626194,
+          "pearson": 0.17136152459030757,
+          "rmse": 0.3828549458375723,
+          "sign_agreement": 0.5876121315677061,
+          "spearman": 0.10249881227413869
+        },
+        "year2": {
+          "mae": 0.2693817977867786,
+          "pearson": -0.1555331363406313,
+          "rmse": 0.4378213708821088,
+          "sign_agreement": 0.5122597180692012,
+          "spearman": -0.16890003258301634
+        },
+        "zero": {
+          "mae": 0.19751974650875287,
+          "pearson": null,
+          "rmse": 0.322099859620513,
+          "sign_agreement": 0.20646447387156486,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "84",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7250
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_91.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12137956750967976,
+        "Year2": 0.13121391633323393,
+        "Year3": 0.14320390013437978
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.14317038346871225,
+          "pearson": 0.7761915988564745,
+          "rmse": 0.2362312454427377,
+          "sign_agreement": 0.7212587213441549,
+          "spearman": 0.6122844997958953
+        },
+        "year1": {
+          "mae": 0.16411639539317982,
+          "pearson": 0.7394646523426505,
+          "rmse": 0.2670621274359132,
+          "sign_agreement": 0.709497365798092,
+          "spearman": 0.5551253893530714
+        },
+        "year2": {
+          "mae": 0.1616322036939853,
+          "pearson": 0.683420828681924,
+          "rmse": 0.2735943494119176,
+          "sign_agreement": 0.7066211020931226,
+          "spearman": 0.5377636581860468
+        },
+        "zero": {
+          "mae": 0.20777941976390502,
+          "pearson": null,
+          "rmse": 0.3748689007170311,
+          "sign_agreement": 0.20925530400113912,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "91",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7348
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_91.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.11721055097524402,
+        "Year2": 0.12933826882201513,
+        "Year3": 0.12749054940288962
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18193589453375628,
+          "pearson": 0.29260844006108644,
+          "rmse": 0.2932719382105136,
+          "sign_agreement": 0.5821159048839527,
+          "spearman": 0.1812383615009281
+        },
+        "year1": {
+          "mae": 0.19280273125691635,
+          "pearson": 0.34885937165502645,
+          "rmse": 0.3107687009990082,
+          "sign_agreement": 0.6114765769614126,
+          "spearman": 0.2518610123410504
+        },
+        "year2": {
+          "mae": 0.20228037095032642,
+          "pearson": 0.14255668465781562,
+          "rmse": 0.3258081658817549,
+          "sign_agreement": 0.5533532678342589,
+          "spearman": 0.03615730298968896
+        },
+        "zero": {
+          "mae": 0.15899091178347116,
+          "pearson": null,
+          "rmse": 0.26148989439781023,
+          "sign_agreement": 0.20535383739142815,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "91",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7211
+    },
+    {
+      "artifact": "BTx642_Leaf_Postflowering_105.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.19869222813116422,
+        "Year2": 0.16651355220207856,
+        "Year3": 0.12027163332631886
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.20374216207833148,
+          "pearson": 0.6081971739888131,
+          "rmse": 0.332147480046398,
+          "sign_agreement": 0.6783425886373344,
+          "spearman": 0.4473079837855316
+        },
+        "year1": {
+          "mae": 0.28483245362091053,
+          "pearson": 0.4134928012995667,
+          "rmse": 0.4646797534209494,
+          "sign_agreement": 0.6455645735440695,
+          "spearman": 0.3009447335122827
+        },
+        "year2": {
+          "mae": 0.21853362697936402,
+          "pearson": 0.6162797936573721,
+          "rmse": 0.35370828674076865,
+          "sign_agreement": 0.6807347287483981,
+          "spearman": 0.4366078961819903
+        },
+        "zero": {
+          "mae": 0.21118024189010753,
+          "pearson": null,
+          "rmse": 0.37619075033833227,
+          "sign_agreement": 0.21571977787270397,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "105",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7575
+    },
+    {
+      "artifact": "BTx642_Leaf_Preflowering_105.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.19226212228932466,
+        "Year2": 0.13890852849568847,
+        "Year3": 0.10803254568775462
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          2
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.173832656649667,
+          "pearson": 0.38275518006338566,
+          "rmse": 0.2785074761605159,
+          "sign_agreement": 0.6227253310551046,
+          "spearman": 0.28424513513016664
+        },
+        "year1": {
+          "mae": 0.24267289647828047,
+          "pearson": 0.15794344344071326,
+          "rmse": 0.39709933489778776,
+          "sign_agreement": 0.5835397978072049,
+          "spearman": 0.10635181779530582
+        },
+        "year2": {
+          "mae": 0.1850259514162631,
+          "pearson": 0.4633673908728946,
+          "rmse": 0.2974192499850145,
+          "sign_agreement": 0.6514879681047985,
+          "spearman": 0.3470638306241039
+        },
+        "zero": {
+          "mae": 0.1335033433399814,
+          "pearson": null,
+          "rmse": 0.22426133538340698,
+          "sign_agreement": 0.2080022782286772,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "105",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7304
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_21.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.09325155410215892,
+        "Year2": 0.14862796498206793,
+        "Year3": 0.12557574541214478
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2138239354214525,
+          "pearson": 0.1367701620562971,
+          "rmse": 0.3508621607571246,
+          "sign_agreement": 0.5830841520717642,
+          "spearman": 0.15573129260488455
+        },
+        "year1": {
+          "mae": 0.2548845770058723,
+          "pearson": 0.015261834792536884,
+          "rmse": 0.41077369734122515,
+          "sign_agreement": 0.5477146518581802,
+          "spearman": 0.04479015199285174
+        },
+        "year2": {
+          "mae": 0.2742225297222647,
+          "pearson": 0.17696111906857198,
+          "rmse": 0.45302676020982235,
+          "sign_agreement": 0.6054107931083582,
+          "spearman": 0.19020525083898915
+        },
+        "zero": {
+          "mae": 0.15313101083601519,
+          "pearson": null,
+          "rmse": 0.23591283039259728,
+          "sign_agreement": 0.14552185675637191,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "21",
+      "tissue": "Root",
+      "year3_zero_responses": 5110
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_28.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12063761835939017,
+        "Year2": 0.19496587870584306,
+        "Year3": 0.13135358756178236
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.298645568177673,
+          "pearson": 0.3939973467468205,
+          "rmse": 0.45009283469688843,
+          "sign_agreement": 0.5800939769329346,
+          "spearman": 0.18725243522035476
+        },
+        "year1": {
+          "mae": 0.3420514429914935,
+          "pearson": 0.31573643127732604,
+          "rmse": 0.5195298913949868,
+          "sign_agreement": 0.5760501210308985,
+          "spearman": 0.15521499459029825
+        },
+        "year2": {
+          "mae": 0.2901396100950429,
+          "pearson": 0.43162274559312397,
+          "rmse": 0.4387302600652129,
+          "sign_agreement": 0.5852199914566425,
+          "spearman": 0.18695937871039622
+        },
+        "zero": {
+          "mae": 0.1969152995519005,
+          "pearson": null,
+          "rmse": 0.3236621409784608,
+          "sign_agreement": 0.15805211448099102,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "28",
+      "tissue": "Root",
+      "year3_zero_responses": 5550
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_35.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.14427132900623824,
+        "Year2": 0.15478589416031865,
+        "Year3": 0.14869786341946084
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.20658732059854207,
+          "pearson": 0.8192944141345285,
+          "rmse": 0.34640716073618294,
+          "sign_agreement": 0.766538516303574,
+          "spearman": 0.7587790260749467
+        },
+        "year1": {
+          "mae": 0.2400587846977335,
+          "pearson": 0.80893225580338,
+          "rmse": 0.4076121453990125,
+          "sign_agreement": 0.7722056101381176,
+          "spearman": 0.7546933177814794
+        },
+        "year2": {
+          "mae": 0.2421919708556907,
+          "pearson": 0.7367525326265664,
+          "rmse": 0.40247348676370337,
+          "sign_agreement": 0.7444681759931653,
+          "spearman": 0.6695984955978616
+        },
+        "zero": {
+          "mae": 0.35012824360001293,
+          "pearson": null,
+          "rmse": 0.5859095311384666,
+          "sign_agreement": 0.15694147800085434,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "35",
+      "tissue": "Root",
+      "year3_zero_responses": 5511
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_42.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.10985397804364261,
+        "Year2": 0.1380023137100138,
+        "Year3": 0.134423311023076
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2405740734176187,
+          "pearson": 0.838157640258302,
+          "rmse": 0.40969334030151605,
+          "sign_agreement": 0.7988039299444681,
+          "spearman": 0.8000865864262904
+        },
+        "year1": {
+          "mae": 0.31331056706505916,
+          "pearson": 0.7910267194588647,
+          "rmse": 0.5376831079015221,
+          "sign_agreement": 0.7807204898191656,
+          "spearman": 0.7595350247232144
+        },
+        "year2": {
+          "mae": 0.2585415725631849,
+          "pearson": 0.8177778376251489,
+          "rmse": 0.42048992683182307,
+          "sign_agreement": 0.7872988751245906,
+          "spearman": 0.7602950200322706
+        },
+        "zero": {
+          "mae": 0.43865815983475326,
+          "pearson": null,
+          "rmse": 0.7265127027335345,
+          "sign_agreement": 0.15170155204328634,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "42",
+      "tissue": "Root",
+      "year3_zero_responses": 5327
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_49.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.18670982359069013,
+        "Year3": 0.12099032344013841
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21350148132203028,
+          "pearson": 0.8746587725514784,
+          "rmse": 0.3578619212728872,
+          "sign_agreement": 0.7861597607859889,
+          "spearman": 0.7974742854532512
+        },
+        "year1": {
+          "mae": 0.3390010324224541,
+          "pearson": 0.8164941679972159,
+          "rmse": 0.5575441591969466,
+          "sign_agreement": 0.7661967820019935,
+          "spearman": 0.7386932854684424
+        },
+        "year2": {
+          "mae": 0.21946720504015524,
+          "pearson": 0.8067132825603326,
+          "rmse": 0.37571373890929183,
+          "sign_agreement": 0.7622383596753524,
+          "spearman": 0.7219168436295014
+        },
+        "zero": {
+          "mae": 0.3070642390758643,
+          "pearson": null,
+          "rmse": 0.5282284041881746,
+          "sign_agreement": 0.16024490958279938,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "49",
+      "tissue": "Root",
+      "year3_zero_responses": 5627
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_56.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.1587126246911634,
+        "Year3": 0.134479616769006
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2449530557013044,
+          "pearson": 0.8655624485584372,
+          "rmse": 0.38524409521352193,
+          "sign_agreement": 0.7534956571265841,
+          "spearman": 0.7397883602973077
+        },
+        "year1": {
+          "mae": 0.33933581334117036,
+          "pearson": 0.8075701758251405,
+          "rmse": 0.5295872330001817,
+          "sign_agreement": 0.7352983055674214,
+          "spearman": 0.6715700233924099
+        },
+        "year2": {
+          "mae": 0.20259871425471093,
+          "pearson": 0.8803790086578756,
+          "rmse": 0.3247584785177855,
+          "sign_agreement": 0.774426883098391,
+          "spearman": 0.7694079424108613
+        },
+        "zero": {
+          "mae": 0.3274540614924413,
+          "pearson": null,
+          "rmse": 0.5803015423398329,
+          "sign_agreement": 0.17155061939342162,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "56",
+      "tissue": "Root",
+      "year3_zero_responses": 6024
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_63.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.15105632911936623,
+        "Year2": 0.1242981512385375,
+        "Year3": 0.09783526443910648
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          2
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.14640164673516018,
+          "pearson": -0.10496460169151225,
+          "rmse": 0.24204967419286708,
+          "sign_agreement": 0.46678057810052687,
+          "spearman": -0.21243958567834592
+        },
+        "year1": {
+          "mae": 0.18025368903160024,
+          "pearson": -0.2722874764401312,
+          "rmse": 0.2940984806767857,
+          "sign_agreement": 0.45513313398832406,
+          "spearman": -0.2761471981798385
+        },
+        "year2": {
+          "mae": 0.1403852374516575,
+          "pearson": 0.16977566822478884,
+          "rmse": 0.22833943518267014,
+          "sign_agreement": 0.553438701409654,
+          "spearman": 0.02801467613641758
+        },
+        "zero": {
+          "mae": 0.11829958903136574,
+          "pearson": null,
+          "rmse": 0.2118185111701929,
+          "sign_agreement": 0.17172148654421188,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "63",
+      "tissue": "Root",
+      "year3_zero_responses": 6030
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_63.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.16412192282168778,
+        "Year2": 0.1301189192793787,
+        "Year3": 0.1239368345323811
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          2
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.20851408149821388,
+          "pearson": 0.6290400539437004,
+          "rmse": 0.34073902555333635,
+          "sign_agreement": 0.6484693151075039,
+          "spearman": 0.4133769947849611
+        },
+        "year1": {
+          "mae": 0.2947309790704463,
+          "pearson": 0.45263319751862435,
+          "rmse": 0.477645765162563,
+          "sign_agreement": 0.607204898191656,
+          "spearman": 0.2404483220836824
+        },
+        "year2": {
+          "mae": 0.15451086234963848,
+          "pearson": 0.7614226146070567,
+          "rmse": 0.2610701043795869,
+          "sign_agreement": 0.7126584080877119,
+          "spearman": 0.59379556998096
+        },
+        "zero": {
+          "mae": 0.2080042176910636,
+          "pearson": null,
+          "rmse": 0.3714508579446865,
+          "sign_agreement": 0.16648156058664387,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "63",
+      "tissue": "Root",
+      "year3_zero_responses": 5846
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_70.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12162937131899643,
+        "Year2": 0.138641065297956,
+        "Year3": 0.0979840453266342
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.15082349991310734,
+          "pearson": 0.7912947476498845,
+          "rmse": 0.2424102037435747,
+          "sign_agreement": 0.7274953723479994,
+          "spearman": 0.6639866007856158
+        },
+        "year1": {
+          "mae": 0.18087332946047258,
+          "pearson": 0.7518311881265957,
+          "rmse": 0.3010028701212986,
+          "sign_agreement": 0.7259575679908871,
+          "spearman": 0.6351757583768255
+        },
+        "year2": {
+          "mae": 0.16727385335058942,
+          "pearson": 0.7378153109596876,
+          "rmse": 0.2644783766104408,
+          "sign_agreement": 0.7151075039157055,
+          "spearman": 0.6023706062160633
+        },
+        "zero": {
+          "mae": 0.21120760075235737,
+          "pearson": null,
+          "rmse": 0.37071383868499475,
+          "sign_agreement": 0.1704115050548199,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "70",
+      "tissue": "Root",
+      "year3_zero_responses": 5984
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_70.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.10943445241933059,
+        "Year2": 0.13368260162795653,
+        "Year3": 0.10096387065661286
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.20997506168638164,
+          "pearson": 0.346730863387532,
+          "rmse": 0.3364856243421203,
+          "sign_agreement": 0.5793250747543784,
+          "spearman": 0.17210047570096867
+        },
+        "year1": {
+          "mae": 0.2907221095057739,
+          "pearson": 0.0938928086829016,
+          "rmse": 0.4737174233574782,
+          "sign_agreement": 0.5317670511177559,
+          "spearman": -0.019309103219562064
+        },
+        "year2": {
+          "mae": 0.2109297605827387,
+          "pearson": 0.4918275694240155,
+          "rmse": 0.331899668344505,
+          "sign_agreement": 0.627566566994162,
+          "spearman": 0.3014234729413736
+        },
+        "zero": {
+          "mae": 0.17108248657001468,
+          "pearson": null,
+          "rmse": 0.2840826227259399,
+          "sign_agreement": 0.16514310123878684,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "70",
+      "tissue": "Root",
+      "year3_zero_responses": 5799
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_77.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.1486811216704522,
+        "Year2": 0.1406934789630714,
+        "Year3": 0.1355752092471652
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1930626814176935,
+          "pearson": 0.7838125124056776,
+          "rmse": 0.3067789877798082,
+          "sign_agreement": 0.7155061939342161,
+          "spearman": 0.5993149428635053
+        },
+        "year1": {
+          "mae": 0.2424390454769303,
+          "pearson": 0.7236678919647281,
+          "rmse": 0.38391049678926786,
+          "sign_agreement": 0.6965114623380322,
+          "spearman": 0.5349990447217826
+        },
+        "year2": {
+          "mae": 0.19915248794437232,
+          "pearson": 0.7554900583579415,
+          "rmse": 0.3189719482303534,
+          "sign_agreement": 0.7197209169870425,
+          "spearman": 0.5793774296238043
+        },
+        "zero": {
+          "mae": 0.27000537238125044,
+          "pearson": null,
+          "rmse": 0.4725575130022265,
+          "sign_agreement": 0.17268973373202334,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "77",
+      "tissue": "Root",
+      "year3_zero_responses": 6064
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_77.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.11039693234477786,
+        "Year2": 0.14221739822030727,
+        "Year3": 0.12834688975245287
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18746292549266017,
+          "pearson": 0.4178874935571406,
+          "rmse": 0.30589563504619094,
+          "sign_agreement": 0.6192510323223693,
+          "spearman": 0.31121479562681686
+        },
+        "year1": {
+          "mae": 0.21151536848699032,
+          "pearson": 0.3036570197721965,
+          "rmse": 0.3551057001157157,
+          "sign_agreement": 0.602619962978784,
+          "spearman": 0.2390300942944673
+        },
+        "year2": {
+          "mae": 0.20994596137600272,
+          "pearson": 0.40957633537366067,
+          "rmse": 0.33465341817199484,
+          "sign_agreement": 0.6251744268830984,
+          "spearman": 0.28629548040733166
+        },
+        "zero": {
+          "mae": 0.1748902186266102,
+          "pearson": null,
+          "rmse": 0.3003942564233115,
+          "sign_agreement": 0.16212444824149225,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "77",
+      "tissue": "Root",
+      "year3_zero_responses": 5693
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_84.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.1509798317502638,
+        "Year3": 0.12532915262708516
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.252655862962861,
+          "pearson": 0.7215752080693603,
+          "rmse": 0.4230569979622446,
+          "sign_agreement": 0.7051687313114053,
+          "spearman": 0.5574531824537939
+        },
+        "year1": {
+          "mae": 0.2741792683357183,
+          "pearson": 0.7106954940920253,
+          "rmse": 0.45384674862560337,
+          "sign_agreement": 0.7137405667093835,
+          "spearman": 0.5592896330679279
+        },
+        "year2": {
+          "mae": 0.2731189933850066,
+          "pearson": 0.6621308484886386,
+          "rmse": 0.4568499975646503,
+          "sign_agreement": 0.6869713797522427,
+          "spearman": 0.47972482982333703
+        },
+        "zero": {
+          "mae": 0.3406825640295695,
+          "pearson": null,
+          "rmse": 0.6101336109961798,
+          "sign_agreement": 0.1819735155916275,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "84",
+      "tissue": "Root",
+      "year3_zero_responses": 6390
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_84.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.13119579170959486,
+        "Year2": 0.14844754058409784,
+        "Year3": 0.11010442494196701
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.16430545098953717,
+          "pearson": 0.5175285685400164,
+          "rmse": 0.2625148178157769,
+          "sign_agreement": 0.630158052114481,
+          "spearman": 0.3530902070259885
+        },
+        "year1": {
+          "mae": 0.18178159062161692,
+          "pearson": 0.498986769842441,
+          "rmse": 0.29193383262474965,
+          "sign_agreement": 0.6436280791684466,
+          "spearman": 0.36432822399927367
+        },
+        "year2": {
+          "mae": 0.19351568830690452,
+          "pearson": 0.3581140242247704,
+          "rmse": 0.3096880028887299,
+          "sign_agreement": 0.5912288195927666,
+          "spearman": 0.19085996829661425
+        },
+        "zero": {
+          "mae": 0.17303656386370342,
+          "pearson": null,
+          "rmse": 0.29467471742191204,
+          "sign_agreement": 0.17471166168304145,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "84",
+      "tissue": "Root",
+      "year3_zero_responses": 6135
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_91.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.13870968314293727,
+        "Year2": 0.12527431890958107,
+        "Year3": 0.10347879706664018
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21253669258062108,
+          "pearson": 0.7059603202567158,
+          "rmse": 0.3616799565825058,
+          "sign_agreement": 0.6877972376477289,
+          "spearman": 0.5540039548686414
+        },
+        "year1": {
+          "mae": 0.22972441426103238,
+          "pearson": 0.7391237735715854,
+          "rmse": 0.386809361941324,
+          "sign_agreement": 0.7135412217001281,
+          "spearman": 0.580887822808607
+        },
+        "year2": {
+          "mae": 0.2735383458173356,
+          "pearson": 0.45476340917678454,
+          "rmse": 0.4726702640507447,
+          "sign_agreement": 0.6311547771607575,
+          "spearman": 0.3262967235053925
+        },
+        "zero": {
+          "mae": 0.27761481953305167,
+          "pearson": null,
+          "rmse": 0.5088305120753447,
+          "sign_agreement": 0.19641178983340452,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "91",
+      "tissue": "Root",
+      "year3_zero_responses": 6897
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_91.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12868068426444385,
+        "Year2": 0.11634177764702264,
+        "Year3": 0.09056328678184714
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.16247614691498968,
+          "pearson": 0.5471780435850816,
+          "rmse": 0.2586729961776089,
+          "sign_agreement": 0.6523707817172149,
+          "spearman": 0.41475609286587517
+        },
+        "year1": {
+          "mae": 0.17900212618284192,
+          "pearson": 0.5088149741708765,
+          "rmse": 0.29374132101411565,
+          "sign_agreement": 0.656414637619251,
+          "spearman": 0.3773111285493204
+        },
+        "year2": {
+          "mae": 0.19596619335268706,
+          "pearson": 0.4531479481373234,
+          "rmse": 0.3111739851255305,
+          "sign_agreement": 0.6470454221842518,
+          "spearman": 0.3593966039713808
+        },
+        "zero": {
+          "mae": 0.14467118810260227,
+          "pearson": null,
+          "rmse": 0.2483253615743909,
+          "sign_agreement": 0.1855047700412929,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "91",
+      "tissue": "Root",
+      "year3_zero_responses": 6514
+    },
+    {
+      "artifact": "BTx642_Root_Postflowering_105.npz",
+      "condition": "Postflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.14840833272072562,
+        "Year2": 0.12517521642227444,
+        "Year3": 0.12781785294668885
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21331770260976327,
+          "pearson": 0.6778911166675391,
+          "rmse": 0.3649420906809998,
+          "sign_agreement": 0.71801224547914,
+          "spearman": 0.5775866087527118
+        },
+        "year1": {
+          "mae": 0.22977645814150527,
+          "pearson": 0.6820093076646446,
+          "rmse": 0.37662351777816955,
+          "sign_agreement": 0.7174426883098391,
+          "spearman": 0.5633177644368451
+        },
+        "year2": {
+          "mae": 0.24680391636255797,
+          "pearson": 0.5889686143413653,
+          "rmse": 0.4278838863910401,
+          "sign_agreement": 0.6972803645165884,
+          "spearman": 0.4961263648302681
+        },
+        "zero": {
+          "mae": 0.2552688426775916,
+          "pearson": null,
+          "rmse": 0.45741521749456043,
+          "sign_agreement": 0.1878684322938915,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "105",
+      "tissue": "Root",
+      "year3_zero_responses": 6597
+    },
+    {
+      "artifact": "BTx642_Root_Preflowering_105.npz",
+      "condition": "Preflowering",
+      "genes": 35115,
+      "genotype": "BTx642",
+      "median_gene_se": {
+        "Year1": 0.12825608698076527,
+        "Year2": 0.10375897522659015,
+        "Year3": 0.08421038847062486
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          2,
+          2
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17412776488173703,
+          "pearson": 0.44866047052404867,
+          "rmse": 0.2742250732653437,
+          "sign_agreement": 0.6305282642745266,
+          "spearman": 0.3404134395488243
+        },
+        "year1": {
+          "mae": 0.2267567289750521,
+          "pearson": 0.3236558297742562,
+          "rmse": 0.3492530123130548,
+          "sign_agreement": 0.6084579239641179,
+          "spearman": 0.24401266965844864
+        },
+        "year2": {
+          "mae": 0.16488615671847634,
+          "pearson": 0.479547672865557,
+          "rmse": 0.2688770601859696,
+          "sign_agreement": 0.6486971379752242,
+          "spearman": 0.3813928684225738
+        },
+        "zero": {
+          "mae": 0.15816529703465512,
+          "pearson": null,
+          "rmse": 0.2591377186261614,
+          "sign_agreement": 0.17058237220561015,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "105",
+      "tissue": "Root",
+      "year3_zero_responses": 5990
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_21.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10305821590281232,
+        "Year2": null,
+        "Year3": 0.14090234307832694
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          1,
+          3
+        ],
+        "Year3": [
+          2,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1534906807772437,
+          "pearson": 0.02088690442160132,
+          "rmse": 0.2562754185565222,
+          "sign_agreement": 0.5566891130314153,
+          "spearman": 0.015988110591039304
+        },
+        "year1": {
+          "mae": 0.20646723377853854,
+          "pearson": -0.026524462801310024,
+          "rmse": 0.35137655306584875,
+          "sign_agreement": 0.5616022658304674,
+          "spearman": -0.004647773523625167
+        },
+        "year2": {
+          "mae": 0.18961308014431819,
+          "pearson": 0.05859960780830709,
+          "rmse": 0.3127181129689669,
+          "sign_agreement": 0.5528452934886275,
+          "spearman": -0.005256270694784431
+        },
+        "zero": {
+          "mae": 0.09347054270126536,
+          "pearson": null,
+          "rmse": 0.16164667152008588,
+          "sign_agreement": 0.22091847056443456,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "21",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7644
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_28.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10823303807215452,
+        "Year2": 0.10631893282696349,
+        "Year3": 0.1589247125380832
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.16456518630575875,
+          "pearson": 0.2270713479997401,
+          "rmse": 0.285797218269688,
+          "sign_agreement": 0.6043755960810381,
+          "spearman": 0.22267045454159207
+        },
+        "year1": {
+          "mae": 0.20157061401463083,
+          "pearson": 0.042128613760247936,
+          "rmse": 0.33917588510015617,
+          "sign_agreement": 0.5627583017831854,
+          "spearman": 0.04775110476151858
+        },
+        "year2": {
+          "mae": 0.1670607492663536,
+          "pearson": 0.31644830281894737,
+          "rmse": 0.29190144443083227,
+          "sign_agreement": 0.6313112337793705,
+          "spearman": 0.29265656770400417
+        },
+        "zero": {
+          "mae": 0.15115530486853745,
+          "pearson": null,
+          "rmse": 0.26578365027262746,
+          "sign_agreement": 0.19973411173087482,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "28",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6911
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_35.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1096564521314224,
+        "Year2": 0.15106788374785404,
+        "Year3": 0.15215023417117157
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          2,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2565257383965751,
+          "pearson": 0.6116217748057289,
+          "rmse": 0.41035077202757525,
+          "sign_agreement": 0.6555301869888154,
+          "spearman": 0.43638180761936696
+        },
+        "year1": {
+          "mae": 0.262984563138478,
+          "pearson": 0.5888707667108869,
+          "rmse": 0.42205539371115,
+          "sign_agreement": 0.6584202768706107,
+          "spearman": 0.4276266390145586
+        },
+        "year2": {
+          "mae": 0.27425248896206117,
+          "pearson": 0.5197060980391559,
+          "rmse": 0.44001782999176825,
+          "sign_agreement": 0.6400393052223924,
+          "spearman": 0.3526562086257326
+        },
+        "zero": {
+          "mae": 0.30409027042988285,
+          "pearson": null,
+          "rmse": 0.5171216931586279,
+          "sign_agreement": 0.19883818386751828,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "35",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6880
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_42.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10265540290397157,
+        "Year2": 0.12356069849725335,
+        "Year3": 0.16258224823214235
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.19558148945231496,
+          "pearson": 0.6598546101299498,
+          "rmse": 0.33335321586010297,
+          "sign_agreement": 0.6978122019594809,
+          "spearman": 0.5435458019592562
+        },
+        "year1": {
+          "mae": 0.21420175763379262,
+          "pearson": 0.5967078907722927,
+          "rmse": 0.3668654435544732,
+          "sign_agreement": 0.690355770064449,
+          "spearman": 0.4965119175576497
+        },
+        "year2": {
+          "mae": 0.20649139006533918,
+          "pearson": 0.6209376299885041,
+          "rmse": 0.34936503403667535,
+          "sign_agreement": 0.6895176439987284,
+          "spearman": 0.5004295683190259
+        },
+        "zero": {
+          "mae": 0.2487728340256,
+          "pearson": null,
+          "rmse": 0.43983914762968,
+          "sign_agreement": 0.192826796913384,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "42",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6672
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_49.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.11079642602277358,
+        "Year3": 0.168253714593
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1797607219041055,
+          "pearson": 0.6518385351096834,
+          "rmse": 0.31026435314091394,
+          "sign_agreement": 0.6970318776913962,
+          "spearman": 0.5209562625136427
+        },
+        "year1": {
+          "mae": 0.23270249473349133,
+          "pearson": 0.5239330669856602,
+          "rmse": 0.40400485275709297,
+          "sign_agreement": 0.6531025114881073,
+          "spearman": 0.40496866505056156
+        },
+        "year2": {
+          "mae": 0.1873236777579751,
+          "pearson": 0.6512170500905194,
+          "rmse": 0.32102420391169084,
+          "sign_agreement": 0.7028120574549869,
+          "spearman": 0.5319022231986662
+        },
+        "zero": {
+          "mae": 0.20133165297828423,
+          "pearson": null,
+          "rmse": 0.360444290180433,
+          "sign_agreement": 0.19519667061645618,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "49",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6754
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_56.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10087684104897325,
+        "Year2": 0.1266738850675107,
+        "Year3": 0.12212311435880929
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1769289701766333,
+          "pearson": 0.7662604790426166,
+          "rmse": 0.30891911420273643,
+          "sign_agreement": 0.7572324499291928,
+          "spearman": 0.6874057249657911
+        },
+        "year1": {
+          "mae": 0.20538449080427404,
+          "pearson": 0.7323971273091487,
+          "rmse": 0.36474729050589283,
+          "sign_agreement": 0.7450073697291986,
+          "spearman": 0.656333504979093
+        },
+        "year2": {
+          "mae": 0.1885070030701419,
+          "pearson": 0.7426502092090487,
+          "rmse": 0.3140091331957597,
+          "sign_agreement": 0.7374064333400768,
+          "spearman": 0.6282658988653969
+        },
+        "zero": {
+          "mae": 0.264863914379603,
+          "pearson": null,
+          "rmse": 0.4638559628363704,
+          "sign_agreement": 0.1726250686396347,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "56",
+      "tissue": "Leaf",
+      "year3_zero_responses": 5973
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_63.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.12857098821975177,
+        "Year2": 0.14546758331533333,
+        "Year3": 0.12631336904361518
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          5,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.10087995838142928,
+          "pearson": 0.02514989745680785,
+          "rmse": 0.1614542209664192,
+          "sign_agreement": 0.5666888240224272,
+          "spearman": 0.06013501803258649
+        },
+        "year1": {
+          "mae": 0.11771318997223325,
+          "pearson": 0.08766911295118486,
+          "rmse": 0.19006952165219304,
+          "sign_agreement": 0.5809080662408601,
+          "spearman": 0.10072876970650382
+        },
+        "year2": {
+          "mae": 0.11810298989676211,
+          "pearson": -0.06398918480026947,
+          "rmse": 0.1884741641469132,
+          "sign_agreement": 0.5540591312389815,
+          "spearman": -0.025373480501062595
+        },
+        "zero": {
+          "mae": 0.08392657259070666,
+          "pearson": null,
+          "rmse": 0.13406449680940788,
+          "sign_agreement": 0.18837605849541922,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "63",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6518
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_63.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.11584063106104471,
+        "Year2": 0.13544826580959807,
+        "Year3": 0.13483908982909285
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.13426449846432892,
+          "pearson": 0.6651007558230304,
+          "rmse": 0.2161184425744946,
+          "sign_agreement": 0.6858761307476663,
+          "spearman": 0.4981424068345233
+        },
+        "year1": {
+          "mae": 0.17544409158539764,
+          "pearson": 0.5622781001539391,
+          "rmse": 0.2829186378176722,
+          "sign_agreement": 0.6760787260483802,
+          "spearman": 0.434742550916088
+        },
+        "year2": {
+          "mae": 0.13705848868227352,
+          "pearson": 0.6270985515951583,
+          "rmse": 0.2246513791569264,
+          "sign_agreement": 0.6825236264847837,
+          "spearman": 0.45760039379739204
+        },
+        "zero": {
+          "mae": 0.1496858312572645,
+          "pearson": null,
+          "rmse": 0.2584429777208288,
+          "sign_agreement": 0.19961850813560303,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "63",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6907
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_70.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.13853059194617445,
+        "Year2": 0.12667708682175038,
+        "Year3": 0.11710002793881283
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.12657006908716664,
+          "pearson": 0.6395182320648316,
+          "rmse": 0.21253800967610914,
+          "sign_agreement": 0.6581890696800671,
+          "spearman": 0.43393202665211544
+        },
+        "year1": {
+          "mae": 0.2223337347346023,
+          "pearson": 0.5760976764986474,
+          "rmse": 0.3822883216127627,
+          "sign_agreement": 0.6436519175746366,
+          "spearman": 0.3813884737458797
+        },
+        "year2": {
+          "mae": 0.13323618317692928,
+          "pearson": 0.3968188799614742,
+          "rmse": 0.22282463398281802,
+          "sign_agreement": 0.6148955232507731,
+          "spearman": 0.2592009698190391
+        },
+        "zero": {
+          "mae": 0.08664688265210917,
+          "pearson": null,
+          "rmse": 0.152154743026854,
+          "sign_agreement": 0.18213346435074132,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "70",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6302
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_70.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1292589627426706,
+        "Year2": 0.13030519694649645,
+        "Year3": 0.12125367464116737
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.12472227127581556,
+          "pearson": 0.7414911520402404,
+          "rmse": 0.20163889400460502,
+          "sign_agreement": 0.7409034420970492,
+          "spearman": 0.6623307550367077
+        },
+        "year1": {
+          "mae": 0.16546685592901528,
+          "pearson": 0.5845413348122181,
+          "rmse": 0.2741775925759183,
+          "sign_agreement": 0.7041414988006127,
+          "spearman": 0.5268154213495589
+        },
+        "year2": {
+          "mae": 0.12101102626929597,
+          "pearson": 0.7645326660377129,
+          "rmse": 0.19406679675887734,
+          "sign_agreement": 0.750325135111702,
+          "spearman": 0.6821478894065811
+        },
+        "zero": {
+          "mae": 0.18157330664460894,
+          "pearson": null,
+          "rmse": 0.29236742406060195,
+          "sign_agreement": 0.18409872547036213,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "70",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6370
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_77.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1434851270021779,
+        "Year2": 0.13097258241373935,
+        "Year3": 0.15084694848935196
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17075506039997077,
+          "pearson": 0.7958645286978373,
+          "rmse": 0.2675055840281295,
+          "sign_agreement": 0.715730759226612,
+          "spearman": 0.6269832616679007
+        },
+        "year1": {
+          "mae": 0.2390040321520299,
+          "pearson": 0.79279636202808,
+          "rmse": 0.40035795661937,
+          "sign_agreement": 0.7332447039102916,
+          "spearman": 0.6435764004155444
+        },
+        "year2": {
+          "mae": 0.2124997665903567,
+          "pearson": 0.5285259085807323,
+          "rmse": 0.3508071235106642,
+          "sign_agreement": 0.6569174301320772,
+          "spearman": 0.37978606777139934
+        },
+        "zero": {
+          "mae": 0.20869170511368082,
+          "pearson": null,
+          "rmse": 0.38795801926472184,
+          "sign_agreement": 0.20008092251669027,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "77",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6923
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_77.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.11661872416888634,
+        "Year2": 0.11869670908798838,
+        "Year3": 0.12889917472060525
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          2,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.13617864781356484,
+          "pearson": 0.5309143392782751,
+          "rmse": 0.2215389392914238,
+          "sign_agreement": 0.6576977544001619,
+          "spearman": 0.423821644049495
+        },
+        "year1": {
+          "mae": 0.18324688232449024,
+          "pearson": 0.3571331764128964,
+          "rmse": 0.30524471633778005,
+          "sign_agreement": 0.6331030895060836,
+          "spearman": 0.2858565912733808
+        },
+        "year2": {
+          "mae": 0.155765429528466,
+          "pearson": 0.4457953717557366,
+          "rmse": 0.24706345093565016,
+          "sign_agreement": 0.6330741886072657,
+          "spearman": 0.3010981175100196
+        },
+        "zero": {
+          "mae": 0.15221183262615956,
+          "pearson": null,
+          "rmse": 0.251186111523876,
+          "sign_agreement": 0.20973382272188665,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "77",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7257
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_84.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.14414141993586244,
+        "Year3": 0.14350054468271528
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          5,
+          4
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21804825459105973,
+          "pearson": 0.751777087066969,
+          "rmse": 0.35493494802456743,
+          "sign_agreement": 0.7210196237102974,
+          "spearman": 0.5850716189207814
+        },
+        "year1": {
+          "mae": 0.27483357458500907,
+          "pearson": 0.7440829411157373,
+          "rmse": 0.44065060576759646,
+          "sign_agreement": 0.7068292823906823,
+          "spearman": 0.5611131501824315
+        },
+        "year2": {
+          "mae": 0.27355643209634833,
+          "pearson": 0.5213005499764881,
+          "rmse": 0.46772626534743583,
+          "sign_agreement": 0.6759920233519262,
+          "spearman": 0.4232854417371253
+        },
+        "zero": {
+          "mae": 0.29228166636374453,
+          "pearson": null,
+          "rmse": 0.5270557672298876,
+          "sign_agreement": 0.1843010317620878,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "84",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6377
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_84.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.134182160850257,
+        "Year2": 0.1317177061988992,
+        "Year3": 0.13414077876808225
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          4
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.16703481820812727,
+          "pearson": 0.24366934895370915,
+          "rmse": 0.27147071285710933,
+          "sign_agreement": 0.5841160660096529,
+          "spearman": 0.13665792973189766
+        },
+        "year1": {
+          "mae": 0.18744151751698135,
+          "pearson": 0.2595732761879334,
+          "rmse": 0.31017197762020654,
+          "sign_agreement": 0.5987688217103552,
+          "spearman": 0.17182440988815093
+        },
+        "year2": {
+          "mae": 0.18042875385569798,
+          "pearson": 0.13093581456058653,
+          "rmse": 0.2893654154919287,
+          "sign_agreement": 0.5622380856044623,
+          "spearman": 0.042008460053524606
+        },
+        "zero": {
+          "mae": 0.14356685339753644,
+          "pearson": null,
+          "rmse": 0.24106402268559327,
+          "sign_agreement": 0.19615040027744862,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "84",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6787
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_91.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.16254750620986164,
+        "Year2": 0.14399437140848637,
+        "Year3": 0.12516529560517486
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.16308756090661244,
+          "pearson": 0.8416802407339806,
+          "rmse": 0.2595366776486227,
+          "sign_agreement": 0.7196612814658536,
+          "spearman": 0.6452546204026944
+        },
+        "year1": {
+          "mae": 0.23923423339686656,
+          "pearson": 0.8135497793234446,
+          "rmse": 0.37517199740393725,
+          "sign_agreement": 0.7133608855235398,
+          "spearman": 0.6086636203238106
+        },
+        "year2": {
+          "mae": 0.15700838304462236,
+          "pearson": 0.7806519963013002,
+          "rmse": 0.26552088122317646,
+          "sign_agreement": 0.7053842374497847,
+          "spearman": 0.5864695756066124
+        },
+        "zero": {
+          "mae": 0.21882488950462006,
+          "pearson": null,
+          "rmse": 0.41972869734903473,
+          "sign_agreement": 0.18571717580416752,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "91",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6426
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_91.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1297944146395432,
+        "Year2": 0.12884728073856605,
+        "Year3": 0.1143739663111557
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18085964468142038,
+          "pearson": 0.01680817695556265,
+          "rmse": 0.3216291975297773,
+          "sign_agreement": 0.5637698332418138,
+          "spearman": 0.08866074186258269
+        },
+        "year1": {
+          "mae": 0.22869409745091576,
+          "pearson": 0.08782758259929979,
+          "rmse": 0.4097671439397239,
+          "sign_agreement": 0.5829022282592988,
+          "spearman": 0.1311560424792795
+        },
+        "year2": {
+          "mae": 0.19398550177420815,
+          "pearson": -0.12600974450352007,
+          "rmse": 0.33318030851314145,
+          "sign_agreement": 0.5332793849888732,
+          "spearman": -0.07242776036996809
+        },
+        "zero": {
+          "mae": 0.14394530471468955,
+          "pearson": null,
+          "rmse": 0.25017310690133715,
+          "sign_agreement": 0.19519667061645618,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "91",
+      "tissue": "Leaf",
+      "year3_zero_responses": 6754
+    },
+    {
+      "artifact": "RTx430_Leaf_Postflowering_105.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1708490248144699,
+        "Year2": 0.13289573978105013,
+        "Year3": 0.11603749271430777
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18982415640368525,
+          "pearson": 0.6763425693450256,
+          "rmse": 0.3275690005630189,
+          "sign_agreement": 0.6851825091760354,
+          "spearman": 0.48886549509848154
+        },
+        "year1": {
+          "mae": 0.2247831028152168,
+          "pearson": 0.6399732708347874,
+          "rmse": 0.3767389964198597,
+          "sign_agreement": 0.6818878067107887,
+          "spearman": 0.45981930040208197
+        },
+        "year2": {
+          "mae": 0.22972740276783804,
+          "pearson": 0.5888651601422248,
+          "rmse": 0.393737470612902,
+          "sign_agreement": 0.6587670876564261,
+          "spearman": 0.3806854761395159
+        },
+        "zero": {
+          "mae": 0.19515063689632467,
+          "pearson": null,
+          "rmse": 0.36447506389791595,
+          "sign_agreement": 0.21201699372850497,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "105",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7336
+    },
+    {
+      "artifact": "RTx430_Leaf_Preflowering_105.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.12307386567591322,
+        "Year3": 0.10530129617804723
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          2
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.18137729315787005,
+          "pearson": 0.2066205718066604,
+          "rmse": 0.29489937305549685,
+          "sign_agreement": 0.5847229848848299,
+          "spearman": 0.12689441260406817
+        },
+        "year1": {
+          "mae": 0.25929216658724824,
+          "pearson": 0.08069093051818452,
+          "rmse": 0.4094092950961155,
+          "sign_agreement": 0.5615155631340135,
+          "spearman": 0.03260117394166684
+        },
+        "year2": {
+          "mae": 0.16071699954688723,
+          "pearson": 0.3047356946018717,
+          "rmse": 0.2695658974234299,
+          "sign_agreement": 0.6194907661628276,
+          "spearman": 0.2405520553137224
+        },
+        "zero": {
+          "mae": 0.14957122961859057,
+          "pearson": null,
+          "rmse": 0.26374731941640633,
+          "sign_agreement": 0.20999393081124823,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "105",
+      "tissue": "Leaf",
+      "year3_zero_responses": 7266
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_21.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.12163210861070627,
+        "Year2": 0.12681754151250613,
+        "Year3": 0.11870118902156994
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.22375918431754352,
+          "pearson": -0.24504515635006785,
+          "rmse": 0.3480979117265521,
+          "sign_agreement": 0.4753908846565128,
+          "spearman": -0.2024709749475544
+        },
+        "year1": {
+          "mae": 0.23868391814128723,
+          "pearson": -0.13505671642933134,
+          "rmse": 0.3876638879447385,
+          "sign_agreement": 0.5087714227912488,
+          "spearman": -0.10882795787996342
+        },
+        "year2": {
+          "mae": 0.26780459900538994,
+          "pearson": -0.23685976041378282,
+          "rmse": 0.41465510825048385,
+          "sign_agreement": 0.47030432646455306,
+          "spearman": -0.21660487742812531
+        },
+        "zero": {
+          "mae": 0.13830631109196886,
+          "pearson": null,
+          "rmse": 0.20954895911034063,
+          "sign_agreement": 0.15291465564579057,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "21",
+      "tissue": "Root",
+      "year3_zero_responses": 5291
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_28.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10988472764442693,
+        "Year2": 0.15401359784246926,
+        "Year3": 0.1800485915058323
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17453870894898804,
+          "pearson": 0.7891585278702388,
+          "rmse": 0.27441049188468153,
+          "sign_agreement": 0.7296898933556833,
+          "spearman": 0.6806746430624528
+        },
+        "year1": {
+          "mae": 0.22263350034143214,
+          "pearson": 0.6837845507084006,
+          "rmse": 0.3566275149660335,
+          "sign_agreement": 0.6978122019594809,
+          "spearman": 0.5660947005932947
+        },
+        "year2": {
+          "mae": 0.18138636026624547,
+          "pearson": 0.7727557137883926,
+          "rmse": 0.2917782409849337,
+          "sign_agreement": 0.7269443079679778,
+          "spearman": 0.66934193527601
+        },
+        "zero": {
+          "mae": 0.25293112630425807,
+          "pearson": null,
+          "rmse": 0.4324712010406402,
+          "sign_agreement": 0.14690326869165632,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "28",
+      "tissue": "Root",
+      "year3_zero_responses": 5083
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_35.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.11684044854075976,
+        "Year2": 0.12181631422335393,
+        "Year3": 0.12233405162522086
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.23060184038215356,
+          "pearson": 0.8080139108848713,
+          "rmse": 0.3753750950524036,
+          "sign_agreement": 0.7652958006994017,
+          "spearman": 0.7475058397916371
+        },
+        "year1": {
+          "mae": 0.31981891320794376,
+          "pearson": 0.7177733746850637,
+          "rmse": 0.5340388409491938,
+          "sign_agreement": 0.7403832259183261,
+          "spearman": 0.665086819065103
+        },
+        "year2": {
+          "mae": 0.2519702028761792,
+          "pearson": 0.7563098982493314,
+          "rmse": 0.4188165857275792,
+          "sign_agreement": 0.7393427935608797,
+          "spearman": 0.6755436831058609
+        },
+        "zero": {
+          "mae": 0.3733229882548529,
+          "pearson": null,
+          "rmse": 0.6360068437952078,
+          "sign_agreement": 0.14551602554839455,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "35",
+      "tissue": "Root",
+      "year3_zero_responses": 5035
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_42.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.11444722939595817,
+        "Year2": 0.13603790941661048,
+        "Year3": 0.16853362026459104
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          2,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2242424862719938,
+          "pearson": 0.9024616016367828,
+          "rmse": 0.3539377654399927,
+          "sign_agreement": 0.8142828241958325,
+          "spearman": 0.8509332991639192
+        },
+        "year1": {
+          "mae": 0.30848463902095075,
+          "pearson": 0.807356549580449,
+          "rmse": 0.4856985944342941,
+          "sign_agreement": 0.7730123406837953,
+          "spearman": 0.7488770187603285
+        },
+        "year2": {
+          "mae": 0.2467909991573845,
+          "pearson": 0.8791705206307934,
+          "rmse": 0.3968867688441337,
+          "sign_agreement": 0.8043120141036386,
+          "spearman": 0.8197777643546476
+        },
+        "zero": {
+          "mae": 0.4875345088283105,
+          "pearson": null,
+          "rmse": 0.7942549534976154,
+          "sign_agreement": 0.14282824195832491,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "42",
+      "tissue": "Root",
+      "year3_zero_responses": 4942
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_49.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.13595580042897035,
+        "Year3": 0.1412603693032448
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          1
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.22273537473546295,
+          "pearson": 0.8658483893481861,
+          "rmse": 0.35302956322864465,
+          "sign_agreement": 0.7891679431230312,
+          "spearman": 0.7962902210327899
+        },
+        "year1": {
+          "mae": 0.29900954768624677,
+          "pearson": 0.8313341632707043,
+          "rmse": 0.4896613165539531,
+          "sign_agreement": 0.7765671512384035,
+          "spearman": 0.7656448442943145
+        },
+        "year2": {
+          "mae": 0.26822252349205866,
+          "pearson": 0.7673250573688304,
+          "rmse": 0.4265442318231102,
+          "sign_agreement": 0.7479263605098119,
+          "spearman": 0.6798809377856806
+        },
+        "zero": {
+          "mae": 0.3132390810037332,
+          "pearson": null,
+          "rmse": 0.5267823233556926,
+          "sign_agreement": 0.15274125025288288,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "49",
+      "tissue": "Root",
+      "year3_zero_responses": 5285
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_56.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.09487511767702053,
+        "Year2": 0.1533539874072668,
+        "Year3": 0.11903008030949491
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          2,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.25246807565683616,
+          "pearson": 0.8433039910072186,
+          "rmse": 0.39082038645855016,
+          "sign_agreement": 0.7758157278691368,
+          "spearman": 0.7712666377742722
+        },
+        "year1": {
+          "mae": 0.3711383978479829,
+          "pearson": 0.7646988006038448,
+          "rmse": 0.5802151241353877,
+          "sign_agreement": 0.760180341608624,
+          "spearman": 0.7100164113064416
+        },
+        "year2": {
+          "mae": 0.20607790748175508,
+          "pearson": 0.8748449961747301,
+          "rmse": 0.3189209559440383,
+          "sign_agreement": 0.7808733851622786,
+          "spearman": 0.7817343183410099
+        },
+        "zero": {
+          "mae": 0.37737368321472814,
+          "pearson": null,
+          "rmse": 0.6355353321685413,
+          "sign_agreement": 0.15103609722262362,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "56",
+      "tissue": "Root",
+      "year3_zero_responses": 5226
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_63.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1114909252990967,
+        "Year2": 0.14898564000354256,
+        "Year3": 0.10376263489718994
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.100248785197093,
+          "pearson": -0.01757539932072281,
+          "rmse": 0.15553209437689344,
+          "sign_agreement": 0.5137423773879367,
+          "spearman": -0.04774613972826917
+        },
+        "year1": {
+          "mae": 0.1325939292862997,
+          "pearson": -0.17958175718440464,
+          "rmse": 0.20661373307120287,
+          "sign_agreement": 0.4967775497817982,
+          "spearman": -0.15163825832386532
+        },
+        "year2": {
+          "mae": 0.1258391395547917,
+          "pearson": 0.1284093962006586,
+          "rmse": 0.20422414355155452,
+          "sign_agreement": 0.5551573653940638,
+          "spearman": 0.07239857245947369
+        },
+        "zero": {
+          "mae": 0.07272159033241077,
+          "pearson": null,
+          "rmse": 0.1163826471326623,
+          "sign_agreement": 0.1554290338429525,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "63",
+      "tissue": "Root",
+      "year3_zero_responses": 5378
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_63.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.10641514479118551,
+        "Year2": 0.11900292126375872,
+        "Year3": 0.1177989054002633
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.26366325978364796,
+          "pearson": 0.5104274124302094,
+          "rmse": 0.413132599274617,
+          "sign_agreement": 0.6391433773590358,
+          "spearman": 0.35731661569604756
+        },
+        "year1": {
+          "mae": 0.3207369681029045,
+          "pearson": 0.3835726234898953,
+          "rmse": 0.5082952503043823,
+          "sign_agreement": 0.612467847750065,
+          "spearman": 0.2591231673801789
+        },
+        "year2": {
+          "mae": 0.2605830768932538,
+          "pearson": 0.5566240747654718,
+          "rmse": 0.4014288305295146,
+          "sign_agreement": 0.6566284211438975,
+          "spearman": 0.40045326946102994
+        },
+        "zero": {
+          "mae": 0.22533401805292383,
+          "pearson": null,
+          "rmse": 0.40925014780933006,
+          "sign_agreement": 0.148955232507731,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "63",
+      "tissue": "Root",
+      "year3_zero_responses": 5154
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_70.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.12435170806190687,
+        "Year2": 0.14336617326748363,
+        "Year3": 0.10443696161300822
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          4,
+          4
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1320430742602666,
+          "pearson": 0.7826316163086673,
+          "rmse": 0.2200113496118075,
+          "sign_agreement": 0.7211352273055692,
+          "spearman": 0.6343765880265252
+        },
+        "year1": {
+          "mae": 0.18139394592375457,
+          "pearson": 0.7753294346637859,
+          "rmse": 0.3129594947727886,
+          "sign_agreement": 0.7331291003150198,
+          "spearman": 0.6444634125442071
+        },
+        "year2": {
+          "mae": 0.15212743139569254,
+          "pearson": 0.6254665942438932,
+          "rmse": 0.23870279442446873,
+          "sign_agreement": 0.6615126730441316,
+          "spearman": 0.4437537096283865
+        },
+        "zero": {
+          "mae": 0.13720677137300377,
+          "pearson": null,
+          "rmse": 0.24411365714175878,
+          "sign_agreement": 0.15811681743302217,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "70",
+      "tissue": "Root",
+      "year3_zero_responses": 5471
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_70.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.11450798466858116,
+        "Year2": 0.11510841392205708,
+        "Year3": 0.10590924127019714
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2397658965344832,
+          "pearson": 0.4523576067434222,
+          "rmse": 0.3954441841998041,
+          "sign_agreement": 0.6083639201179156,
+          "spearman": 0.30160923970901005
+        },
+        "year1": {
+          "mae": 0.3218572342466239,
+          "pearson": 0.1177804902119926,
+          "rmse": 0.5204424777300569,
+          "sign_agreement": 0.5230773677061357,
+          "spearman": -0.010223365337345048
+        },
+        "year2": {
+          "mae": 0.18728440475633604,
+          "pearson": 0.6675418556896873,
+          "rmse": 0.3219206323861976,
+          "sign_agreement": 0.7065980752001387,
+          "spearman": 0.5754722333694373
+        },
+        "zero": {
+          "mae": 0.24979731188088775,
+          "pearson": null,
+          "rmse": 0.43659307106450895,
+          "sign_agreement": 0.1498800612699055,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "70",
+      "tissue": "Root",
+      "year3_zero_responses": 5186
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_77.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.12194855725731739,
+        "Year2": 0.14657055179153727,
+        "Year3": 0.1418015155375104
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.21689298768411544,
+          "pearson": 0.7530292034405849,
+          "rmse": 0.33809626532835996,
+          "sign_agreement": 0.6828704372705992,
+          "spearman": 0.5516019178475463
+        },
+        "year1": {
+          "mae": 0.35935429355586723,
+          "pearson": 0.6440203036166008,
+          "rmse": 0.5738415251579225,
+          "sign_agreement": 0.6494898991358631,
+          "spearman": 0.4567878194626064
+        },
+        "year2": {
+          "mae": 0.17347113972399975,
+          "pearson": 0.7636815515737954,
+          "rmse": 0.2785779160360375,
+          "sign_agreement": 0.7087656426114852,
+          "spearman": 0.5674077097910297
+        },
+        "zero": {
+          "mae": 0.2377472607815594,
+          "pearson": null,
+          "rmse": 0.4284867142402507,
+          "sign_agreement": 0.15881043900465305,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "77",
+      "tissue": "Root",
+      "year3_zero_responses": 5495
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_77.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1231887352239637,
+        "Year2": 0.12623494895848547,
+        "Year3": 0.14293917786011096
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.23391239914896989,
+          "pearson": 0.5813159467198266,
+          "rmse": 0.36902323840320767,
+          "sign_agreement": 0.627294008843675,
+          "spearman": 0.3963480722678113
+        },
+        "year1": {
+          "mae": 0.296799861003052,
+          "pearson": 0.21798757827897716,
+          "rmse": 0.4943228671207107,
+          "sign_agreement": 0.5694344094101327,
+          "spearman": 0.16355783941797705
+        },
+        "year2": {
+          "mae": 0.21276233745656048,
+          "pearson": 0.6988645245006656,
+          "rmse": 0.32136323242715453,
+          "sign_agreement": 0.6796913384006242,
+          "spearman": 0.49269276306207493
+        },
+        "zero": {
+          "mae": 0.26167994988682264,
+          "pearson": null,
+          "rmse": 0.4456663289607977,
+          "sign_agreement": 0.15713418687321176,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "77",
+      "tissue": "Root",
+      "year3_zero_responses": 5437
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_84.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": null,
+        "Year2": 0.1932069290858487,
+        "Year3": 0.11819485943102293
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          1,
+          2
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.22484944558389425,
+          "pearson": 0.7983198650189947,
+          "rmse": 0.35805168775271806,
+          "sign_agreement": 0.7203549030374845,
+          "spearman": 0.609747465620157
+        },
+        "year1": {
+          "mae": 0.2802339114011231,
+          "pearson": 0.7484079501456914,
+          "rmse": 0.4408832598526186,
+          "sign_agreement": 0.7202392994422127,
+          "spearman": 0.574760447974577
+        },
+        "year2": {
+          "mae": 0.2938307300002681,
+          "pearson": 0.6488897335164756,
+          "rmse": 0.4607764550189488,
+          "sign_agreement": 0.6337967110777145,
+          "spearman": 0.39933697341973406
+        },
+        "zero": {
+          "mae": 0.3352561865268132,
+          "pearson": null,
+          "rmse": 0.593051837755743,
+          "sign_agreement": 0.17135342909164475,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "84",
+      "tissue": "Root",
+      "year3_zero_responses": 5929
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_84.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1280877774555679,
+        "Year2": 0.19300349104845718,
+        "Year3": 0.10362824969915095
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17104197903145962,
+          "pearson": 0.7494769399015309,
+          "rmse": 0.27346647872687707,
+          "sign_agreement": 0.7122626513684576,
+          "spearman": 0.6140581470051255
+        },
+        "year1": {
+          "mae": 0.20277080925835328,
+          "pearson": 0.6292041885006867,
+          "rmse": 0.33174813660031605,
+          "sign_agreement": 0.6886506170341897,
+          "spearman": 0.5086425700029841
+        },
+        "year2": {
+          "mae": 0.21529275153112504,
+          "pearson": 0.6160478494053875,
+          "rmse": 0.33620869387575575,
+          "sign_agreement": 0.6732753388630386,
+          "spearman": 0.49048161113912675
+        },
+        "zero": {
+          "mae": 0.23480236307419378,
+          "pearson": null,
+          "rmse": 0.4078561156913325,
+          "sign_agreement": 0.1582902228259299,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "84",
+      "tissue": "Root",
+      "year3_zero_responses": 5477
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_91.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.1804607838633536,
+        "Year2": 0.15636862275201074,
+        "Year3": 0.11394665267989526
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          5,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.2972411085735494,
+          "pearson": 0.5816669026897486,
+          "rmse": 0.4949132996557221,
+          "sign_agreement": 0.6486806739689605,
+          "spearman": 0.4238911595576452
+        },
+        "year1": {
+          "mae": 0.3077440298702838,
+          "pearson": 0.6908560030674262,
+          "rmse": 0.5096552642814794,
+          "sign_agreement": 0.6914540042195312,
+          "spearman": 0.5403388049071798
+        },
+        "year2": {
+          "mae": 0.3767255672517144,
+          "pearson": 0.2566720213353266,
+          "rmse": 0.6308778505458045,
+          "sign_agreement": 0.5666888240224272,
+          "spearman": 0.1206879195663542
+        },
+        "zero": {
+          "mae": 0.3155525704167043,
+          "pearson": null,
+          "rmse": 0.5666311733420067,
+          "sign_agreement": 0.16213404236871767,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "91",
+      "tissue": "Root",
+      "year3_zero_responses": 5610
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_91.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.13651967682683067,
+        "Year2": 0.12949025609492654,
+        "Year3": 0.09954522484808209
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          2
+        ],
+        "Year2": [
+          3,
+          4
+        ],
+        "Year3": [
+          3,
+          5
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.1826434764086291,
+          "pearson": 0.4948352818745142,
+          "rmse": 0.3039914135634536,
+          "sign_agreement": 0.6343458281552556,
+          "spearman": 0.39509500300992245
+        },
+        "year1": {
+          "mae": 0.24109943309230758,
+          "pearson": 0.4899960216627874,
+          "rmse": 0.39973706170233186,
+          "sign_agreement": 0.6509638449755787,
+          "spearman": 0.41422626738641505
+        },
+        "year2": {
+          "mae": 0.248598446720264,
+          "pearson": 0.11112721875329906,
+          "rmse": 0.40749070928039366,
+          "sign_agreement": 0.5517759602323632,
+          "spearman": 0.059539479057695105
+        },
+        "zero": {
+          "mae": 0.19030489093282202,
+          "pearson": null,
+          "rmse": 0.3352226963791564,
+          "sign_agreement": 0.17039969943065228,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "91",
+      "tissue": "Root",
+      "year3_zero_responses": 5896
+    },
+    {
+      "artifact": "RTx430_Root_Postflowering_105.npz",
+      "condition": "Postflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.16525999666377164,
+        "Year2": 0.10584143292940429,
+        "Year3": 0.10993016654436664
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          3,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17085150363746446,
+          "pearson": 0.8159913561410393,
+          "rmse": 0.2872681373794848,
+          "sign_agreement": 0.7637640530620502,
+          "spearman": 0.7354858887958821
+        },
+        "year1": {
+          "mae": 0.19896042674552597,
+          "pearson": 0.7804330257071571,
+          "rmse": 0.32662799029361095,
+          "sign_agreement": 0.7499494234270686,
+          "spearman": 0.6763175084658118
+        },
+        "year2": {
+          "mae": 0.20022146153067683,
+          "pearson": 0.7437387473100476,
+          "rmse": 0.339688049939759,
+          "sign_agreement": 0.7498338198317968,
+          "spearman": 0.6720730489264748
+        },
+        "zero": {
+          "mae": 0.2781406263164128,
+          "pearson": null,
+          "rmse": 0.4948793335014277,
+          "sign_agreement": 0.18817375220369353,
+          "spearman": null
+        }
+      },
+      "status": "Drought",
+      "time_point": "105",
+      "tissue": "Root",
+      "year3_zero_responses": 6511
+    },
+    {
+      "artifact": "RTx430_Root_Preflowering_105.npz",
+      "condition": "Preflowering",
+      "genes": 34601,
+      "genotype": "RTx430",
+      "median_gene_se": {
+        "Year1": 0.17862648241023787,
+        "Year2": 0.1051812288759238,
+        "Year3": 0.10808633276024555
+      },
+      "missing": [],
+      "plots_treatment_control": {
+        "Year1": [
+          2,
+          3
+        ],
+        "Year2": [
+          3,
+          3
+        ],
+        "Year3": [
+          3,
+          3
+        ]
+      },
+      "scores": {
+        "mean_prior": {
+          "mae": 0.17630179406037527,
+          "pearson": 0.5312816262370014,
+          "rmse": 0.2842763659027298,
+          "sign_agreement": 0.6673795555041762,
+          "spearman": 0.4541962308910425
+        },
+        "year1": {
+          "mae": 0.2091561532395085,
+          "pearson": 0.5265045804601103,
+          "rmse": 0.3271703071637484,
+          "sign_agreement": 0.6709921678564204,
+          "spearman": 0.4500291490012918
+        },
+        "year2": {
+          "mae": 0.2072422960175448,
+          "pearson": 0.3565941193314004,
+          "rmse": 0.3376564404990196,
+          "sign_agreement": 0.6266292881708622,
+          "spearman": 0.2938348292160737
+        },
+        "zero": {
+          "mae": 0.18581153722955185,
+          "pearson": null,
+          "rmse": 0.3116260372906419,
+          "sign_agreement": 0.17201814976445767,
+          "spearman": null
+        }
+      },
+      "status": "Recovery",
+      "time_point": "105",
+      "tissue": "Root",
+      "year3_zero_responses": 5952
+    }
+  ],
+  "protocol": {
+    "aggregation": "All genes within each context, then equal context means including RMSE. Spearman uses average ranks; constant correlations null, defined counts shown. Sign agreement counts zero as its own class.",
+    "contrast": "Mean plot log2(1 + 1e6 * count / library sum) in treatment minus Control",
+    "filtering": "No expression, effect, significance, replicate-count or performance filter. Only exact arm availability and author conditions determine support.",
+    "gene_se": "sqrt(s_t^2/n_t + s_c^2/n_c), sample variance across plots; unavailable with either n < 2 (NaN in local arrays, null median here)",
+    "held_out": "Year3",
+    "match": "Genotype and unmodified matrix GeneID, Tissue, Time.Point and Condition; Control required within each year. No plot pairing across arms or years.",
+    "methods": "Year1 alone, Year2 alone, their unweighted mean_prior, or zero response",
+    "model_used": false,
+    "predictor_years": [
+      "Year1",
+      "Year2"
+    ],
+    "training_admitted": false,
+    "unit": "One pooled plot-row sample per year, plot, tissue and time. Plot (author Block) is the replicate proxy, not plants, genes or time points."
+  },
+  "schema_version": 1,
+  "source": {
+    "archive": "10.5281/zenodo.17438045",
+    "archive_sha256_from_audit": "b2b3c07fb89449be728d46fa3352bdb48f1ffa9aeb4d2436a18a84a2cd9076e9",
+    "exact_paper_membership_verified": false,
+    "mapping": "raw header == tableS4_metadata.csv Library == author libraryName; archive _targets.R:16-31,75-97,555-576; final paper metadata is S5",
+    "paper": "10.1111/tpj.70657",
+    "paper_scope_samples": 1476
+  },
+  "status": "independent_field_rna_diagnostic",
+  "uncertainty": {
+    "draws": 2000,
+    "leave_one_time_point_out": {
+      "105": {
+        "mean_prior_minus_zero_rmse": -0.06388905061332101,
+        "mean_prior_spearman": 0.4101775699911134
+      },
+      "21": {
+        "mean_prior_minus_zero_rmse": -0.07164588563652341,
+        "mean_prior_spearman": 0.440908936706798
+      },
+      "28": {
+        "mean_prior_minus_zero_rmse": -0.06601013093571806,
+        "mean_prior_spearman": 0.4219934710641277
+      },
+      "35": {
+        "mean_prior_minus_zero_rmse": -0.0546838312529605,
+        "mean_prior_spearman": 0.40281871501111927
+      },
+      "42": {
+        "mean_prior_minus_zero_rmse": -0.05111628247005223,
+        "mean_prior_spearman": 0.3992996909390813
+      },
+      "49": {
+        "mean_prior_minus_zero_rmse": -0.05744434117341307,
+        "mean_prior_spearman": 0.3965416994129011
+      },
+      "56": {
+        "mean_prior_minus_zero_rmse": -0.05368551714814629,
+        "mean_prior_spearman": 0.39397156831075514
+      },
+      "63": {
+        "mean_prior_minus_zero_rmse": -0.06938703291141213,
+        "mean_prior_spearman": 0.43996483735409797
+      },
+      "70": {
+        "mean_prior_minus_zero_rmse": -0.0668627241687541,
+        "mean_prior_spearman": 0.414257350312472
+      },
+      "77": {
+        "mean_prior_minus_zero_rmse": -0.06036114793270403,
+        "mean_prior_spearman": 0.40768963042896234
+      },
+      "84": {
+        "mean_prior_minus_zero_rmse": -0.056554209584057935,
+        "mean_prior_spearman": 0.4123241062258327
+      },
+      "91": {
+        "mean_prior_minus_zero_rmse": -0.0618977093784725,
+        "mean_prior_spearman": 0.4123621131277153
+      }
+    },
+    "macro_rmse": {
+      "mean_prior": [
+        0.3454141632277177,
+        0.3992924164048957
+      ],
+      "year1": [
+        0.41873237800085333,
+        0.4841307683649958
+      ],
+      "year2": [
+        0.38183902014431487,
+        0.44828064593260697
+      ],
+      "zero": [
+        0.38655330360652845,
+        0.4376142704826683
+      ]
+    },
+    "mean_prior_minus_zero_rmse_by_phase": {
+      "Postflowering:Drought": [
+        -0.08693575927985477,
+        -0.023052602054911723
+      ],
+      "Preflowering:Drought": [
+        -0.10332851499959492,
+        -0.04691710521296583
+      ],
+      "Preflowering:Recovery": [
+        -0.00588100571164877,
+        0.039085221502113805
+      ]
+    },
+    "paired_macro_rmse_minus_zero": {
+      "mean_prior": [
+        -0.05752367514106272,
+        -0.022101885949893627
+      ],
+      "year1": [
+        0.012924110273123332,
+        0.06972025164623355
+      ],
+      "year2": [
+        -0.02119073804791501,
+        0.03138187911936632
+      ]
+    },
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "scheme": "Bayesian bootstrap: independent Exp(1) weights per year-plot, normalized within each observed arm; shared over times, tissues, methods and reused controls",
+    "scope": "Plot sensitivity conditional on observed seasons and support; singleton arms fixed. Not confidence intervals across new years, sites or genes.",
+    "seed": 70657
+  },
+  "validation": {
+    "all_six_arms_present_in_scored_contexts": true,
+    "finite_nonnegative_integer_counts_positive_depth": true,
+    "one_library_per_year_plot_tissue_time": true,
+    "unique_gene_ids_per_matrix": true,
+    "unique_genotype_and_condition_per_year_plot": true,
+    "unique_library_barcode_and_exact_column_ordinals": true
+  }
+}

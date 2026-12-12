@@ -1,5 +1,7 @@
 # Scientific Continuation Record
 
+**Read first:** [Phase II task map and reproduction](TRANSFER_ZH.md) and [aggregated results](../reports/transfer/). The status below predates cell annotation recovery, paired GO retrieval, Ribo-seq warm starts, the two field studies and frozen saturation inference. Rice retrieval and the third season are now exposed for research and must not be used as fresh confirmatory tests. No downstream result authorizes a crop tolerance claim.
+
 Updated 2026-12-12. This file records reproducible research state, not a conversation transcript.
 
 ## Authoritative Entry Points

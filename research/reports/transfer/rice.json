@@ -1,0 +1,526 @@
+{
+  "study": "GSE313726",
+  "nuclei": 126139,
+  "genes_common_to_all": 27969,
+  "membership_metadata": "5a50659ca697f96c2f139a40c04305c2f3cf891b8e86379087fac6aa4f62c0e0",
+  "all_nuclei_training_admitted": false,
+  "labels": [
+    "Bundle.Sheath",
+    "Epidermal.Precursor",
+    "Epidermis",
+    "Fibre",
+    "Large.Parenchyma",
+    "Meristem",
+    "Mesophyll",
+    "Mesophyll.Precursor",
+    "Mestome.Sheath",
+    "Phloem.CC",
+    "Phloem.SE",
+    "Procambium",
+    "Xylem",
+    "Xylem.Parenchyma",
+    "author_retained_pool",
+    "deposited_pool"
+  ],
+  "pairs": [
+    [
+      {
+        "condition": "mild_drought",
+        "replicate": 1,
+        "batch": "1",
+        "treatment_sample": "GSM9373075",
+        "control_sample": "GSM9373072",
+        "treatment_index": 3,
+        "control_index": 0,
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 13889,
+        "control_nuclei": 12682
+      },
+      {
+        "condition": "mild_drought",
+        "replicate": 2,
+        "batch": "2",
+        "treatment_sample": "GSM9373076",
+        "control_sample": "GSM9373073",
+        "treatment_index": 4,
+        "control_index": 1,
+        "treatment": "Mild drought; 1.5 g water / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 10609,
+        "control_nuclei": 12625
+      }
+    ],
+    [
+      {
+        "condition": "moderate_drought",
+        "replicate": 1,
+        "batch": "2",
+        "treatment_sample": "GSM9373077",
+        "control_sample": "GSM9373073",
+        "treatment_index": 5,
+        "control_index": 1,
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 17991,
+        "control_nuclei": 12625
+      },
+      {
+        "condition": "moderate_drought",
+        "replicate": 2,
+        "batch": "3",
+        "treatment_sample": "GSM9373078",
+        "control_sample": "GSM9373074",
+        "treatment_index": 6,
+        "control_index": 2,
+        "treatment": "Moderate drought; 1 g water / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 10917,
+        "control_nuclei": 15776
+      }
+    ],
+    [
+      {
+        "condition": "mild_salt",
+        "replicate": 1,
+        "batch": "2",
+        "treatment_sample": "GSM9373079",
+        "control_sample": "GSM9373073",
+        "treatment_index": 7,
+        "control_index": 1,
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 11175,
+        "control_nuclei": 12625
+      },
+      {
+        "condition": "mild_salt",
+        "replicate": 2,
+        "batch": "3",
+        "treatment_sample": "GSM9373080",
+        "control_sample": "GSM9373074",
+        "treatment_index": 8,
+        "control_index": 2,
+        "treatment": "Mild salinity; 3 g 100 mM NaCl / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 11864,
+        "control_nuclei": 15776
+      }
+    ],
+    [
+      {
+        "condition": "moderate_salt",
+        "replicate": 1,
+        "batch": "2",
+        "treatment_sample": "GSM9373081",
+        "control_sample": "GSM9373073",
+        "treatment_index": 9,
+        "control_index": 1,
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 10824,
+        "control_nuclei": 12625
+      },
+      {
+        "condition": "moderate_salt",
+        "replicate": 2,
+        "batch": "3",
+        "treatment_sample": "GSM9373082",
+        "control_sample": "GSM9373074",
+        "treatment_index": 10,
+        "control_index": 2,
+        "treatment": "Moderate salinity; 3 g 200 mM NaCl / g soil",
+        "control_treatment": "Well-watered; 3 g water / g soil",
+        "genotype": "Nipponbare",
+        "tissue": "Developing third leaf, ~6cm",
+        "treatment_nuclei": 14215,
+        "control_nuclei": 15776
+      }
+    ]
+  ],
+  "replicate_correlation": {
+    "Bundle.Sheath": {
+      "min_nuclei": 157,
+      "mild_drought": {
+        "pearson": 0.030558581656975517,
+        "spearman": 0.05335900277700143,
+        "fraction_both_zero": 0.12567485430297828
+      },
+      "moderate_drought": {
+        "pearson": 0.027477457403869615,
+        "spearman": -0.004969638168286399,
+        "fraction_both_zero": 0.10136222246058135
+      },
+      "mild_salt": {
+        "pearson": 0.05476911146051017,
+        "spearman": 0.04533629307646081,
+        "fraction_both_zero": 0.11727269476920876
+      },
+      "moderate_salt": {
+        "pearson": 0.05496405251139749,
+        "spearman": 0.04229845012872663,
+        "fraction_both_zero": 0.1110157674568272
+      }
+    },
+    "Epidermal.Precursor": {
+      "min_nuclei": 1197,
+      "mild_drought": {
+        "pearson": 0.14767018369418503,
+        "spearman": 0.15068321403087143,
+        "fraction_both_zero": 0.026743895026636634
+      },
+      "moderate_drought": {
+        "pearson": 0.11249421379920461,
+        "spearman": 0.014036166435981065,
+        "fraction_both_zero": 0.016875826808251993
+      },
+      "mild_salt": {
+        "pearson": 0.09123274183381672,
+        "spearman": 0.04843730879184195,
+        "fraction_both_zero": 0.02484893989774393
+      },
+      "moderate_salt": {
+        "pearson": 0.13606307141323,
+        "spearman": 0.07908088065046144,
+        "fraction_both_zero": 0.020451213843898603
+      }
+    },
+    "Epidermis": {
+      "min_nuclei": 1207,
+      "mild_drought": {
+        "pearson": 0.12379615241398814,
+        "spearman": 0.11590696795844065,
+        "fraction_both_zero": 0.028567342414816402
+      },
+      "moderate_drought": {
+        "pearson": 0.14673748675715606,
+        "spearman": 0.07388551997104177,
+        "fraction_both_zero": 0.020665737066037398
+      },
+      "mild_salt": {
+        "pearson": 0.23763992178411858,
+        "spearman": 0.22534311286598588,
+        "fraction_both_zero": 0.025242232471665058
+      },
+      "moderate_salt": {
+        "pearson": 0.1707237554895638,
+        "spearman": 0.10677041431290249,
+        "fraction_both_zero": 0.02484893989774393
+      }
+    },
+    "Fibre": {
+      "min_nuclei": 79,
+      "mild_drought": {
+        "pearson": 0.02067478939175462,
+        "spearman": 0.033106940391076756,
+        "fraction_both_zero": 0.1727984554328006
+      },
+      "moderate_drought": {
+        "pearson": 0.04184414723769114,
+        "spearman": 0.0266598727563972,
+        "fraction_both_zero": 0.16239407915906898
+      },
+      "mild_salt": {
+        "pearson": 0.03811488446363335,
+        "spearman": 0.047665232516789696,
+        "fraction_both_zero": 0.185026279094712
+      },
+      "moderate_salt": {
+        "pearson": 0.03594199328926915,
+        "spearman": 0.04593956296664532,
+        "fraction_both_zero": 0.17930565983767743
+      }
+    },
+    "Large.Parenchyma": {
+      "min_nuclei": 420,
+      "mild_drought": {
+        "pearson": 0.08522228222765846,
+        "spearman": 0.09599493797865803,
+        "fraction_both_zero": 0.05384532875683793
+      },
+      "moderate_drought": {
+        "pearson": 0.08213549770092687,
+        "spearman": 0.026503122926571008,
+        "fraction_both_zero": 0.04487110729736494
+      },
+      "mild_salt": {
+        "pearson": 0.14862051190295983,
+        "spearman": 0.14333581596021142,
+        "fraction_both_zero": 0.054453144552897854
+      },
+      "moderate_salt": {
+        "pearson": 0.12987826652236098,
+        "spearman": 0.09120282057463965,
+        "fraction_both_zero": 0.05198612749830169
+      }
+    },
+    "Meristem": {
+      "min_nuclei": 753,
+      "mild_drought": {
+        "pearson": 0.09669831586381462,
+        "spearman": 0.09364153853810687,
+        "fraction_both_zero": 0.03042654367335264
+      },
+      "moderate_drought": {
+        "pearson": 0.08380677309812673,
+        "spearman": -0.01131397966938298,
+        "fraction_both_zero": 0.018305981622510636
+      },
+      "mild_salt": {
+        "pearson": 0.028241111637652014,
+        "spearman": -0.002627369964651904,
+        "fraction_both_zero": 0.024884693768100395
+      },
+      "moderate_salt": {
+        "pearson": 0.1644920118747105,
+        "spearman": 0.10085681969772556,
+        "fraction_both_zero": 0.01791268904858951
+      }
+    },
+    "Mesophyll": {
+      "min_nuclei": 1023,
+      "mild_drought": {
+        "pearson": 0.12521584706386027,
+        "spearman": 0.1064574539330204,
+        "fraction_both_zero": 0.03107011333976903
+      },
+      "moderate_drought": {
+        "pearson": 0.17473352363558448,
+        "spearman": 0.09986304859453321,
+        "fraction_both_zero": 0.020772998677106795
+      },
+      "mild_salt": {
+        "pearson": 0.2238205872078145,
+        "spearman": 0.1949313428599307,
+        "fraction_both_zero": 0.023454538953841753
+      },
+      "moderate_salt": {
+        "pearson": 0.23344596106835613,
+        "spearman": 0.1575585197056077,
+        "fraction_both_zero": 0.02395509313883228
+      }
+    },
+    "Mesophyll.Precursor": {
+      "min_nuclei": 1572,
+      "mild_drought": {
+        "pearson": 0.09820769051436169,
+        "spearman": 0.0951542473911952,
+        "fraction_both_zero": 0.022775215417068898
+      },
+      "moderate_drought": {
+        "pearson": 0.11656419850404391,
+        "spearman": 0.033405280187667724,
+        "fraction_both_zero": 0.016053487790053275
+      },
+      "mild_salt": {
+        "pearson": 0.11725962107174785,
+        "spearman": 0.08843912599190516,
+        "fraction_both_zero": 0.020987521899245593
+      },
+      "moderate_salt": {
+        "pearson": 0.1332365830334673,
+        "spearman": 0.053118604244396524,
+        "fraction_both_zero": 0.017841181307876576
+      }
+    },
+    "Mestome.Sheath": {
+      "min_nuclei": 24,
+      "mild_drought": {
+        "pearson": -0.008616178391806685,
+        "spearman": 0.002058058408637066,
+        "fraction_both_zero": 0.287282348314205
+      },
+      "moderate_drought": {
+        "pearson": 0.017818139423691426,
+        "spearman": 0.009177293053676795,
+        "fraction_both_zero": 0.22871750867031357
+      },
+      "mild_salt": {
+        "pearson": 0.029293757835683196,
+        "spearman": 0.023878614778727093,
+        "fraction_both_zero": 0.2545318030676821
+      },
+      "moderate_salt": {
+        "pearson": 0.014959150320391336,
+        "spearman": 0.017027298455118314,
+        "fraction_both_zero": 0.24337659551646465
+      }
+    },
+    "Phloem.CC": {
+      "min_nuclei": 104,
+      "mild_drought": {
+        "pearson": 0.03693860184977677,
+        "spearman": 0.04560776577075686,
+        "fraction_both_zero": 0.15131037934856448
+      },
+      "moderate_drought": {
+        "pearson": 0.06609413993057826,
+        "spearman": 0.04161853653727123,
+        "fraction_both_zero": 0.13028710357896242
+      },
+      "mild_salt": {
+        "pearson": 0.018450723802076355,
+        "spearman": 0.026796054234077334,
+        "fraction_both_zero": 0.15427795058815116
+      },
+      "moderate_salt": {
+        "pearson": 0.0731916114821584,
+        "spearman": 0.07748661591896873,
+        "fraction_both_zero": 0.13529264542886768
+      }
+    },
+    "Phloem.SE": {
+      "min_nuclei": 97,
+      "mild_drought": {
+        "pearson": 0.033634035595226285,
+        "spearman": 0.0512115252358122,
+        "fraction_both_zero": 0.14480317494368766
+      },
+      "moderate_drought": {
+        "pearson": 0.018417177043773127,
+        "spearman": -0.019285915033150875,
+        "fraction_both_zero": 0.11212413743787765
+      },
+      "mild_salt": {
+        "pearson": 0.006966987435360061,
+        "spearman": -0.00139194312344238,
+        "fraction_both_zero": 0.134935106725303
+      },
+      "moderate_salt": {
+        "pearson": 0.043875607446126084,
+        "spearman": 0.03491880969206029,
+        "fraction_both_zero": 0.11398333869641389
+      }
+    },
+    "Procambium": {
+      "min_nuclei": 486,
+      "mild_drought": {
+        "pearson": 0.1315706182333743,
+        "spearman": 0.1454857087036803,
+        "fraction_both_zero": 0.021809860917444312
+      },
+      "moderate_drought": {
+        "pearson": 0.10406723264274799,
+        "spearman": 0.0056675854824136266,
+        "fraction_both_zero": 0.015767456827201546
+      },
+      "mild_salt": {
+        "pearson": -0.016578307922323086,
+        "spearman": -0.03374268716730988,
+        "fraction_both_zero": 0.02631484858235904
+      },
+      "moderate_salt": {
+        "pearson": 0.13228285678613094,
+        "spearman": 0.08293852110720058,
+        "fraction_both_zero": 0.014909363938646359
+      }
+    },
+    "Xylem": {
+      "min_nuclei": 95,
+      "mild_drought": {
+        "pearson": 0.03573480927829853,
+        "spearman": 0.04401309324815378,
+        "fraction_both_zero": 0.1316815045228646
+      },
+      "moderate_drought": {
+        "pearson": 0.023392321421847856,
+        "spearman": -0.0021333420492642475,
+        "fraction_both_zero": 0.11237441453037292
+      },
+      "mild_salt": {
+        "pearson": 0.004507537420180361,
+        "spearman": -0.0007858618329058696,
+        "fraction_both_zero": 0.13261110515213273
+      },
+      "moderate_salt": {
+        "pearson": 0.032552264806709925,
+        "spearman": 0.012682033766613485,
+        "fraction_both_zero": 0.11494869319603847
+      }
+    },
+    "Xylem.Parenchyma": {
+      "min_nuclei": 39,
+      "mild_drought": {
+        "pearson": -0.0014891493984080732,
+        "spearman": 0.006514502878199254,
+        "fraction_both_zero": 0.16682755908327077
+      },
+      "moderate_drought": {
+        "pearson": 0.017032626891225516,
+        "spearman": 0.011856939073809435,
+        "fraction_both_zero": 0.2080160177339197
+      },
+      "mild_salt": {
+        "pearson": 0.020434124383787604,
+        "spearman": 0.0378568338327268,
+        "fraction_both_zero": 0.24019450105473916
+      },
+      "moderate_salt": {
+        "pearson": 0.013754961897943998,
+        "spearman": 0.028488222986158607,
+        "fraction_both_zero": 0.22936107833672995
+      }
+    },
+    "author_retained_pool": {
+      "min_nuclei": null,
+      "mild_drought": {
+        "pearson": 0.3084766389870391,
+        "spearman": 0.29776964161888814,
+        "fraction_both_zero": 0.00035753870356466087
+      },
+      "moderate_drought": {
+        "pearson": 0.13923757676630605,
+        "spearman": 0.028591782221223803,
+        "fraction_both_zero": 0.00017876935178233043
+      },
+      "mild_salt": {
+        "pearson": 0.17350821537744926,
+        "spearman": 0.13367105618431951,
+        "fraction_both_zero": 0.00035753870356466087
+      },
+      "moderate_salt": {
+        "pearson": 0.25514949436604545,
+        "spearman": 0.15885489908960326,
+        "fraction_both_zero": 0.00017876935178233043
+      }
+    },
+    "deposited_pool": {
+      "min_nuclei": null,
+      "mild_drought": {
+        "pearson": 0.3088546106113804,
+        "spearman": 0.2962286409111215,
+        "fraction_both_zero": 0.00014301548142586434
+      },
+      "moderate_drought": {
+        "pearson": 0.1790008334218283,
+        "spearman": 0.054471654077182095,
+        "fraction_both_zero": 0.0
+      },
+      "mild_salt": {
+        "pearson": 0.24886675941795114,
+        "spearman": 0.21692385315687632,
+        "fraction_both_zero": 0.00010726161106939826
+      },
+      "moderate_salt": {
+        "pearson": 0.29806129110615315,
+        "spearman": 0.21748442151204303,
+        "fraction_both_zero": 3.5753870356466085e-05
+      }
+    }
+  },
+  "worker": "9a4b1f312225506f58427dad37d6b4a1f4778eb7ec1957c86c7b71ccdd243bfe"
+}

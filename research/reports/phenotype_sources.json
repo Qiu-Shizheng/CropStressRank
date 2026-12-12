@@ -1,0 +1,240 @@
+{
+  "admitted": {
+    "T1": 0,
+    "T2": 0,
+    "independent_test": false,
+    "tested_null": 0,
+    "training": false
+  },
+  "database": "RAP-DB",
+  "database_doi": "10.1186/s12284-026-00924-6",
+  "interpretation": "Review leads only. TO and title co-occurrence does not assign a trait to a paper. IDs are structurally checked, not exhaustively resolved or merged across namespaces.",
+  "manual_publication_checks": [
+    {
+      "catalogue_loci": 1,
+      "doi": "10.1111/ppl.70327",
+      "pmid": "40546069",
+      "review_scope": "Fig. 2C-H and methods; OE construct discrepancy",
+      "stress": "salt"
+    },
+    {
+      "catalogue_loci": 1,
+      "doi": "10.1016/j.plantsci.2025.112772",
+      "pmid": "40953751",
+      "review_scope": "abstract; first online 2025",
+      "stress": "drought"
+    },
+    {
+      "catalogue_loci": 2,
+      "doi": "10.1016/j.celrep.2025.115271",
+      "pmid": "39913286",
+      "review_scope": "abstract; multiple genes and backgrounds",
+      "stress": "heat"
+    }
+  ],
+  "prior_funricegenes": {
+    "prior_unique_loci": 4360,
+    "sha256": "42780812a525bb97dc6a7e5d231b3c1052326297bdc40dd5c80d79b72648b5b3",
+    "shared_loci": 3696,
+    "status": "exact_RAPdb_only"
+  },
+  "redistribution": "Aggregate audit only; database redistribution rights not assumed.",
+  "reference": "Oryza sativa Nipponbare IRGSP-1.0",
+  "shared_loci": 1071,
+  "shared_locus_citation_pairs": 1628,
+  "sources": {
+    "agri_genes": {
+      "additional_rows_per_locus_total": 8,
+      "agri_label_loci": {
+        "cold": {
+          "response": 3,
+          "tolerance": 56,
+          "with_both": 32,
+          "with_citation": 56,
+          "with_title": 45,
+          "with_to": 37
+        },
+        "drought": {
+          "response": 17,
+          "tolerance": 59,
+          "with_both": 27,
+          "with_citation": 59,
+          "with_title": 39,
+          "with_to": 37
+        },
+        "heat": {
+          "response": 1,
+          "tolerance": 39,
+          "with_both": 16,
+          "with_citation": 39,
+          "with_title": 25,
+          "with_to": 20
+        },
+        "salt": {
+          "response": 3,
+          "tolerance": 67,
+          "with_both": 32,
+          "with_citation": 65,
+          "with_title": 53,
+          "with_to": 43
+        },
+        "submergence": {
+          "response": 1,
+          "tolerance": 11,
+          "with_both": 1,
+          "with_citation": 10,
+          "with_title": 3,
+          "with_to": 4
+        }
+      },
+      "bytes": 1397267,
+      "citation_ids_by_selected_issue_year": {
+        "2025": 157,
+        "2026": 8
+      },
+      "distinct_tolerance_loci": 204,
+      "duplicate_to_entries_in_row": 2,
+      "empty_reference_rows": 16,
+      "exact_duplicate_rows": 0,
+      "malformed_to_entries": 1,
+      "missing_symbol_rows": 3,
+      "multi_citation_rows": 383,
+      "multi_locus_citation_ids": 159,
+      "multi_stress_to_rows": 182,
+      "null_citations": 6,
+      "repeated_locus_citation_occurrences": 5,
+      "rows": 1093,
+      "screening_tiers_rows": {
+        "citation_without_target_signal": 619,
+        "no_usable_citation": 16,
+        "other_stress_lead": 324,
+        "same_stress_title_and_to": 134
+      },
+      "sha256": "798b0766be73e63918ad75f788df101a82978a8b581df51b69cbda70cc9bd84a",
+      "staged_mtime_utc": "2026-12-12T03:25:08+00:00",
+      "stress_loci": {
+        "cold": {
+          "both": 38,
+          "title_only": 15,
+          "to_only": 113
+        },
+        "drought": {
+          "both": 39,
+          "title_only": 22,
+          "to_only": 150
+        },
+        "heat": {
+          "both": 25,
+          "title_only": 15,
+          "to_only": 71
+        },
+        "salt": {
+          "both": 44,
+          "title_only": 29,
+          "to_only": 170
+        },
+        "submergence": {
+          "both": 3,
+          "title_only": 2,
+          "to_only": 42
+        }
+      },
+      "unique_citation_ids": 1356,
+      "unique_dois": 18,
+      "unique_loci": 1085,
+      "unique_locus_citation_pairs": 1628,
+      "unique_pmids": 1338,
+      "unique_transcripts": 1093,
+      "url": "https://rapdb.dna.naro.go.jp/agri_genes/agri_genes.json",
+      "valid_citation_occurrences": 1633
+    },
+    "curated_genes": {
+      "additional_rows_per_locus_total": 284,
+      "bytes": 7230266,
+      "citation_ids_by_selected_issue_year": {
+        "2025": 196,
+        "2026": 9
+      },
+      "duplicate_to_entries_in_row": 19,
+      "empty_reference_rows": 79,
+      "exact_duplicate_rows": 0,
+      "malformed_to_entries": 2,
+      "missing_symbol_rows": 622,
+      "multi_citation_rows": 1549,
+      "multi_locus_citation_ids": 1186,
+      "multi_stress_to_rows": 1122,
+      "null_citations": 39,
+      "repeated_locus_citation_occurrences": 197,
+      "rows": 7031,
+      "screening_tiers_rows": {
+        "citation_without_target_signal": 4471,
+        "no_usable_citation": 83,
+        "other_stress_lead": 1847,
+        "same_stress_title_and_to": 630
+      },
+      "sha256": "029b3a2ab2737e801046daf6735f81b8e1ea813f28407f011eabeea4faf40b01",
+      "staged_mtime_utc": "2026-12-12T03:25:25+00:00",
+      "stress_loci": {
+        "cold": {
+          "both": 127,
+          "title_only": 52,
+          "to_only": 690
+        },
+        "drought": {
+          "both": 249,
+          "title_only": 98,
+          "to_only": 908
+        },
+        "heat": {
+          "both": 68,
+          "title_only": 55,
+          "to_only": 442
+        },
+        "salt": {
+          "both": 268,
+          "title_only": 137,
+          "to_only": 973
+        },
+        "submergence": {
+          "both": 17,
+          "title_only": 9,
+          "to_only": 179
+        }
+      },
+      "unique_citation_ids": 4896,
+      "unique_dois": 168,
+      "unique_loci": 6747,
+      "unique_locus_citation_pairs": 8753,
+      "unique_pmids": 4728,
+      "unique_transcripts": 7031,
+      "unsupported_or_invalid_citations": 7,
+      "url": "https://rapdb.dna.naro.go.jp/curated_genes/curated_genes.json",
+      "valid_citation_occurrences": 8950
+    }
+  },
+  "trait_ontology_screen": {
+    "cold": [
+      "TO:0000303"
+    ],
+    "drought": [
+      "TO:0000188",
+      "TO:0000276",
+      "TO:0000458"
+    ],
+    "heat": [
+      "TO:0000259"
+    ],
+    "salt": [
+      "TO:0000429",
+      "TO:0006001"
+    ],
+    "submergence": [
+      "TO:0000286",
+      "TO:0000512",
+      "TO:0000524"
+    ]
+  },
+  "unique_citation_ids": 4896,
+  "unique_loci": 6761,
+  "unique_locus_citation_pairs": 8753
+}

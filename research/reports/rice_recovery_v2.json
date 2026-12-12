@@ -1,0 +1,186 @@
+{
+  "raw": 142567,
+  "distinct_barcodes": 140035,
+  "barcodes_shared_across_libraries": 2515,
+  "retained_shared_barcode_rows": 4516,
+  "exact_matches": 126139,
+  "raw_only": 16428,
+  "unmatched_author": 0,
+  "duplicate_composite_keys": 0,
+  "missing_annotations": 0,
+  "matching_umi_feature_and_pt": 126139,
+  "samples": {
+    "GSM9373072": {
+      "library": "Well.Watered.Rep1",
+      "author_prefix": "9",
+      "raw": 12682,
+      "retained": 11439,
+      "raw_only": 1243,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 85,
+      "retained_median_umi": 988,
+      "retained_fraction": 0.901987
+    },
+    "GSM9373073": {
+      "library": "Well.Watered.Rep2",
+      "author_prefix": "10",
+      "raw": 12625,
+      "retained": 11407,
+      "raw_only": 1218,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 32,
+      "retained_median_umi": 1829,
+      "retained_fraction": 0.903525
+    },
+    "GSM9373074": {
+      "library": "Well.Watered.Rep3",
+      "author_prefix": "11",
+      "raw": 15776,
+      "retained": 13609,
+      "raw_only": 2167,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 407,
+      "retained_median_umi": 1832,
+      "retained_fraction": 0.862639
+    },
+    "GSM9373075": {
+      "library": "Mild.Drought.Rep1",
+      "author_prefix": "1",
+      "raw": 13889,
+      "retained": 12447,
+      "raw_only": 1442,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 13,
+      "retained_median_umi": 1167,
+      "retained_fraction": 0.896177
+    },
+    "GSM9373076": {
+      "library": "Mild.Drought.Rep2",
+      "author_prefix": "2",
+      "raw": 10609,
+      "retained": 9735,
+      "raw_only": 874,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 33,
+      "retained_median_umi": 1537,
+      "retained_fraction": 0.917617
+    },
+    "GSM9373077": {
+      "library": "Moderate.Drought.Rep1",
+      "author_prefix": "5",
+      "raw": 17991,
+      "retained": 15398,
+      "raw_only": 2593,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 214,
+      "retained_median_umi": 1735.0,
+      "retained_fraction": 0.855872
+    },
+    "GSM9373078": {
+      "library": "Moderate.Drought.Rep2",
+      "author_prefix": "6",
+      "raw": 10917,
+      "retained": 9862,
+      "raw_only": 1055,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 167,
+      "retained_median_umi": 1727.0,
+      "retained_fraction": 0.903362
+    },
+    "GSM9373079": {
+      "library": "Mild.Salinity.Rep1",
+      "author_prefix": "3",
+      "raw": 11175,
+      "retained": 9932,
+      "raw_only": 1243,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 322,
+      "retained_median_umi": 1826.0,
+      "retained_fraction": 0.88877
+    },
+    "GSM9373080": {
+      "library": "Mild.Salinity.Rep2",
+      "author_prefix": "4",
+      "raw": 11864,
+      "retained": 9897,
+      "raw_only": 1967,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 992,
+      "retained_median_umi": 1646,
+      "retained_fraction": 0.834204
+    },
+    "GSM9373081": {
+      "library": "Moderate.Salinity.Rep1",
+      "author_prefix": "7",
+      "raw": 10824,
+      "retained": 9888,
+      "raw_only": 936,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 61,
+      "retained_median_umi": 1897.0,
+      "retained_fraction": 0.913525
+    },
+    "GSM9373082": {
+      "library": "Moderate.Salinity.Rep2",
+      "author_prefix": "8",
+      "raw": 14215,
+      "retained": 12525,
+      "raw_only": 1690,
+      "retained_pt_gt10": 0,
+      "raw_only_pt_gt10": 220,
+      "retained_median_umi": 1700,
+      "retained_fraction": 0.881112
+    }
+  },
+  "TissueSystem": {
+    "Mesophyll": 48567,
+    "Epidermis": 34823,
+    "Vasculature": 27187,
+    "Meristem": 15562
+  },
+  "CellAnnotation": {
+    "Mesophyll.Precursor": 23721,
+    "Epidermal.Precursor": 17998,
+    "Mesophyll": 17722,
+    "Procambium": 16955,
+    "Epidermis": 16825,
+    "Meristem": 15562,
+    "Large.Parenchyma": 7124,
+    "Bundle.Sheath": 2387,
+    "Phloem.SE": 1776,
+    "Xylem": 1664,
+    "Phloem.CC": 1575,
+    "Fibre": 1299,
+    "Xylem.Parenchyma": 1037,
+    "Mestome.Sheath": 494
+  },
+  "retained_pt_gt10": 0,
+  "raw_only_pt_gt10": 2546,
+  "series": "GSE313726",
+  "integrity": {
+    "bytes": 897951595,
+    "sha256": "753a6569e46d4a6d52a0dc0fa9356c234b0325f1f0a19184e97b73456152d724",
+    "gzip_crc32": "16c7e3af",
+    "gzip_eof_crc_isize_verified": true,
+    "uncompressed_bytes": 4206207461,
+    "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313726/suppl/GSE313726_OsLeafStressIntegrated.rds",
+    "expected_bytes": 897951595,
+    "legacy_bytes": 134217728,
+    "partition": "q04",
+    "extractor_sha256": "a957485cfb61e3dd358a36fea46820879d884e689e1aa1c54688bc4ead5396a3"
+  },
+  "range_count": 191,
+  "metadata_rows": 126139,
+  "versions": {
+    "R": "4.3.3",
+    "SeuratObject": "5.2.0"
+  },
+  "rna_layers": [
+    "data",
+    "counts"
+  ],
+  "metadata_sha256": "5a50659ca697f96c2f139a40c04305c2f3cf891b8e86379087fac6aa4f62c0e0",
+  "raw_column_table_sha256": "8fc5fbde1a689fe343af12bdc0a7b3d7a1a68dbb97bc6ba591cd3b19e2435b3e",
+  "author_count_layer_values_verified": false,
+  "formal_training_admitted": false
+}

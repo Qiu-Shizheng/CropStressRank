@@ -1,0 +1,620 @@
+{
+  "worker": "d3ac41ff1ec17f60d7b7ff3f7037d6bdc6cd7f9d7e2e6fc9e4aafc68e6a69c72",
+  "scope": "Three water controls reused for depth and contrasts",
+  "thresholds": [
+    0,
+    1,
+    10,
+    50
+  ],
+  "correlations": {
+    "Bundle.Sheath": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.030558581656975517,
+          "moderate_drought": 0.027477457403869615,
+          "mild_salt": 0.05476911146051017,
+          "moderate_salt": 0.05496405251139749
+        }
+      },
+      "1": {
+        "n": 20686,
+        "pearson": {
+          "mild_drought": 0.0274461154808991,
+          "moderate_drought": -0.006990967961561562,
+          "mild_salt": 0.0420255062471153,
+          "moderate_salt": 0.035011318538859824
+        }
+      },
+      "10": {
+        "n": 9768,
+        "pearson": {
+          "mild_drought": 0.14300289847141284,
+          "moderate_drought": -0.04365558873259388,
+          "mild_salt": 0.090110824546491,
+          "moderate_salt": 0.07282890649345146
+        }
+      },
+      "50": {
+        "n": 1548,
+        "pearson": {
+          "mild_drought": 0.3260368965522599,
+          "moderate_drought": -0.12884876204557671,
+          "mild_salt": 0.14278795224075214,
+          "moderate_salt": 0.16648705869935942
+        }
+      }
+    },
+    "Epidermal.Precursor": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.14767018369418503,
+          "moderate_drought": 0.11249421379920461,
+          "mild_salt": 0.09123274183381672,
+          "moderate_salt": 0.13606307141323
+        }
+      },
+      "1": {
+        "n": 25622,
+        "pearson": {
+          "mild_drought": 0.15167169684051043,
+          "moderate_drought": 0.09829384411122626,
+          "mild_salt": 0.08313523599384588,
+          "moderate_salt": 0.1303359201677548
+        }
+      },
+      "10": {
+        "n": 19633,
+        "pearson": {
+          "mild_drought": 0.2090716376558153,
+          "moderate_drought": 0.04521782274425045,
+          "mild_salt": 0.09661907443114902,
+          "moderate_salt": 0.1183903190842241
+        }
+      },
+      "50": {
+        "n": 12781,
+        "pearson": {
+          "mild_drought": 0.2819279862057552,
+          "moderate_drought": -0.04814568505536178,
+          "mild_salt": 0.07307870478884229,
+          "moderate_salt": 0.0824251940989242
+        }
+      }
+    },
+    "Epidermis": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.12379615241398814,
+          "moderate_drought": 0.14673748675715606,
+          "mild_salt": 0.23763992178411858,
+          "moderate_salt": 0.1707237554895638
+        }
+      },
+      "1": {
+        "n": 25198,
+        "pearson": {
+          "mild_drought": 0.1252543989965028,
+          "moderate_drought": 0.13541253471040102,
+          "mild_salt": 0.23314430891221888,
+          "moderate_salt": 0.1663666172763166
+        }
+      },
+      "10": {
+        "n": 18487,
+        "pearson": {
+          "mild_drought": 0.18074699741712189,
+          "moderate_drought": 0.1007790509644937,
+          "mild_salt": 0.3020906157096213,
+          "moderate_salt": 0.16891891556290142
+        }
+      },
+      "50": {
+        "n": 10368,
+        "pearson": {
+          "mild_drought": 0.24893013873415473,
+          "moderate_drought": 0.005103045133870442,
+          "mild_salt": 0.3406149390520419,
+          "moderate_salt": 0.17464906257014845
+        }
+      }
+    },
+    "Fibre": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.02067478939175462,
+          "moderate_drought": 0.04184414723769114,
+          "mild_salt": 0.03811488446363335,
+          "moderate_salt": 0.03594199328926915
+        }
+      },
+      "1": {
+        "n": 17218,
+        "pearson": {
+          "mild_drought": -0.0088036494092532,
+          "moderate_drought": -0.019324066492630684,
+          "mild_salt": 0.015438304514515812,
+          "moderate_salt": 0.008741297217135445
+        }
+      },
+      "10": {
+        "n": 4153,
+        "pearson": {
+          "mild_drought": 0.12741033902318435,
+          "moderate_drought": -0.02035737755600439,
+          "mild_salt": 0.16031738442897892,
+          "moderate_salt": 0.14025480589014191
+        }
+      },
+      "50": {
+        "n": 417,
+        "pearson": {
+          "mild_drought": 0.2671754106842946,
+          "moderate_drought": 0.16082298234433767,
+          "mild_salt": 0.4221344809067549,
+          "moderate_salt": 0.3686694523738855
+        }
+      }
+    },
+    "Large.Parenchyma": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.08522228222765846,
+          "moderate_drought": 0.08213549770092687,
+          "mild_salt": 0.14862051190295983,
+          "moderate_salt": 0.12987826652236098
+        }
+      },
+      "1": {
+        "n": 23707,
+        "pearson": {
+          "mild_drought": 0.085153870611226,
+          "moderate_drought": 0.054721975224635996,
+          "mild_salt": 0.1426714942952136,
+          "moderate_salt": 0.1193219813526576
+        }
+      },
+      "10": {
+        "n": 15873,
+        "pearson": {
+          "mild_drought": 0.17308744804602713,
+          "moderate_drought": 0.038188018185362105,
+          "mild_salt": 0.2348240891044764,
+          "moderate_salt": 0.1677590017840758
+        }
+      },
+      "50": {
+        "n": 6344,
+        "pearson": {
+          "mild_drought": 0.2848495248173523,
+          "moderate_drought": -0.056485071887043256,
+          "mild_salt": 0.2613826492182037,
+          "moderate_salt": 0.20424252189656594
+        }
+      }
+    },
+    "Meristem": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.09669831586381462,
+          "moderate_drought": 0.08380677309812673,
+          "mild_salt": 0.028241111637652014,
+          "moderate_salt": 0.1644920118747105
+        }
+      },
+      "1": {
+        "n": 25668,
+        "pearson": {
+          "mild_drought": 0.09902653022153188,
+          "moderate_drought": 0.07230895764571858,
+          "mild_salt": 0.019758358973371463,
+          "moderate_salt": 0.1572733360128506
+        }
+      },
+      "10": {
+        "n": 19869,
+        "pearson": {
+          "mild_drought": 0.14449357343711108,
+          "moderate_drought": 0.03045232839600784,
+          "mild_salt": 0.019228945449092986,
+          "moderate_salt": 0.1525792359290639
+        }
+      },
+      "50": {
+        "n": 13551,
+        "pearson": {
+          "mild_drought": 0.20069967412877002,
+          "moderate_drought": -0.06813396567450393,
+          "mild_salt": 0.0073414253568150085,
+          "moderate_salt": 0.13562075095328457
+        }
+      }
+    },
+    "Mesophyll": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.12521584706386027,
+          "moderate_drought": 0.17473352363558448,
+          "mild_salt": 0.2238205872078145,
+          "moderate_salt": 0.23344596106835613
+        }
+      },
+      "1": {
+        "n": 25182,
+        "pearson": {
+          "mild_drought": 0.1254301177016924,
+          "moderate_drought": 0.15991490781582451,
+          "mild_salt": 0.2101500273895403,
+          "moderate_salt": 0.22526770514575145
+        }
+      },
+      "10": {
+        "n": 18623,
+        "pearson": {
+          "mild_drought": 0.1878743931821489,
+          "moderate_drought": 0.14265172253157796,
+          "mild_salt": 0.25974328071074004,
+          "moderate_salt": 0.2570586621592539
+        }
+      },
+      "50": {
+        "n": 10676,
+        "pearson": {
+          "mild_drought": 0.2540347918645331,
+          "moderate_drought": 0.06887877024668662,
+          "mild_salt": 0.28698593554815793,
+          "moderate_salt": 0.2769709593073724
+        }
+      }
+    },
+    "Mesophyll.Precursor": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.09820769051436169,
+          "moderate_drought": 0.11656419850404391,
+          "mild_salt": 0.11725962107174785,
+          "moderate_salt": 0.1332365830334673
+        }
+      },
+      "1": {
+        "n": 25849,
+        "pearson": {
+          "mild_drought": 0.09714955757691582,
+          "moderate_drought": 0.11266579607328124,
+          "mild_salt": 0.11034239764967241,
+          "moderate_salt": 0.1311928978592141
+        }
+      },
+      "10": {
+        "n": 19952,
+        "pearson": {
+          "mild_drought": 0.13431831790313878,
+          "moderate_drought": 0.07765689124425211,
+          "mild_salt": 0.13595341513362372,
+          "moderate_salt": 0.11834691122607076
+        }
+      },
+      "50": {
+        "n": 13299,
+        "pearson": {
+          "mild_drought": 0.21257155807890477,
+          "moderate_drought": 0.0038478925400617027,
+          "mild_salt": 0.1544748967053874,
+          "moderate_salt": 0.07848433621967381
+        }
+      }
+    },
+    "Mestome.Sheath": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": -0.008616178391806685,
+          "moderate_drought": 0.017818139423691426,
+          "mild_salt": 0.029293757835683196,
+          "moderate_salt": 0.014959150320391336
+        }
+      },
+      "1": {
+        "n": 14993,
+        "pearson": {
+          "mild_drought": -0.023132160804254124,
+          "moderate_drought": -0.012552411656846457,
+          "mild_salt": 0.016126822569473023,
+          "moderate_salt": -0.010560129328449672
+        }
+      },
+      "10": {
+        "n": 2212,
+        "pearson": {
+          "mild_drought": 0.06072748444857571,
+          "moderate_drought": -0.00010285877220579076,
+          "mild_salt": 0.09546438597490042,
+          "moderate_salt": 0.12551728142999666
+        }
+      },
+      "50": {
+        "n": 173,
+        "pearson": {
+          "mild_drought": -0.002444253622913141,
+          "moderate_drought": 0.1686503561479577,
+          "mild_salt": 0.2918337030209478,
+          "moderate_salt": 0.333773642486645
+        }
+      }
+    },
+    "Phloem.CC": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.03693860184977677,
+          "moderate_drought": 0.06609413993057826,
+          "mild_salt": 0.018450723802076355,
+          "moderate_salt": 0.0731916114821584
+        }
+      },
+      "1": {
+        "n": 18989,
+        "pearson": {
+          "mild_drought": 0.021041686509796466,
+          "moderate_drought": 0.023825845462832878,
+          "mild_salt": -0.007029104182523499,
+          "moderate_salt": 0.05466548090506664
+        }
+      },
+      "10": {
+        "n": 5849,
+        "pearson": {
+          "mild_drought": 0.1296406541212427,
+          "moderate_drought": 0.022391351668733933,
+          "mild_salt": 0.05547828713672229,
+          "moderate_salt": 0.21042609955200192
+        }
+      },
+      "50": {
+        "n": 588,
+        "pearson": {
+          "mild_drought": 0.3636510054156454,
+          "moderate_drought": 0.04285563866161222,
+          "mild_salt": 0.18649396648365074,
+          "moderate_salt": 0.4675896153684775
+        }
+      }
+    },
+    "Phloem.SE": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.033634035595226285,
+          "moderate_drought": 0.018417177043773127,
+          "mild_salt": 0.006966987435360061,
+          "moderate_salt": 0.043875607446126084
+        }
+      },
+      "1": {
+        "n": 20244,
+        "pearson": {
+          "mild_drought": 0.028850357943536048,
+          "moderate_drought": -0.03565823993488524,
+          "mild_salt": -0.01285610519180268,
+          "moderate_salt": 0.01039284133513946
+        }
+      },
+      "10": {
+        "n": 8496,
+        "pearson": {
+          "mild_drought": 0.11553384568420734,
+          "moderate_drought": -0.13514368610390393,
+          "mild_salt": 0.0003778641685477465,
+          "moderate_salt": 0.04261002619811962
+        }
+      },
+      "50": {
+        "n": 1187,
+        "pearson": {
+          "mild_drought": 0.36380072460321017,
+          "moderate_drought": -0.30782848371591626,
+          "mild_salt": -0.013695774575641813,
+          "moderate_salt": 0.10147887507304688
+        }
+      }
+    },
+    "Procambium": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.1315706182333743,
+          "moderate_drought": 0.10406723264274799,
+          "mild_salt": -0.016578307922323086,
+          "moderate_salt": 0.13228285678613094
+        }
+      },
+      "1": {
+        "n": 25839,
+        "pearson": {
+          "mild_drought": 0.12967351222977297,
+          "moderate_drought": 0.09447332541755854,
+          "mild_salt": -0.023628621075418736,
+          "moderate_salt": 0.1269584737167549
+        }
+      },
+      "10": {
+        "n": 19892,
+        "pearson": {
+          "mild_drought": 0.1716117809231869,
+          "moderate_drought": 0.046344690519570596,
+          "mild_salt": -0.048577761175762325,
+          "moderate_salt": 0.11409154183197273
+        }
+      },
+      "50": {
+        "n": 12597,
+        "pearson": {
+          "mild_drought": 0.23927582251460774,
+          "moderate_drought": -0.05233070542180531,
+          "mild_salt": -0.09532200718694553,
+          "moderate_salt": 0.0699750084095779
+        }
+      }
+    },
+    "Xylem": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.03573480927829853,
+          "moderate_drought": 0.023392321421847856,
+          "mild_salt": 0.004507537420180361,
+          "moderate_salt": 0.032552264806709925
+        }
+      },
+      "1": {
+        "n": 20446,
+        "pearson": {
+          "mild_drought": 0.027219713321754876,
+          "moderate_drought": -0.021858771472424647,
+          "mild_salt": -0.017594070728262044,
+          "moderate_salt": -0.004627338097306627
+        }
+      },
+      "10": {
+        "n": 9175,
+        "pearson": {
+          "mild_drought": 0.10638856213559704,
+          "moderate_drought": -0.05343126040484236,
+          "mild_salt": 0.0038416006891127197,
+          "moderate_salt": -0.010487162041404515
+        }
+      },
+      "50": {
+        "n": 1370,
+        "pearson": {
+          "mild_drought": 0.27960235040161435,
+          "moderate_drought": -0.19848635422399633,
+          "mild_salt": -0.08423431143413236,
+          "moderate_salt": 0.014924723499152977
+        }
+      }
+    },
+    "Xylem.Parenchyma": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": -0.0014891493984080732,
+          "moderate_drought": 0.017032626891225516,
+          "mild_salt": 0.020434124383787604,
+          "moderate_salt": 0.013754961897943998
+        }
+      },
+      "1": {
+        "n": 16606,
+        "pearson": {
+          "mild_drought": -0.03443018350527571,
+          "moderate_drought": -0.025679211876485995,
+          "mild_salt": 0.009825505189664501,
+          "moderate_salt": -0.00029566782050530877
+        }
+      },
+      "10": {
+        "n": 2683,
+        "pearson": {
+          "mild_drought": 0.05215165338920047,
+          "moderate_drought": 0.021560948293315754,
+          "mild_salt": 0.13666179334109263,
+          "moderate_salt": 0.13755994165341498
+        }
+      },
+      "50": {
+        "n": 195,
+        "pearson": {
+          "mild_drought": 0.19673391251763847,
+          "moderate_drought": 0.04353693364081969,
+          "mild_salt": 0.22134853714636588,
+          "moderate_salt": 0.3426837003480954
+        }
+      }
+    },
+    "author_retained_pool": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.3084766389870391,
+          "moderate_drought": 0.13923757676630605,
+          "mild_salt": 0.17350821537744926,
+          "moderate_salt": 0.25514949436604545
+        }
+      },
+      "1": {
+        "n": 27794,
+        "pearson": {
+          "mild_drought": 0.30862656107925135,
+          "moderate_drought": 0.13831777667360526,
+          "mild_salt": 0.17300371093989983,
+          "moderate_salt": 0.25494850116019724
+        }
+      },
+      "10": {
+        "n": 25121,
+        "pearson": {
+          "mild_drought": 0.3181260493385854,
+          "moderate_drought": 0.11610849421940575,
+          "mild_salt": 0.16733649437614506,
+          "moderate_salt": 0.24274044303403386
+        }
+      },
+      "50": {
+        "n": 20996,
+        "pearson": {
+          "mild_drought": 0.34930004108918966,
+          "moderate_drought": 0.0691918555660566,
+          "mild_salt": 0.16504448652966314,
+          "moderate_salt": 0.22521560030986343
+        }
+      }
+    },
+    "deposited_pool": {
+      "0": {
+        "n": 27969,
+        "pearson": {
+          "mild_drought": 0.3088546106113804,
+          "moderate_drought": 0.1790008334218283,
+          "mild_salt": 0.24886675941795114,
+          "moderate_salt": 0.29806129110615315
+        }
+      },
+      "1": {
+        "n": 27887,
+        "pearson": {
+          "mild_drought": 0.3089076989733422,
+          "moderate_drought": 0.17903599340865153,
+          "mild_salt": 0.24858319597296608,
+          "moderate_salt": 0.2982001144106233
+        }
+      },
+      "10": {
+        "n": 25673,
+        "pearson": {
+          "mild_drought": 0.31480159079435954,
+          "moderate_drought": 0.16605961839038463,
+          "mild_salt": 0.24307493327337665,
+          "moderate_salt": 0.2928016889714822
+        }
+      },
+      "50": {
+        "n": 21869,
+        "pearson": {
+          "mild_drought": 0.3367308380770282,
+          "moderate_drought": 0.12181403745680355,
+          "mild_salt": 0.24029690480656335,
+          "moderate_salt": 0.2757825288388125
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # PhytoAdaptFM
 
+**Latest evidence** · [Transfer study and replication guide](TRANSFER_ZH.md) · [Results](../reports/transfer/) · [Figure](figures/transfer/transfer.pdf).
+
+The paired sequence and temporal models are separate experimental systems. A catalogue rank estimates retrieval of an annotation. The field model needs historical expression data. Neither is a validated predictor of crop tolerance.
+
 A from-scratch research model for plant stress adaptation, regulatory responses and genetic intervention prioritization.
 
 **Development status:** two six-epoch sequence runs and a paired reporter-transfer experiment have completed. The masked-sequence pretraining has not improved the reporter benchmark over the same architecture trained from scratch. Functional, stress-type and plant stress-response heads still require audited supervision. These checkpoints are not validated stress-gene predictors.
@@ -119,7 +123,7 @@ Gene/parent/sequence-connected groups are fixed before fitting. Validation-only 
 | Exact 4-mer Ridge | 0.7874 | 0.8167 |
 | Literature GATC-motif Ridge | 0.8114 | 0.8394 |
 
-These are matched assay-activity regression results, not stress classification. The test contains 716 edits from 143 source genes. [Figures and source data](figures/reporter_transfer/legends.md) include gene-cluster bootstrap intervals, paired comparisons and training curves. All methods are retained. A further 11,632 positional-saturation edits have been prepared but not evaluated; only one source gene belongs to the original held-out test stratum.
+These are matched assay-activity regression results. The test contains 716 edits from 143 source genes. [Figures and source data](figures/reporter_transfer/legends.md) include gene-cluster bootstrap intervals, paired comparisons and training curves. [Frozen saturation evaluation](../reports/transfer/saturation.json) covers 11,632 additional edits. Only one source gene belongs to the original held-out test stratum.
 
 ## Tests
 

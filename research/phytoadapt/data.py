@@ -42,6 +42,13 @@ def read_and_audit(path: Path, heldout_species=("maize", "soybean"), max_bp=None
         if (dna_view and not set(dna_view) & set("ACGT")) or (protein_view and not set(protein_view) & set(AMINO_ACIDS)):
             raise ValueError("Effective cropped modality contains no observed symbols; rebuild the corpus")
         keys[("gene", row["gene_key"])].add(row["split"])
+        for field in ("protein_similarity_cluster", "partition_component"):
+            if row.get(field):
+                keys[(field, row[field])].add(row["split"])
+        if row.get("partition_policy", "").startswith("protein_similarity_") and (
+            not row.get("partition_component") or (protein and not row.get("protein_similarity_cluster"))
+        ):
+            raise ValueError("Incomplete similarity partition metadata")
         if dna:
             keys[("dna", sequence_hash(dna))].add(row["split"])
         if protein:

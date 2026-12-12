@@ -1,0 +1,55 @@
+panel,scope,series,metric,value
+a,go,observed,Top-fifth recall (%),38.095238095238095
+a,go,word_logistic,Top-fifth recall (%),38.095238095238095
+a,go,scratch,Top-fifth recall (%),38.095238095238095
+a,rap,observed,Top-fifth recall (%),31.63841807909605
+a,rap,word_logistic,Top-fifth recall (%),31.07344632768362
+a,rap,scratch,Top-fifth recall (%),30.508474576271187
+a,distant,observed,Top-fifth recall (%),29.411764705882355
+a,distant,word_logistic,Top-fifth recall (%),25.49019607843137
+a,distant,scratch,Top-fifth recall (%),23.52941176470588
+a,agri,observed,Top-fifth recall (%),22.598870056497177
+a,agri,word_logistic,Top-fifth recall (%),25.423728813559322
+a,agri,scratch,Top-fifth recall (%),24.293785310734464
+b,mild_drought,0,Median Pearson r,0.06108044203871761
+b,mild_drought,10,Median Pearson r,0.13866060818727582
+b,mild_drought,50,Median Pearson r,0.26060510127441383
+b,moderate_drought,0,Median Pearson r,0.07411481881575258
+b,moderate_drought,10,Median Pearson r,0.026421840032370886
+b,moderate_drought,50,Median Pearson r,-0.022148896257650038
+b,mild_salt,0,Median Pearson r,0.033704321149658274
+b,mild_salt,10,Median Pearson r,0.09604173020302473
+b,mild_salt,50,Median Pearson r,0.17048443159451906
+b,moderate_salt,0,Median Pearson r,0.10153493900225968
+b,moderate_salt,10,Median Pearson r,0.13153861154170582
+b,moderate_salt,50,Median Pearson r,0.17056806063475394
+c,design_test,pretrained_delta_35S,R2,0.7713853558584638
+c,design_test,pretrained_delta_pTRP1,R2,0.7893518906580954
+c,design_test,scratch_delta_35S,R2,0.778866089086987
+c,design_test,scratch_delta_pTRP1,R2,0.8017120184493081
+c,design_test,motif_delta_35S,R2,0.8113646106056808
+c,design_test,motif_delta_pTRP1,R2,0.8393675144039724
+c,complete,pretrained_delta_35S,R2,0.033186196262410594
+c,complete,pretrained_delta_pTRP1,R2,-0.09062497547128423
+c,complete,scratch_delta_35S,R2,0.06276003926587648
+c,complete,scratch_delta_pTRP1,R2,-0.03705973656230954
+c,complete,motif_delta_35S,R2,-0.162448830593801
+c,complete,motif_delta_pTRP1,R2,-0.2209935657451889
+c,zero_net_motif_change_overlapping=False,pretrained_delta_35S,R2,0.32678821822065396
+c,zero_net_motif_change_overlapping=False,pretrained_delta_pTRP1,R2,-0.0907009229139677
+c,zero_net_motif_change_overlapping=False,scratch_delta_35S,R2,0.3012086774614082
+c,zero_net_motif_change_overlapping=False,scratch_delta_pTRP1,R2,-0.02865845726287275
+c,zero_net_motif_change_overlapping=False,motif_delta_35S,R2,0.368705730754752
+c,zero_net_motif_change_overlapping=False,motif_delta_pTRP1,R2,-0.24448679572041376
+c,zero_net_motif_change_overlapping=True,pretrained_delta_35S,R2,-0.057998314814616814
+c,zero_net_motif_change_overlapping=True,pretrained_delta_pTRP1,R2,-0.11164073698196786
+c,zero_net_motif_change_overlapping=True,scratch_delta_35S,R2,-0.019912381559335834
+c,zero_net_motif_change_overlapping=True,scratch_delta_pTRP1,R2,-0.05499862003552658
+c,zero_net_motif_change_overlapping=True,motif_delta_35S,R2,-0.2866060325625981
+c,zero_net_motif_change_overlapping=True,motif_delta_pTRP1,R2,-0.24735685823983578
+d,matched,temporal,RMSE,0.2825145751539312
+d,matched,temporal_linear,RMSE,0.28549896921152945
+d,matched,temporal_mean,RMSE,0.29220777696705813
+d,additional,temporal,RMSE,0.2779731305393021
+d,additional,temporal_linear,RMSE,0.2897408485948981
+d,additional,mean3,RMSE,0.27746485942557286

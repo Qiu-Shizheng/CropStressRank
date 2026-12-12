@@ -1,5 +1,7 @@
 # PhytoAdaptFM research rebuild
 
+Start with the [current task register, negative results and replication guide](phytoadapt/TRANSFER_ZH.md). All new models are research experiments. The released package is unchanged.
+
 The active main model is [PhytoAdaptFM](phytoadapt/README.md), implemented and pretrained from scratch. Its [Chinese design](phytoadapt/README_ZH.md) supersedes the public-backbone candidate described in the initial audit. The released inference model remains available through `cropstressrank`; research checkpoints have separate provenance and are not replacements for release weights.
 
 **Status:** two six-epoch sequence runs, paired reporter-transfer fits, data audits and actual source-data figures are complete. Masked pretraining has not improved reporter transfer. New external functional performance has not been established.

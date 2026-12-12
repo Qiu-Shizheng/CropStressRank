@@ -1,5 +1,7 @@
 # PhytoAdaptFM
 
+**Current evaluation** · [Task map and measured transfer results (中文)](research/phytoadapt/TRANSFER_ZH.md) · [Figure](research/phytoadapt/figures/transfer/transfer.pdf) · [Source tables](research/reports/transfer/)
+
 **Research update, December 2026:** [PhytoAdaptFM](research/phytoadapt/README.md) is the new from-scratch plant adaptation model. It develops raw DNA/protein representations, condition-guided regulatory prediction and experimentally grounded functional transfer. Read the [detailed Chinese design](research/phytoadapt/README_ZH.md) and [measured status](research/phytoadapt/STATUS_ZH.md). No public-model weights are used by the new encoder, and new external functional performance has not yet been established.
 
 ## CropStressRank Inference Release

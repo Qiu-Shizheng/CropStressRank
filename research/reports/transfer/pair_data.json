@@ -1,0 +1,114 @@
+{
+  "terms": {
+    "GO:0009414": "water_deprivation",
+    "GO:0009651": "salt",
+    "GO:0009408": "heat",
+    "GO:0009409": "cold",
+    "GO:0006970": "osmotic",
+    "GO:0006979": "oxidative"
+  },
+  "corpus_sha256": "f7b4d29cd0a3f9c35a20f21680547d8bd9dc147e7643662350451e5cf47aa101",
+  "source": {
+    "arabidopsis": {
+      "other_imp_rows": 15694,
+      "target_rows": 726,
+      "negated_skipped": 119,
+      "ambiguous_or_missing_id_or_pmid": 243,
+      "unique_target_genes_before_join": 553,
+      "gaf_sha256": "c98b5aef97ee2d5bb05d37729ea6f782e8d80c59fbee8c6045d5087d87ffd0e7",
+      "upstream_sha256": "32e923806e719956ee6b36fde072749c553d81259bd52ba20e76af62b4fae7e1",
+      "eligible_promoters": 23164
+    },
+    "rice": {
+      "other_imp_rows": 920,
+      "ambiguous_or_missing_id_or_pmid": 3,
+      "target_rows": 55,
+      "negated_skipped": 3,
+      "unique_target_genes_before_join": 33,
+      "gaf_sha256": "4c69ea6694e35fe5a67dc9aece5fe706ecda06fa2cf51d10ec1e6e38798da7b7",
+      "upstream_sha256": "4f75dddcde88cebe96934074ba685d20653d9eb3255f02d2496e85481445d464",
+      "eligible_promoters": 38482,
+      "duplicate_identical_pairs": 107
+    }
+  },
+  "task_order": [
+    "response",
+    "water_deprivation",
+    "salt",
+    "heat",
+    "cold",
+    "osmotic",
+    "oxidative"
+  ],
+  "excluded_cross_split": {
+    "train": {},
+    "val": {
+      "papers": 204,
+      "dna": 615,
+      "dna+papers": 46
+    },
+    "rice": {
+      "cluster+component+protein": 13,
+      "component+papers": 1,
+      "cluster+component+papers": 7,
+      "papers": 1
+    }
+  },
+  "train": {
+    "n": 19542,
+    "any_process_imp": 4394,
+    "clusters": 10146,
+    "target_counts": [
+      424,
+      123,
+      142,
+      62,
+      65,
+      56,
+      86
+    ]
+  },
+  "val": {
+    "n": 2504,
+    "any_process_imp": 391,
+    "clusters": 1363,
+    "target_counts": [
+      22,
+      7,
+      9,
+      1,
+      5,
+      3,
+      2
+    ]
+  },
+  "rice": {
+    "n": 34769,
+    "any_process_imp": 402,
+    "clusters": 22527,
+    "target_counts": [
+      21,
+      10,
+      7,
+      1,
+      9,
+      2,
+      2
+    ]
+  },
+  "rice_distant": {
+    "n": 20195,
+    "any_process_imp": 80,
+    "clusters": 17288,
+    "target_counts": [
+      5,
+      3,
+      2,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "rows_sha256": "9ace0fba4bd9a4ade09339fc049995d89882713aef870ef69977b3b2ed13cee6"
+}
